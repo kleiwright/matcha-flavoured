@@ -276,18 +276,15 @@ For the Winter Drop
 - Update Iglu potion with a sparkling Crimson Kombucha
 - Update Rind Jam, Melon sorbet, Brownie, Chocolate Chip Cookie
 
+- Nerf Engineer
 
 ## BUGS
 - FISHING IS FUCKED!!!!!!!!! I made some changes in main for quality and weights, those might not have been carried over
 
 
-## Ready for alpha
-- Pigs
+## Stretch
+- More in-depth sheep happiness, LT changes (wool) and nerf shepherd
 
-## 26.3
-- Move over #667
-- Move over #675
-- Move over LTs, gold ores, deepslate iron ores
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
