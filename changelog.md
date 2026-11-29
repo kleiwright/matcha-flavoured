@@ -1,3 +1,4 @@
+
 #### Small Tweaks and Additions
 - Buckets are now copper instead of Iron (Internet-Hyena + Me)
   - People still felt they needed to rush iron, I want to give them as little excuse as possible to do that (except shields maybe)
@@ -12,8 +13,12 @@
   - This means you can't walk over fences anymore
   - If you want a step height total of >1m, you'll have to find them in structures
 - Dogs can now eat plants
-    - Baked Potatoes, Sweet Berries, Berry Mash, Baked Apples, Apples, Baked Pumpkin, Golden carrots, and Carrots (Dakota's favourite veg c:)
-    - Tomatoes were not added because they are toxic to dogs (dont give your dogs nightshades or alliums!)
+  - Baked Potatoes, Sweet Berries, Berry Mash, Baked Apples, Apples, Baked Pumpkin, Golden carrots, and Carrots (Dakota's favourite veg c:)
+  - Tomatoes were not added because they are toxic to dogs (dont give your dogs nightshades or alliums!)
+- Mob spawning on the surface can be re-enabled now by placing the dragon egg back on the ender dragon roost
+  - Picking up the dragon egg will banish evil instead of killing the dragon
+  - The first time you do this, a little victory song will play
+  - I will add adv in the future to make this more clear for first-time players, but Im waiting on the Update ecologic since the langs will get all kinds of messed up
 
 
 ### Bugs & Technical Improvements
