@@ -4,6 +4,8 @@ execute if entity @p[distance=..32] if entity @s[tag=persistence_enabled] at @s 
 # Abort if the nearest player is close, or if they are already enabled
 execute if entity @s[tag=persistence_enabled] run return fail
 execute unless entity @p[distance=33..] run return fail
+# Abort if I am already being ridden (if a sheep has a chicken riding them, we don't want to /ride the armadillo and replace the chicken)
+execute if predicate matcha:mob_checks/has_chicken_passenger run return fail
 
 # Enable, requires more checks, expensive (/ride)
 # init random queue score for animal

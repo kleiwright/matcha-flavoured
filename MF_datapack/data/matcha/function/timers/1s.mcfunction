@@ -26,6 +26,7 @@ execute as @e[type=minecraft:marker,tag=pig_trough] run function matcha:environm
 execute as @e[type=chicken] at @s run function matcha:environmental/chicken/chicken_gift
 execute as @e[type=chicken] at @s run function matcha:environmental/chicken/chicken_plant
 execute as @e[type=chicken,tag=nest_maker] at @s run function matcha:environmental/chicken/chicken_nest
+execute as @e[type=chicken] at @s run function matcha:environmental/chicken/chicken_mount
 # Roosts
 execute as @e[type=minecraft:marker,tag=roost] run function matcha:environmental/chicken/roost/update
 

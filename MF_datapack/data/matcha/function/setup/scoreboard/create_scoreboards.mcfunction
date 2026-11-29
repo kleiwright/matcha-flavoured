@@ -137,6 +137,7 @@ scoreboard objectives add matcha.muddy_cooldown dummy
 # Cooldown for chickens giving gifts
 scoreboard objectives add matcha.chicken_gifting_cooldown dummy
 scoreboard objectives add matcha.chicken_planting_cooldown dummy
+scoreboard objectives add matcha.chicken_mounting_cooldown dummy
 scoreboard objectives add matcha.pecking_animation dummy
 scoreboard objectives add matcha.chicken_nesting_countdown dummy
 scoreboard objectives add matcha.nesting_animation dummy

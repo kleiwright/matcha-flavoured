@@ -1,0 +1,2 @@
+# I was going to add particles but that means I would have to check the nbt for each of the 16 possible wool colours, which seems too expensive for something so small
+playsound minecraft:block.wool.hit neutral @a
