@@ -4,10 +4,11 @@
 		"translate": "enchantment.kleispack.electrum_armour",
 		"color": "yellow"
 	},
-	"supported_items": "#minecraft:enchantable/armor",
+	"supported_items": "#matcha:enchantable/protection",
 	"exclusive_set": "#matcha:exclusive_set/intrinsic_armor",
 	"slots": [
-		"armor"
+		"armor",
+		"body"
 	],
 	"effects": {
 		"minecraft:tick": [
@@ -22,6 +23,22 @@
 				"effect": {
 					"type": "minecraft:run_function",
 					"function": "matcha:enchantment_effects/warding/add_power/electrum_armour"
+				}
+			},
+			{
+				"requirements": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:entity_type": [
+							"minecraft:horse",
+							"minecraft:wolf"
+						]
+					}
+				},
+				"effect": {
+					"type": "minecraft:run_function",
+					"function": "matcha:enchantment_effects/warding/add_power/electrum_armour_pet"
 				}
 			}
 		]

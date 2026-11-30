@@ -5,25 +5,25 @@
 			"rolls": 1,
 			"entries": [
 				{
-					"type": "minecraft:item",
-					"name": "minecraft:copper_horse_armor",
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/copper",
 					"weight": 10,
                     "quality": -1
 				},
                 {
-					"type": "minecraft:item",
-					"name": "minecraft:golden_horse_armor",
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/gold",
 					"weight": 10,
                     "quality": -1
 				},
 				{
-					"type": "minecraft:item",
-					"name": "minecraft:iron_horse_armor",
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/iron",
 					"weight": 20
 				},
 				{
-					"type": "minecraft:item",
-					"name": "minecraft:diamond_horse_armor",
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/horse_armour/diamond",
 					"weight": 10,
                     "quality": 1
 				},

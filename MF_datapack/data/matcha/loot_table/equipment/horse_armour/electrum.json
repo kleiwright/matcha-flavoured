@@ -1,0 +1,69 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:netherite_horse_armor",
+					"modifier": {
+						"type": "minecraft:set_components",
+						"components": {
+							"minecraft:item_name": {
+								"translate": "item.kleispack.horse_armour.electrum",
+								"color":"yellow"
+							},
+							"minecraft:item_model": "matcha:electrum_horse_armour",
+							"minecraft:equippable": {
+								"slot": "body",
+								"asset_id": "matcha:electrum"
+							},
+							"minecraft:attribute_modifiers": [
+								{
+									"type": "minecraft:armor",
+									"id": "minecraft:armor.body",
+									"amount": 11,
+									"operation": "add_value",
+									"slot": "body"
+								},
+								{
+									"type": "minecraft:armor_toughness",
+									"id": "minecraft:armor.body",
+									"amount": 2,
+									"operation": "add_value",
+									"slot": "body"
+								}
+							],
+							"minecraft:lore": [
+								{
+									"translate": "desc.kleispack.armour",
+									"with": ["11"],
+									"color": "dark_green",
+									"italic": false
+								},
+								{
+									"translate": "desc.kleispack.armour_toughness",
+									"with": ["2"],
+									"color": "dark_green",
+									"italic": false
+								}
+							],
+							"minecraft:enchantments": {
+								"matcha:electrum_armour": 1
+							},
+							"minecraft:tooltip_display": {
+								"hidden_components": [
+									"minecraft:attribute_modifiers"
+								]
+							},
+							"minecraft:custom_data": {
+								"version": 1
+							}
+						}
+					}
+				}
+			]
+		}
+	]
+}

@@ -11,21 +11,15 @@
 						"type": "minecraft:set_components",
 						"components": {
 							"minecraft:item_name": {
-								"translate": "item.kleispack.horse_armour.hepatizon"
+								"translate": "item.kleispack.horse_armour.shakudo",
+								"color":"white"
 							},
-							"minecraft:item_model": "matcha:hepatizon_horse_armour",
+							"minecraft:item_model": "matcha:shakudo_horse_armour",
 							"minecraft:equippable": {
 								"slot": "body",
-								"asset_id": "matcha:hepatizon"
+								"asset_id": "matcha:shakudo"
 							},
 							"minecraft:attribute_modifiers": [
-								{
-									"type": "minecraft:movement_speed",
-									"id": "horse_movement_speed",
-									"amount": 0.04,
-									"operation": "add_value",
-									"slot": "body"
-								},
 								{
 									"type": "minecraft:armor",
 									"id": "minecraft:armor.body",
@@ -47,19 +41,14 @@
 									"with": ["11"],
 									"color": "dark_green",
 									"italic": false
-								},
-								{
-									"translate": "desc.kleispack.speed_attribute",
-									"with": ["+0.04"],
-									"color": "dark_green",
-									"italic": false
 								}
 							],
-							"minecraft:stored_enchantments": {
+							"minecraft:enchantments": {
 								"matcha:max_magic_protection": 1,
 								"matcha:cleanse_armor_maleffect": 1,
 								"matcha:shakudo_armour": 1
 							},
+							"minecraft:enchantment_glint_override": false,
 							"minecraft:tooltip_display": {
 								"hidden_components": [
 									"minecraft:attribute_modifiers"

@@ -21,7 +21,7 @@
 							"minecraft:attribute_modifiers": [
 								{
 									"type": "minecraft:movement_speed",
-									"id": "horse_movement_speed",
+									"id": "horse_movement_speed.body",
 									"amount": 0.06,
 									"operation": "add_value",
 									"slot": "body"

@@ -1,0 +1,63 @@
+{
+	"type": "minecraft:smithing_transform",
+	"addition": "minecraft:phantom_membrane",
+	"base": "minecraft:copper_horse_armor",
+	"result": {
+		"id": "minecraft:netherite_horse_armor",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.kleispack.horse_armour.hepatizon"
+			},
+			"minecraft:item_model": "matcha:hepatizon_horse_armour",
+			"minecraft:equippable": {
+				"slot": "body",
+				"asset_id": "matcha:hepatizon"
+			},
+			"minecraft:attribute_modifiers": [
+				{
+					"type": "minecraft:movement_speed",
+					"id": "horse_movement_speed.body",
+					"amount": 0.06,
+					"operation": "add_value",
+					"slot": "body"
+				},
+				{
+					"type": "minecraft:armor",
+					"id": "minecraft:armor.body",
+					"amount": 11,
+					"operation": "add_value",
+					"slot": "body"
+				},
+				{
+					"type": "minecraft:armor_toughness",
+					"id": "minecraft:armor.body",
+					"amount": 0,
+					"operation": "add_value",
+					"slot": "body"
+				}
+			],
+			"minecraft:lore": [
+				{
+					"translate": "desc.kleispack.armour",
+					"with": ["11"],
+					"color": "dark_green",
+					"italic": false
+				},
+				{
+					"translate": "desc.kleispack.speed_attribute",
+					"with": ["+0.06"],
+					"color": "dark_green",
+					"italic": false
+				}
+			],
+			"minecraft:tooltip_display": {
+				"hidden_components": [
+					"minecraft:attribute_modifiers"
+				]
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}

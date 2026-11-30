@@ -1,0 +1,57 @@
+{
+	"type": "minecraft:smithing_transform",
+	"addition": "minecraft:shulker_shell",
+	"base": "minecraft:copper_horse_armor",
+	"result": {
+		"id": "minecraft:netherite_horse_armor",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.kleispack.horse_armour.shakudo",
+				"color":"white"
+			},
+			"minecraft:item_model": "matcha:shakudo_horse_armour",
+			"minecraft:equippable": {
+				"slot": "body",
+				"asset_id": "matcha:shakudo"
+			},
+			"minecraft:attribute_modifiers": [
+				{
+					"type": "minecraft:armor",
+					"id": "minecraft:armor.body",
+					"amount": 11,
+					"operation": "add_value",
+					"slot": "body"
+				},
+				{
+					"type": "minecraft:armor_toughness",
+					"id": "minecraft:armor.body",
+					"amount": 0,
+					"operation": "add_value",
+					"slot": "body"
+				}
+			],
+			"minecraft:lore": [
+				{
+					"translate": "desc.kleispack.armour",
+					"with": ["11"],
+					"color": "dark_green",
+					"italic": false
+				}
+			],
+			"minecraft:enchantments": {
+				"matcha:max_magic_protection": 1,
+				"matcha:cleanse_armor_maleffect": 1,
+				"matcha:shakudo_armour": 1
+			},
+			"minecraft:enchantment_glint_override": false,
+			"minecraft:tooltip_display": {
+				"hidden_components": [
+					"minecraft:attribute_modifiers"
+				]
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}
