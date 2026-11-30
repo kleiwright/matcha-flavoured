@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "slots": {
+      "armor.legs": {
+        "predicates": {
+          "minecraft:enchantments": [
+            {
+              "enchantments": [
+                "matcha:step_height",
+                "matcha:step_height_1_5",
+                "matcha:step_height_2"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

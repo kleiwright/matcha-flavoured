@@ -10,12 +10,43 @@
 		"legs"
 	],
 	"effects": {
-		"minecraft:attributes": [
+		"minecraft:tick": [
 			{
-				"attribute": "minecraft:step_height",
-				"id": "step_height_intrinsic",
-				"amount": 1,
-				"operation": "add_value"
+				"requirements": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:flags": {
+							"is_sneaking": false,
+							"is_sprinting": true,
+							"is_swimming": false
+						}
+					}
+				},
+				"effect": {
+					"type": "minecraft:run_function",
+					"function": "matcha:enchantment_effects/step_height/add_1"
+				}
+			},
+			{
+				"requirements": {
+					"type": "minecraft:inverted",
+					"term": {
+						"type": "minecraft:entity_properties",
+						"entity": "this",
+						"predicate": {
+							"minecraft:flags": {
+								"is_sneaking": false,
+								"is_sprinting": true,
+								"is_swimming": false
+							}
+						}
+					}
+				},
+				"effect": {
+					"type": "minecraft:run_function",
+					"function": "matcha:enchantment_effects/step_height/remove"
+				}
 			}
 		]
 	},
