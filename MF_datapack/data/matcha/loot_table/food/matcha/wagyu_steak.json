@@ -6,7 +6,7 @@
 			"entries": [
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:poisonous_potato",
+					"name": "minecraft:pumpkin_pie",
 					"modifier": [
 						{
 							"type": "minecraft:set_components",

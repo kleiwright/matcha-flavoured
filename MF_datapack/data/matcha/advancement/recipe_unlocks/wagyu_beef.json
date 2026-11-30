@@ -14,7 +14,6 @@
 	},
 	"rewards": {
 		"recipes": [
-			"matcha:food/crafting/wagyu_truffle_burger",
 			"matcha:food/oven/wagyu_steak"
 		]
 	}

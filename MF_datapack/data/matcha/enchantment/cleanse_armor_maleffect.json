@@ -3,9 +3,10 @@
 	"description": {
 		"translate": "desc.kleispack.cleanses_maleffect"
 	},
-	"supported_items": "#minecraft:enchantable/armor",
+	"supported_items": "#matcha:enchantable/protection",
 	"slots": [
-		"armor"
+		"armor",
+		"body"
 	],
 	"effects": {
 		"minecraft:tick": [
@@ -14,7 +15,11 @@
 					"type": "minecraft:entity_properties",
 					"entity": "this",
 					"predicate": {
-						"minecraft:entity_type": "minecraft:player"
+						"minecraft:entity_type": [
+							"minecraft:player",
+							"minecraft:horse",
+							"minecraft:wolf"
+						]
 					}
 				},
 				"effect": {

@@ -1,0 +1,77 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:netherite_horse_armor",
+					"modifier": {
+						"type": "minecraft:set_components",
+						"components": {
+							"minecraft:item_name": {
+								"translate": "item.kleispack.horse_armour.hepatizon"
+							},
+							"minecraft:item_model": "matcha:hepatizon_horse_armour",
+							"minecraft:equippable": {
+								"slot": "body",
+								"asset_id": "matcha:hepatizon"
+							},
+							"minecraft:attribute_modifiers": [
+								{
+									"type": "minecraft:movement_speed",
+									"id": "horse_movement_speed",
+									"amount": 0.04,
+									"operation": "add_value",
+									"slot": "body"
+								},
+								{
+									"type": "minecraft:armor",
+									"id": "minecraft:armor.body",
+									"amount": 11,
+									"operation": "add_value",
+									"slot": "body"
+								},
+								{
+									"type": "minecraft:armor_toughness",
+									"id": "minecraft:armor.body",
+									"amount": 0,
+									"operation": "add_value",
+									"slot": "body"
+								}
+							],
+							"minecraft:lore": [
+								{
+									"translate": "desc.kleispack.armour",
+									"with": ["11"],
+									"color": "dark_green",
+									"italic": false
+								},
+								{
+									"translate": "desc.kleispack.speed_attribute",
+									"with": ["+0.04"],
+									"color": "dark_green",
+									"italic": false
+								}
+							],
+							"minecraft:stored_enchantments": {
+								"matcha:max_magic_protection": 1,
+								"matcha:cleanse_armor_maleffect": 1,
+								"matcha:shakudo_armour": 1
+							},
+							"minecraft:tooltip_display": {
+								"hidden_components": [
+									"minecraft:attribute_modifiers"
+								]
+							},
+							"minecraft:custom_data": {
+								"version": 1
+							}
+						}
+					}
+				}
+			]
+		}
+	]
+}

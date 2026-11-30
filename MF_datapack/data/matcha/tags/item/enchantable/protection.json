@@ -2,6 +2,7 @@
   "values": [
     "#minecraft:enchantable/armor",
     "#matcha:enchantable/horse_armor",
-    "#matcha:enchantable/nautilus_armor"
+    "#matcha:enchantable/nautilus_armor",
+    "minecraft:wolf_armor"
   ]
 }

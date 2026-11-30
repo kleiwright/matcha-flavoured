@@ -7,7 +7,8 @@
 	"supported_items": "#matcha:enchantable/shakudo_armour",
 	"exclusive_set": "#matcha:exclusive_set/intrinsic_armor",
 	"slots": [
-		"armor"
+		"armor",
+		"body"
 	],
 	"effects": {
 		"minecraft:tick": [
@@ -23,8 +24,22 @@
 					"type": "minecraft:run_function",
 					"function": "matcha:enchantment_effects/shakudo_effects/regeneration/add_1_power"
 				}
+			},
+			{
+				"requirements": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:entity_type": "minecraft:horse"
+					}
+				},
+				"effect": {
+					"type": "minecraft:run_function",
+					"function": "matcha:enchantment_effects/shakudo_effects/regeneration/add_power_horse"
+				}
 			}
 		]
+		
 	},
 	"max_cost": {
 		"base": 1,

@@ -7,7 +7,8 @@
 	"supported_items": "#matcha:enchantable/protection",
 	"exclusive_set": "#minecraft:exclusive_set/armor",
 	"slots": [
-		"armor"
+		"armor",
+		"body"
 	],
 	"effects": {
 		"minecraft:damage_protection": [

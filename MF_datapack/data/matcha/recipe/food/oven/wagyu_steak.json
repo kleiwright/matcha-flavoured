@@ -5,9 +5,8 @@
 	"experience": 0.35,
 	"ingredient": "minecraft:warden_spawn_egg",
 	"result": {
-		"id": "minecraft:poisonous_potato",
+		"id": "minecraft:pumpkin_pie",
 		"components": {
-			"minecraft:item_model": "matcha:wagyu_steak",
 			"minecraft:item_name": {
 				"translate": "item.kleispack.wagyu_steak"
 			},

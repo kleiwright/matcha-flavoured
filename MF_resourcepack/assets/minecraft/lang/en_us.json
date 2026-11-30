@@ -1342,5 +1342,6 @@
   "item.minecraft.warden_spawn_egg":"Wagyu Beef",
   "item.kleispack.truffle_quiche":"Truffle Quiche",
   "item.kleispack.wagyu_steak":"Wagyu Steak",
-  "item.kleispack.wagyu_truffle_burger":"Wagyu Truffle Burger"
+  "item.kleispack.wagyu_truffle_burger":"Wagyu Truffle Burger",
+  "desc.kleispack.jump_strength_attribute":"\uE024 %s"
 }

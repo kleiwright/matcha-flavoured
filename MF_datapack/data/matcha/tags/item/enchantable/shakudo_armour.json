@@ -5,6 +5,7 @@
     "minecraft:copper_chestplate",
     "minecraft:copper_leggings",
     "minecraft:copper_boots",
-    "minecraft:elytra"
+    "minecraft:elytra",
+    "#matcha:enchantable/horse_armor"
   ]
 }
