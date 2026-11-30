@@ -8,7 +8,7 @@
 - Vee Vaicekauskas: Background musics (Check out their bandcamp!: https://par4.bandcamp.com/)
 - DeBlezyBestie: Music Discs
 - Bingbongbooper: Food Ideas (Their YT!: https://www.youtube.com/@bingbongbooper)
-- HapppySpud: Nether World Gen Gravel Remover, Post-Smithing Enchants, Random Asylum Seekers, and much more
+- HapppySpud: Nether World Gen Gravel Remover (pre 1.12.11), Post-Smithing Enchants, Random Asylum Seekers, Gudis, and much more
 - Linkershim: Optimisations, Multiplayer Support and MANY other coding things
 - TankyAibem: Local Flavours, the system that lets villagers have favourite foods
 - Pepurion: Optimisations, Rose Models, and many coding things
@@ -22,6 +22,13 @@
 - fautore: Toggable Heart Container Loss
 - Movpasd: Biome and Foliage Colour Maps (Gradated) 
 - UncoiledYew19: Added some forgotten recipes for Wool, Concrete, and Poplar Logs
+- not-manu: Added the new GUIs seen in 1.12.11, and fixed some errant bugs
+- kadincool: Added the dye mixing recipes for brown and green
+- Doodlekittie: Made it so step height only works whilst sprinting
+- Valencia-oh: Allowed pigs to dig sand and coral (They also helped a lot with the Ecology based design I implemented)
+- pythonsnake602: Fixed bugs with the intrinsic enchant system
+- ThePinkPotato: Removed XP orbs and sounds
+- hominhlsStupid: Allowed a work around for milking cows with buckets
 - All of the translation volunteers
 - Thank you so much everyone!
 #### Assets
@@ -75,6 +82,9 @@ Their datapack: https://modrinth.com/datapack/purpurpacks-looting-shears?version
 alexin1337 for providing a framework for us to use shaders to hide the XP number via resource pack.
 Their RP: https://modrinth.com/resourcepack/no-xp-numbers
 Implementation done by HapppySpud
+
+AmberWat for providing a framework for unique chest sprites in vanilla
+Their project: https://github.com/AmberWat/NegativeSpaceFont)
 
 
 *NO ONE MENTIONED KNOWS OF ME OR CONDONES MY WORK. I just wanted to cite where my inspirations came from.

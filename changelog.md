@@ -24,6 +24,9 @@
   - And no, I can't tell if you're in surface water or cave water, sky light level goes below max when in water so I can't use that (if you know how lmk on the github!)
 - The Nether has Gravel again
   - I like the nether having gravel, I know it looks like soulsand, idk, Its chthonic to me
+- GUI for many many things polished and added (not-manu)
+  - Also some containers have unique sprites on them
+  - The Framework for this was provided by AmberWat's project [NegativeSpaceFont](https://github.com/AmberWat/NegativeSpaceFont)
 
 #### Small Tweaks and Additions
 - Buckets are now copper instead of Iron (Internet-Hyena + Me)
