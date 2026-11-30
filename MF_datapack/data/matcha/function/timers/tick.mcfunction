@@ -3,6 +3,7 @@
 execute as @a[scores={adamant_armour=4}] run function matcha:enchantment_effects/divinity
 execute as @a[scores={electrum_armour=4}] run function matcha:enchantment_effects/divinity
 execute as @a[scores={shakudo_regen=1..}] run function matcha:enchantment_effects/shakudo_effects/regeneration/apply
+execute as @a unless predicate matcha:armour_enchants/step_height run function matcha:enchantment_effects/step_height/remove
 
 function matcha:environmental/freezing_water/check_conditions
 execute as @a[predicate=matcha:in_village] at @s run function matcha:environmental/village/tick

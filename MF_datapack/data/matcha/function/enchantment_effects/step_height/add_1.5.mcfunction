@@ -1,0 +1,1 @@
+attribute @s minecraft:step_height modifier add matcha:step_height_intrinsic 1.5 add_value

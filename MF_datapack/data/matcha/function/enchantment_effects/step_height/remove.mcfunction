@@ -1,0 +1,1 @@
+attribute @s minecraft:step_height modifier remove matcha:step_height_intrinsic
