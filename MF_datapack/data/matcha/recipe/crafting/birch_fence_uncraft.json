@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":birch_planks",
+  "ingredients": [
+    "minecraft:birch_fence",
+    "minecraft:birch_fence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:birch_planks"
+  }
+}

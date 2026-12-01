@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":cobbled_deepslate",
+  "ingredients": [
+    "minecraft:cobbled_deepslate_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:cobbled_deepslate"
+  }
+}

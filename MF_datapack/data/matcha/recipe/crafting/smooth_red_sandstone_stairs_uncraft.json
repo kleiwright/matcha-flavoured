@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":smooth_red_sandstone",
+  "ingredients": [
+    "minecraft:smooth_red_sandstone_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:smooth_red_sandstone"
+  }
+}

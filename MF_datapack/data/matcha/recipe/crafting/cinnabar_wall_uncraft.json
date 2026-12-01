@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":cinnabar",
+  "ingredients": [
+    "minecraft:cinnabar_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:cinnabar"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":bamboo_planks",
+  "ingredients": [
+    "minecraft:bamboo_fence",
+    "minecraft:bamboo_fence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:bamboo_planks"
+  }
+}

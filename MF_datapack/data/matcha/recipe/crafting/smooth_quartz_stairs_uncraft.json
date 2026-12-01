@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":smooth_quartz",
+  "ingredients": [
+    "minecraft:smooth_quartz_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:smooth_quartz"
+  }
+}

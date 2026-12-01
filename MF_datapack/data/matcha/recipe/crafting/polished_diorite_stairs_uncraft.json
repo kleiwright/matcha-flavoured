@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":polished_diorite",
+  "ingredients": [
+    "minecraft:polished_diorite_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:polished_diorite"
+  }
+}

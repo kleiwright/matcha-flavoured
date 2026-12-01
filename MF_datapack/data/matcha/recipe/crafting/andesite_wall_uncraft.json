@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":andesite",
+  "ingredients": [
+    "minecraft:andesite_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:andesite"
+  }
+}

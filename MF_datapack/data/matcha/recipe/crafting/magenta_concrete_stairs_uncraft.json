@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":magenta_concrete",
+  "ingredients": [
+    "minecraft:magenta_concrete_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:magenta_concrete"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":polished_andesite",
+  "ingredients": [
+    "minecraft:polished_andesite_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:polished_andesite"
+  }
+}

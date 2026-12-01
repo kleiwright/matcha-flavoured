@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":warped_planks",
+  "ingredients": [
+    "minecraft:warped_fence",
+    "minecraft:warped_fence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:warped_planks"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":chiseled_quartz_block",
+  "ingredients": [
+    "minecraft:quartz_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:chiseled_quartz_block"
+  }
+}

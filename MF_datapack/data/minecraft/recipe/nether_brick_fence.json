@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "minecraft:nether_brick",
+    "W": "minecraft:nether_bricks"
+  },
+  "pattern": [
+    "W#",
+    "W#"
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:nether_brick_fence"
+  }
+}

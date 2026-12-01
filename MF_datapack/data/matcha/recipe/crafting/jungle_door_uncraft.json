@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":jungle_planks",
+  "ingredients": [
+    "minecraft:jungle_door"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:jungle_planks"
+  }
+}

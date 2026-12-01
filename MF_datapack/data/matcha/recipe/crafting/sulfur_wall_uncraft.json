@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":sulfur",
+  "ingredients": [
+    "minecraft:sulfur_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:sulfur"
+  }
+}

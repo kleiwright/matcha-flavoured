@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":tuff",
+  "ingredients": [
+    "minecraft:tuff_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:tuff"
+  }
+}

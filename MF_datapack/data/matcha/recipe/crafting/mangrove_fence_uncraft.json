@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":mangrove_planks",
+  "ingredients": [
+    "minecraft:mangrove_fence",
+    "minecraft:mangrove_fence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:mangrove_planks"
+  }
+}

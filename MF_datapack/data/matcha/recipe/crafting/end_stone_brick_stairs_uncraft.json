@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":end_stone_bricks",
+  "ingredients": [
+    "minecraft:end_stone_brick_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:end_stone_bricks"
+  }
+}

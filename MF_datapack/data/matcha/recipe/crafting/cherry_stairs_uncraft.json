@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":cherry_planks",
+  "ingredients": [
+    "minecraft:cherry_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:cherry_planks"
+  }
+}

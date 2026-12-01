@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":blue_concrete",
+  "ingredients": [
+    "minecraft:blue_concrete_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:blue_concrete"
+  }
+}

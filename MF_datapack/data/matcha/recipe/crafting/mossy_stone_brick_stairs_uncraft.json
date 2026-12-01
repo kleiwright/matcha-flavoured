@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":mossy_stone_bricks",
+  "ingredients": [
+    "minecraft:mossy_stone_brick_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:mossy_stone_bricks"
+  }
+}

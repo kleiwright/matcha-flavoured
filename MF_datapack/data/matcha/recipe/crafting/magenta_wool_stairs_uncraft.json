@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":magenta_wool",
+  "ingredients": [
+    "minecraft:magenta_wool_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:magenta_wool"
+  }
+}
