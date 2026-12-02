@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":sulfur_bricks",
+  "group": "sulfur_bricks",
+  "category": "building",
   "ingredients": [
     "minecraft:sulfur_brick_stairs"
   ],

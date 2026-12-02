@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "crimson_planks",
+  "type": "minecraft:crafting_shaped",
+  "group": "planks",
   "category": "building",
-  "ingredients": [
-    "minecraft:crimson_slab",
-    "minecraft:crimson_slab"
+  "key": {
+    "#": "minecraft:crimson_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "count": 1,

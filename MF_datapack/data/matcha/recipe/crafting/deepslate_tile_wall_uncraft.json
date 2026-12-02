@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":deepslate_tiles",
+  "group": "deepslate_tiles",
+  "category": "building",
   "ingredients": [
     "minecraft:deepslate_tile_wall"
   ],

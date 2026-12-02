@@ -27,6 +27,11 @@
 - GUI for many many things polished and added (not-manu)
   - Also some containers have unique sprites on them
   - The Framework for this was provided by AmberWat's project [NegativeSpaceFont](https://github.com/AmberWat/NegativeSpaceFont)
+- Almost every stair/slab/fence/gate/carpet/pressure_plate recipe has been changed (greetthemoth)
+  - All will now fit in a 2x2 area
+  - Most can be uncrafted
+  - Most made more efficient (aka 1:1 stair to plank)
+  - Its annoying but I think its good overall, it just takes getting used to
 
 #### Small Tweaks and Additions
 - Buckets are now copper instead of Iron (Internet-Hyena + Me)

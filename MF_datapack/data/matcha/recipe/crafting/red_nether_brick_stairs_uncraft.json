@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":red_nether_bricks",
+  "group": "red_nether_bricks",
+  "category": "building",
   "ingredients": [
     "minecraft:red_nether_brick_stairs"
   ],

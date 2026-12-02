@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":cinnabar",
+  "group": "cinnabar",
+  "category": "building",
   "ingredients": [
     "minecraft:cinnabar_stairs"
   ],

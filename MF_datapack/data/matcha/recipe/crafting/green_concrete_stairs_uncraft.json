@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":green_concrete",
+  "group": "concrete",
+  "category": "building",
   "ingredients": [
     "minecraft:green_concrete_stairs"
   ],

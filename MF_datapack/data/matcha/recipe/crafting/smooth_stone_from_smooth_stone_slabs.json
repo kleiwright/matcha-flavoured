@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "smooth_stone",
 	"category": "building",
-	"ingredients": [
-		"minecraft:smooth_stone_slab",
-		"minecraft:smooth_stone_slab"
+	"key": {
+		"#": "minecraft:smooth_stone_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:smooth_stone",

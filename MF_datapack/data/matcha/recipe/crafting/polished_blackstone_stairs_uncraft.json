@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":polished_blackstone",
+  "group": "polished_blackstone",
+  "category": "building",
   "ingredients": [
     "minecraft:polished_blackstone_stairs"
   ],

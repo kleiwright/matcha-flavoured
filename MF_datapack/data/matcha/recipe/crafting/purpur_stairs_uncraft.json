@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":purpur_block",
+  "group": "purpur_block",
+  "category": "building",
   "ingredients": [
     "minecraft:purpur_stairs"
   ],

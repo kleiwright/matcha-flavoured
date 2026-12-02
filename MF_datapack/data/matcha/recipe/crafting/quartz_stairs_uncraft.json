@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":chiseled_quartz_block",
+  "group": "chiseled_quartz_block",
+  "category": "building",
   "ingredients": [
     "minecraft:quartz_stairs"
   ],

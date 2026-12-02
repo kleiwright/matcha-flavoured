@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":gray_concrete",
+  "group": "concrete",
+  "category": "building",
   "ingredients": [
     "minecraft:gray_concrete_stairs"
   ],

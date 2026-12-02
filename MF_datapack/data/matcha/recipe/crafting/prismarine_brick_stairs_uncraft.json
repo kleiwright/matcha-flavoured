@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":prismarine_bricks",
+  "group": "prismarine_bricks",
+  "category": "building",
   "ingredients": [
     "minecraft:prismarine_brick_stairs"
   ],

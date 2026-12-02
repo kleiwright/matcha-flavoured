@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":cobblestone",
+  "group": "cobblestone",
+  "category": "building",
   "ingredients": [
     "minecraft:cobblestone_stairs"
   ],

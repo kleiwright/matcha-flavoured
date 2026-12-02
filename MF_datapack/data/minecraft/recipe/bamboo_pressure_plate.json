@@ -3,12 +3,10 @@
   "category": "redstone",
   "group": "wooden_pressure_plate",
   "key": {
-    "#": "minecraft:bamboo_planks",
-    "C": "minecraft:redstone"
+    "#": "minecraft:bamboo_slab"
   },
   "pattern": [
-    "##",
-    "C "
+    "##"
   ],
   "result": {
     "id": "minecraft:bamboo_pressure_plate"

@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":smooth_red_sandstone",
+  "group": "smooth_red_sandstone",
+  "category": "building",
   "ingredients": [
     "minecraft:smooth_red_sandstone_stairs"
   ],

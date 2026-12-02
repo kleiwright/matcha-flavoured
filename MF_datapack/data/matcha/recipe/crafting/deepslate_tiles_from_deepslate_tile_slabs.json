@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "deepslate_tiles",
 	"category": "building",
-	"ingredients": [
-		"minecraft:deepslate_tile_slab",
-		"minecraft:deepslate_tile_slab"
+	"key": {
+		"#": "minecraft:deepslate_tile_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:deepslate_tiles",

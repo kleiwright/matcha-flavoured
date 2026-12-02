@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":crimson_planks",
+  "group": "planks",
+  "category": "building",
   "ingredients": [
     "minecraft:crimson_fence_gate"
   ],

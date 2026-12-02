@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":purple_wool",
+  "group": "wool",
+  "category": "building",
   "ingredients": [
     "minecraft:purple_wool_stairs"
   ],

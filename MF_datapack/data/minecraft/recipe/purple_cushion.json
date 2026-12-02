@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "cushion",
+	"key": {
+		"#": "minecraft:purple_carpet"
+	},
+	"pattern": [
+		"##"
+	],
+	"result": {
+		"id": "minecraft:purple_cushion"
+	}
+}

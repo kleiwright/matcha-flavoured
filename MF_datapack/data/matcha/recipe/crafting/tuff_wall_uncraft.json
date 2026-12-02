@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":tuff",
+  "group": "tuff",
+  "category": "building",
   "ingredients": [
     "minecraft:tuff_wall"
   ],

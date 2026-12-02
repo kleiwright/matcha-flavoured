@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":end_stone_bricks",
+  "group": "end_stone_bricks",
+  "category": "building",
   "ingredients": [
     "minecraft:end_stone_brick_wall"
   ],

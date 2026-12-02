@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":polished_andesite",
+  "group": "polished_andesite",
+  "category": "building",
   "ingredients": [
     "minecraft:polished_andesite_stairs"
   ],

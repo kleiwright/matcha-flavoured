@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:crafting_shaped",
   "group": "concrete",
   "category": "building",
-  "ingredients": [
-    "minecraft:lime_concrete_slab",
-    "minecraft:lime_concrete_slab"
+  "key": {
+    "#": "minecraft:lime_concrete_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "count": 1,

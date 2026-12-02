@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":light_blue_concrete",
+  "group": "concrete",
+  "category": "building",
   "ingredients": [
     "minecraft:light_blue_concrete_stairs"
   ],

@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "mud_bricks",
 	"category": "building",
-	"ingredients": [
-		"minecraft:mud_brick_slab",
-		"minecraft:mud_brick_slab"
+	"key": {
+		"#": "minecraft:mud_brick_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:mud_bricks",

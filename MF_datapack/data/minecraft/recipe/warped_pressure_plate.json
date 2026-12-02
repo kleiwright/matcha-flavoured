@@ -3,12 +3,10 @@
   "category": "redstone",
   "group": "wooden_pressure_plate",
   "key": {
-    "#": "minecraft:warped_planks",
-    "C": "minecraft:redstone"
+    "#": "minecraft:warped_slab"
   },
   "pattern": [
-    "##",
-    "C "
+    "##"
   ],
   "result": {
     "id": "minecraft:warped_pressure_plate"

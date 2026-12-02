@@ -3,12 +3,10 @@
   "category": "redstone",
   "group": "wooden_pressure_plate",
   "key": {
-    "#": "minecraft:jungle_planks",
-    "C": "minecraft:redstone"
+    "#": "minecraft:jungle_slab"
   },
   "pattern": [
-    "##",
-    "C "
+    "##"
   ],
   "result": {
     "id": "minecraft:jungle_pressure_plate"

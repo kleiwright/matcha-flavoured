@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "stone_bricks",
 	"category": "building",
-	"ingredients": [
-		"minecraft:stone_brick_slab",
-		"minecraft:stone_brick_slab"
+	"key": {
+		"#": "minecraft:stone_brick_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:stone_bricks",

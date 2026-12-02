@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "cobblestone",
 	"category": "building",
-	"ingredients": [
-		"minecraft:cobblestone_slab",
-		"minecraft:cobblestone_slab"
+	"key": {
+		"#": "minecraft:cobblestone_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:cobblestone",

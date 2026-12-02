@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":prismarine",
+  "group": "prismarine",
+  "category": "building",
   "ingredients": [
     "minecraft:prismarine_wall"
   ],

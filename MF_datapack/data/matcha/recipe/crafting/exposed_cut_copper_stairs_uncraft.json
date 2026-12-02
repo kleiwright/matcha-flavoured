@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":exposed_cut_copper",
+  "group": "exposed_cut_copper",
+  "category": "building",
   "ingredients": [
     "minecraft:exposed_cut_copper_stairs"
   ],

@@ -1,12 +1,13 @@
 {
   "type": "minecraft:crafting_shaped",
-  "group": "woolen_carpet",
+  "group": "wool",
+  "category": "building",
   "key": {
     "#": "minecraft:purple_wool_slab"
   },
   "pattern": [
-    "# ",
-    "# "
+    "#",
+    "#"
   ],
   "result": {
     "count": 1,

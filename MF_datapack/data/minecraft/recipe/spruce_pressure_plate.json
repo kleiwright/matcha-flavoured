@@ -3,12 +3,10 @@
   "category": "redstone",
   "group": "wooden_pressure_plate",
   "key": {
-    "#": "minecraft:spruce_planks",
-    "C": "minecraft:redstone"
+    "#": "minecraft:spruce_slab"
   },
   "pattern": [
-    "##",
-    "C "
+    "##"
   ],
   "result": {
     "id": "minecraft:spruce_pressure_plate"

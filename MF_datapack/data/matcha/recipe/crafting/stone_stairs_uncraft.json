@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":stone",
+  "group": "stone",
+  "category": "building",
   "ingredients": [
     "minecraft:stone_stairs"
   ],

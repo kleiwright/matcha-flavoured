@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":warped_planks",
+  "group": "planks",
+  "category": "building",
   "ingredients": [
     "minecraft:warped_stairs"
   ],

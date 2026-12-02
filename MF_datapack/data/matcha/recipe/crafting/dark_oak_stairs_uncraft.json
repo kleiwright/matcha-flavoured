@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":dark_oak_planks",
+  "group": "planks",
+  "category": "building",
   "ingredients": [
     "minecraft:dark_oak_stairs"
   ],

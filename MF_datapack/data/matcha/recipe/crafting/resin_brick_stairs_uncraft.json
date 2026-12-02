@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":resin_bricks",
+  "group": "resin_bricks",
+  "category": "building",
   "ingredients": [
     "minecraft:resin_brick_stairs"
   ],

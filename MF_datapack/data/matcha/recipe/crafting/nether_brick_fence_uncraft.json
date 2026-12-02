@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":nether_bricks",
+  "group": "nether_bricks",
+  "category": "building",
   "ingredients": [
     "minecraft:nether_brick_fence",
     "minecraft:nether_brick_fence"

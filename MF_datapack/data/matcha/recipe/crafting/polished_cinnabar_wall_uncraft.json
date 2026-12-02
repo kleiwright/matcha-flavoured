@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":polished_cinnabar",
+  "group": "polished_cinnabar",
+  "category": "building",
   "ingredients": [
     "minecraft:polished_cinnabar_wall"
   ],

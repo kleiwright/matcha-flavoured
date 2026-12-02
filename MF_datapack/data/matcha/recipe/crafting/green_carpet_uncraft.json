@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
-  "group": ":green_wool_slab",
+  "group": "wool_slab",
+  "category": "building",
   "key": {
     "#": "minecraft:green_carpet"
   },

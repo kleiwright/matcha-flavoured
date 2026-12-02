@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":blackstone",
+  "group": "blackstone",
+  "category": "building",
   "ingredients": [
     "minecraft:blackstone_wall"
   ],

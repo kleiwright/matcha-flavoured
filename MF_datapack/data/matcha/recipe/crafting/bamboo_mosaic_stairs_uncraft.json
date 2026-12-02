@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
-  "group": ":bamboo_mosaic",
+  "group": "planks",
+  "category": "building",
   "ingredients": [
     "minecraft:bamboo_mosaic_stairs"
   ],
