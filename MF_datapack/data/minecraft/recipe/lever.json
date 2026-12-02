@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "#": "minecraft:stone",
+    "X": "minecraft:stick",
+    "C": "minecraft:redstone"
+  },
+  "pattern": [
+    " X",
+    "C#"
+  ],
+  "result": {
+    "id": "minecraft:lever"
+  }
+}

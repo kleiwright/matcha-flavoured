@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "L": "minecraft:dead_bush",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SS",
+    "LL"
+  ],
+  "result": {
+    "id": "minecraft:campfire"
+  }
+}

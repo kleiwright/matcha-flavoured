@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":dark_oak_planks",
+  "ingredients": [
+    "minecraft:dark_oak_door"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:dark_oak_planks"
+  }
+}

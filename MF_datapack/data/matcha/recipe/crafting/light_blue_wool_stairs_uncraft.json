@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":light_blue_wool",
+  "ingredients": [
+    "minecraft:light_blue_wool_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:light_blue_wool"
+  }
+}

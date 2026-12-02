@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":spruce_planks",
+  "ingredients": [
+    "minecraft:spruce_fence",
+    "minecraft:spruce_fence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:spruce_planks"
+  }
+}

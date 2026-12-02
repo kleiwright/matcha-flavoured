@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":acacia_planks",
+  "ingredients": [
+    "minecraft:acacia_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:acacia_planks"
+  }
+}

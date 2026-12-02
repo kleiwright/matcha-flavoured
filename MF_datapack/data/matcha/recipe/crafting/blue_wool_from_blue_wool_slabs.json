@@ -1,10 +1,12 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "wool",
-  "category": "building",
-  "ingredients": [
-    "minecraft:blue_wool_slab",
-    "minecraft:blue_wool_slab"
+  "type": "minecraft:crafting_shaped",
+  "group": "woolen_carpet",
+  "key": {
+    "#": "minecraft:blue_wool_slab"
+  },
+  "pattern": [
+    "# ",
+    "# "
   ],
   "result": {
     "count": 1,

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":gray_wool",
+  "ingredients": [
+    "minecraft:gray_wool_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:gray_wool"
+  }
+}

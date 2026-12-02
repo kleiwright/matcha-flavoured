@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":pink_concrete",
+  "ingredients": [
+    "minecraft:pink_concrete_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:pink_concrete"
+  }
+}

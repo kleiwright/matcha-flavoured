@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":pale_oak_planks",
+  "ingredients": [
+    "minecraft:pale_oak_fence",
+    "minecraft:pale_oak_fence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:pale_oak_planks"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":sulfur_bricks",
+  "ingredients": [
+    "minecraft:sulfur_brick_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:sulfur_bricks"
+  }
+}

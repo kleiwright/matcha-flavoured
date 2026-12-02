@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":deepslate_tiles",
+  "ingredients": [
+    "minecraft:deepslate_tile_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:deepslate_tiles"
+  }
+}

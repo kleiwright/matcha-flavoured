@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": ":resin_bricks",
+  "ingredients": [
+    "minecraft:resin_brick_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:resin_bricks"
+  }
+}

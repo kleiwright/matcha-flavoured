@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": ":yellow_wool_slab",
+  "key": {
+    "#": "minecraft:yellow_carpet"
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:yellow_wool_slab"
+  }
+}
