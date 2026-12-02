@@ -54,6 +54,7 @@
   - The first time you do this, a little victory song will play
   - I will add adv in the future to make this more clear for first-time players, but Im waiting on the Update ecologic since the langs will get all kinds of messed up
 - Shelf Mushrooms are now an ingredient, and 3 new foods with it
+- Trailblazer and Soulspeed no longer take durability
 
   
 ### Bug Fixes
