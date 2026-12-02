@@ -119,7 +119,7 @@
       {
         "effect": {
           "type": "minecraft:change_item_damage",
-          "amount": 1.0
+          "amount": 0.25
         },
         "requirements": {
           "type": "minecraft:all_of",
