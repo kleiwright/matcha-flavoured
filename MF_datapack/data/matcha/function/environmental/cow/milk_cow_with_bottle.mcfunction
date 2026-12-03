@@ -1,4 +1,3 @@
-
 # Add milking tag, so the current cow that is being milked, can be tracked easier
 execute as @e[type=minecraft:cow,distance=..8] run execute if data entity @s {InLove:600} run tag @s add milking
 execute as @n[type=minecraft:cow,distance=..8,tag=milking] run data merge entity @s {InLove:0}
@@ -10,7 +9,7 @@ execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches ..0 run give @s glass_bottle 1
 
 # Give a milk bottle if the cow has milk in the reserve
-execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run loot give @s loot matcha:food/matcha/milk_bottle
+execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run function matcha:helper/alt_give {lt: "matcha:food/matcha/milk_bottle"}
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run playsound minecraft:item.bottle.fill player
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run scoreboard players remove @n[type=minecraft:cow,tag=milking] matcha.milk_reserve 1
 

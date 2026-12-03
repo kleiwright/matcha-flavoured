@@ -4,7 +4,7 @@ execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches ..0 run give @s bucket 1
 
 # Give a milk bucket if the cow has milk in the reserve
-execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run loot give @s loot matcha:food/minecraft/milk_bucket
+execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run function matcha:helper/alt_give {lt:"matcha:food/minecraft/milk_bucket"}
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run playsound minecraft:entity.cow.milk player
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches 1.. run scoreboard players remove @n[type=minecraft:cow,tag=milking] matcha.milk_reserve 4
 # Yes, the milking reserve can go negative
