@@ -1,3 +1,7 @@
+# Add cow to scoreboard if not in it
+# Just made it 0 for now
+execute as @n[type=minecraft:cow,distance=..8,tag=milking] run scoreboard players set @s matcha.milk_reserve 0
+
 # If the cow has no milk left, give them the bucket back, and make the cow angry!
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches ..0 run damage @n[type=minecraft:cow,tag=milking] 0.1
 execute if score @n[type=minecraft:cow,tag=milking] matcha.milk_reserve matches ..0 run execute at @n[type=minecraft:cow,tag=milking] run particle angry_villager ~ ~1 ~ .3 .1 .3 0.1 1 normal
