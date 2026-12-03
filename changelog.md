@@ -12,6 +12,7 @@
   - This intrinic was moved from the sturdy leather boots, to the pants
   - This means you can't walk over fences anymore
   - If you want a step height total of >1m, you'll have to find them in structures
+- Step Height Intrinsic now only applies while sprinting (Doodlekittie)
 - Dogs can now eat plants
   - Baked Potatoes, Sweet Berries, Berry Mash, Baked Apples, Apples, Baked Pumpkin, Golden carrots, and Carrots (Dakota's favourite veg c:)
   - Tomatoes were not added because they are toxic to dogs (dont give your dogs nightshades or alliums!)
