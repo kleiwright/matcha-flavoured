@@ -514,6 +514,7 @@ Picky Cattle : Unlike other animals, Cattle are only sated on their own terms. P
     - Real Boss fight
     - Wither Tabula and the Wither Heart
     - Aspects
+    - THe wither should radiate DOOM. And summon mummy skeletons that inflict weakness, 8 armour-piercing damage
 
 - Combat
     - Wood, Copper, Iron, Steel Shields
