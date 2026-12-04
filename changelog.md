@@ -302,9 +302,9 @@ For the Winter Drop
 - All Animal Overhauls
 - Gudis
 - Kettles and Drinks
-- Tool Levelling
-- Removing Mending
+- Equipment Levelling
 - _MAYBE_ Vermeil
+- Maybe Camp Changes and Silver Nuggets
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
