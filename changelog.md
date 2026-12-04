@@ -34,9 +34,15 @@
   - Its annoying but I think its good overall, it just takes getting used to
 - Frostbite can spawn in Snowy beaches and Groves unlike vanilla
 
-  
+
 ### Bug Fixes
 - "Three in One?" Adv now includes hepatizon mattocks and dolabras
+
+### Nerfs
+- Elder Guardians now only drop 1 pith per
+  - I thought there was only 1 Elder guardian per temple bc I never visit them whoops
+  - Ill redo the Ocean Temple at another time (Update Adventure) to make the guardian a bit more special and Ill re-buff the drops then
+- Ocean Monuments are now more rare (About half as common)
 
 ### Technical Improvements & Changes
 - Removed matcha_item/* namespace and the functions that were in it (FOR NOW)
@@ -52,6 +58,7 @@
   - And Husk spawning Removed
   - Husks will still spawn, but the new husk spawning mechanic means that a spawning pool is no longer needed. I will remove husks from other biomes later
 - Ice Cave biome file added. I changed the colours a bit, to be less saturated (Im sorry I hate colour)
+- Ice Caves biome added to fishing LT
 
 ### Adding soon but not yet
 - Early game frost prot armour (Still working it out, I don't want wool armour, but we might end up doing that)
