@@ -34,7 +34,10 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - If you are having major performance concerns (esp on a server) this may a big reason.
         - The major performance cost is only when you move out of their range, ie more than 32 blocks away. You may notice some sputtering. But otherwise the performance is the same as before the 26.3 update in terms of pathing, that hasn't changed
         - We worked hard to optimise this, but I can see someone who has a million cows being confused why all the sudden their TPS went crazy when they left the farm
-
+- Mending has been Removed
+    - With infinite repairs and a focus away from mob grinders, mending doesn't make sense in a pack like this
+    - If this makes you very upset, please go to the Github and let me know how you feel. BUT I only ask one thing first
+    - Play with it, and see if you miss it.
 
 #### Spoilers from here on (have fun puzzling this stuff out on your own!)
 - Chicken Overhaul
@@ -268,151 +271,58 @@ For the Winter Drop
 # DOCKET 
 - Update cow and pig fed effects to be the same file structure
 
+- Prayer of Lu Ban should be made useful again
+
 - Add Saddles to Dungeon LT
 - Add Cocoa beans to Dungeon LT
 - Enchanted Sugar Cubes
+
+- Advancements (With songs, but parsed down a bit)
 
 - When done with brewing
 - Update Iglu potion with a sparkling Crimson Kombucha
 - Update Rind Jam, Melon sorbet, Brownie, Chocolate Chip Cookie
 
+- WAIT FOR THIS UNTIL POST 26.4!!! ----------------- \/  \/  \/  \/
+
 - Nerf Engineer
+- Nerf Shepherd
+- Nerf most trades to be more expensive
+- Add Bulk Cobblestone
+
+- Make a way for the farmer to sell and "breed" different cultivars, EX. giving an egg and a special item (not obol) will give a small egg with lore "Curious" 
+
+- 
 
 ## BUGS
 - FISHING IS FUCKED!!!!!!!!! I made some changes in main for quality and weights, those might not have been carried over
 
 
-## Stretch
-- More in-depth sheep happiness, LT changes (wool) and nerf shepherd
-
+## What will the Update Ecologic Have?
+- All Animal Overhauls
+- Gudis
+- Kettles and Drinks
+- Tool Levelling
+- Removing Mending
+- _MAYBE_ Vermeil
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Next Update
 
-### Chicken Overhaul
-The update no one asked for!
-- More "chickens" have been added, and spawn only at their corresponding home
-- Chickens no longer give live birth, but its still good to feed them
-- Pay attenion not only to the plumage and species of "chicken" but also **their behaviour**, this will affect their drops
-    - There are 4 different behaviours right now, each give different loot, so pay attention to your birds and see which ones would be worth taking back to your base. After all, like dogs, domestication makes chickens stupid as hell
-
 #### TO BE IMPLMENETED
-- Chickens no longer spawn normally, aka, no spawning randomly on grass
-    - There are 4 different behaviour types
-        - MAKE SURE the rascal runs fast, and the curious wanders far from its home
-    - Make a way for the farmer to sell and "breed" different cultivars, EX. giving an egg and a special item (not obol) will give a small egg with lore "Curious" 
-    - Home-builders make nests ONCE, the type is then removed and replaced with mama type
-        - Check to see if a nest can be made (on looong timer, maybe similar to WT summon?), then make the nest, remove the tag
-    - Home-builders have no home spot, they will roam far, and once they turn into a mama, summon three baby chicks, two of the chicks can grow up, one is age-locked
-    - Anti-slaughter design
-        - If a chicken is on a hopper, AND if there is more than x chickens too close, it dies (One of your chickens was squished too tighly, and died)
-        - Or something like that
-        - Maybe all of them get poison? And if piosoned with a tag, they only drop rotten eggs, and trash feathers
-
-Running into a problem here
-Chickens, in response to cows, were meant to plant grasses
-But if we let them do that, they shouldn't also be able to eat grasses
-
-
-
-
-
-
 
 - Pigs
     - Pig nests, pigs still spawn naturally?
     - Pigs don't live in open fields
     - Pigs should mirror cows, and on digging, perform a check, if they are muddy and digging, they become happy
-- Cows
-    - A trough (cow feeder) which sets cow's home_pos
-    - Two timers, a happy timer, happy cows wander far drop more items, when it is out, the cow home_radius will be set to 3
-    - A check food timer? Happens not as often, and should only happen if close to home_pos. Will scan the block in front to see if there is food, if so, it will be happy again, and wander away (home_radius:~70) 
-    - Or the trough has a timer and commands cows within its radius to look for food
-    - Cows should not be able to be happy unless at least 20 blocks from the trough, so they need trough food, and they need distance from the trough food
-    - Maybe you can feed it straw to tell how happy it is? And it tells you what the cow needs to be happy
-    - Maybe there should be a cooldown on milk prod
-
-    - Restarting
-    - Cows have two tags, Fed and Happy
-    - Fed means they have fed on a trough
-    - Happy means they have the Fed tag, AND, are far away from the trough
-    - Cows have a grazing timer, this timer does graze grass, but is primarily used to check these two tags
-
-    - Recap
-    - A trough is placed, all cows within range (~70 blocks) set their home_pos to it, and when placed home_radius 3
-    - Cows go to the trough
-    - Every 30s~1 min, the trough tell all cows[tag=!fed] within ~4m to try and eat
-        - If the cows home_pos is not set, it will set it to the trough. Natural cows, unlike all other animals have no default home_pos
-    - Every cow checks the block in front of it, to see if it is a hay bale, if so, it eats it
-    - After it eats, set home_radius to 50~70m 
-    - Every 1.5~2.5 min a grazing check runs
-        - Grazing adds 1n to milking value
-    - If the cow can graze, check Fed tag
-    - If fed, and too close, run angry villager particle
-    - If the cow is far from the trough, (at least ~15m?) display happy particles, and add happy tag and remove fed tag
-    - Every 20-30 min a happy check is run
-    - If happy, remove happy tag, and sets home_radius to 3, maybe display angry particle
-    - Happy cows drop more loot
-        - Cold cows get +x -cold penalty, Warm cows get +x +warm bonus
-
-    - All cows have a milking value
-    - Default is like 8, but has no max value, when happy +8
-        - Cold cows get +x +cold bonus, Warm cows get +x -warm penalty
-    - This is an int scoreboard. One bucket use, takes 4n away, one bottle use takes 1n away
-    - This number can be negative!!! (Debt for taking too much milk)
-    - When milking at negative value, cow is hurt, and shows angry particles
-
-    - Cows can only be bred with hay bales, straw is only used to induce grazing (will -n cooldown value much less than pigs do)
-    - Straw will tell you if a cow is happy or not, also maybe some indication of the milking value (CAN'T cant disable the default breeding particles)
-
-- General Loottables
-    - All animals drop almost nothing without being happy
-    - Cows will drop tattered leather unless happy
-        - Maybe cows drop raw flesh normally, and when happy drop Raw Prime Steak, raw prime steak can be crafted into 2-4 raw flesh "" cooked
-    - Pigs drop less meat unless muddy
-        - "" Pigs, drop Raw Prime Porkchop
-
-
-- Mooshroom
-    - I dont want to do anythign with them rn. But also 
-    - REMOVE MILKING ABILITY makes it too easy to get food, if you want, add a cooldown
-
-
-- Farmer Hat, made with wheat and helps with animals!...somehow
 
 
 ### Kettles & Tea
-- Melon -> Watermelon Tea -> Watermelon Wine
-- Pumpkin -> Pumpkin Spice Latte -> Pumpkin Kombucha 
-- Shelf Mushroom -> "" Tea -> Shelf Mushroom Kombucha
-- "" Mushroom -> "" Tea -> "" Kombucha
-- Coco Beans -> Hot Chocolate -> Tejate
-- Apple -> Apple Juice -> Apple Cider
-- Honey Ginger Tea -> Mead
-- Carrot -> Carrot Juice -> Gajar Kanji
-- Potato -> Potato Milk -> Poitin
-- Glowberry Tea -> Glowberry Wine
-- Sweet Berry Tea -> Sweet Berry Wine
-- Tomato Juice -> Tomato Wine
-- Chorus Tea -> Chorus Wine
-- Grain -> Beer -> Bourbon
-
-"Putrid" Descriptor added to fermented version for lingering potions
 
 - Villager sells
     - "A Teamasters guide to Excellent Steeping"
     - Tells you the base mechanics with pictures?? I don't want text, maybe a map
-
-- Structure
-    - Teas focus on effects, food focuses on hearts
-    - Tea .5h - 1:00 
-    - Fermented 1 - 5:00 
-    - Bubbling 0 - 5:00 at Lvl2 
-
-    - Cooked 1h - ~10-30s
-    - Pickled 2h - 1-3 min
-    - Meal 4-5h - 3-5 min
 
 ### Aspects
 - Allows you to extract intrinsics from certain alloys, post-end enchanting
@@ -442,15 +352,6 @@ But if we let them do that, they shouldn't also be able to eat grasses
 - Add in TankyAibem & Linkershim's dope ass portal things
 - Polish-up villages
 - Abbey, but better c:
-### The Bird Project
-- Birds no longer give live birth
-- Disable breeding, let chickens only come from eggs
-- Add all eggs to farmer trade 1c + Egg -> Fertilised Egg
-- Roosts for all birds
-    - Have different prefabs for each bird type. All birds will set their roost to the roost mama (or marker)
-    - Have baby chicks that never grow up, but can be fed golden dandelions
-    - OR a random tick thing (timer at some large time) that allows chicken to reproduce if no entities nearby are babies, and maybe if there are only few chickens (~<5-8) (STRETCH)
-    - Could change raw chicken to chicken cutlet, allows happy chickens (happiness score increase if fed and cooldown is not reached) to drop more product (STRETCH) 
 
 ### Villages and Structures
 - Structure stacking for villages (AKA Village clusters)
@@ -480,27 +381,8 @@ But if we let them do that, they shouldn't also be able to eat grasses
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 ## Low-Priority Bugs
 - Villager Gift LT (Toolsmith give stone tools, laaame)
-
-## Difficulty scaling
-- Use current_difficulty scoreboard to track individual difficulty, this changes as the amount of hearts does
-- This difficulty setting is only (so far) to be used to track how many hearts a player looses on death
-- Max -> 3
-- 20+ -> 2
-- 10+ -> 1
-- Hard mode adds +1 to n
 
 ## Langs
 "options.difficulty.peaceful.info"
@@ -539,22 +421,11 @@ Picky Cattle : Unlike other animals, Cattle are only sated on their own terms. P
 - [Coffee] Barista: Brew every kind of Coffee
 - [Gay Wine] (Hidden) A True Drinkmaster: Concoct every Coffee, Tea, Kombucha, and Wine
 
+- Get Full Health Advancement
+- Craft a secret weapon advancemnt
+
+
 # Stretch / Back-burner
-
-### Piority Suggestions
-- A way for mob spawning to be turned back on (Goat horn) something using the dragon head
-
-## Small Additions
-
-## Medium Additions
-- "Have recipes or hints toward features appear in abandoned camp loot pools, or possibly other loot pools as well.
-- Have spawners (aside from dungeons, wait no LT can't read entity data...)
-    * I wanted to have a way for spawners to make mobs that won't drop anything, by spawning them with a tag
-    * But I tag can't influence loot tables I dont think.
-- Cats traded by farmer?
-- Wandering Trader trade more than just village maps
-- Netherite nuggets for repairing netherite
-
 
 ## Fun/Stretch Additions
 - Re-add Copper Horns, and leave sheet music as treasure, which can be smithed (???? like have one spawn egg as sheet msuic and give each an enchant or soemthing, trigger adv on craft, and merge the data)
@@ -581,14 +452,7 @@ Picky Cattle : Unlike other animals, Cattle are only sated on their own terms. P
 - Downgrade template to go from Netherite back to diamond if you don't like smelting
 - Wither dungeon (nether dungeon)
 
-##World Gen
-- Dense Poplars
-- Swampier Swamps
-
 ## Adv
-- Get Full Health Advancement
-- Craft a secret weapon advancemnt
-
 
 ## Textures
 - All beds are gone :c
