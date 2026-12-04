@@ -2,7 +2,7 @@
 Update Ecologic
 
 ### What I want from you
-Let me know if the new animal systems are fun/engaging! I've had a blast playing with them in my world, but I'm very biased. If you have ideas for sheep, let me know, I kind of left them untouched (Just like the spring drop :c ) If you have more ideas for ways that the mobs can play and interact with the player let me know. Datapacks are very limited but I managed to get away with quite a bit, I'm sure theres more we can do!
+Let me know if the new animal systems are fun/engaging! I've had a blast playing with them in my world, but I'm very biased. Datapacks are very limited but I managed to get away with quite a bit, I'm sure theres more we can do!
 
 ### Major Additions and Changes (Spoiler Free)
 - Update Ecologic
@@ -29,9 +29,9 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - Mojang recently made the decision to limit animal pathing if they are a certain distance away from the player.
     - "Persistent mobs' random walk/swim behaviors will now deactivate when players are not nearby, in the same way as non-persistent mobs."
     - Go look at my suggestion c: [Minecraft Suggestions Page](https://feedback.minecraft.net/hc/en-us/community/posts/50589049376909-follow-range-Attribute-should-modify-persistent-mobs-pathing-range)
-    - Either way, we have found a work around solution. Placing Troughs or roosts near your animals WILL MAKE THEM PERSISTENT
+    - Either way, we have found a work-around solution. Placing Troughs or roosts near your animals WILL MAKE THEM PERSISTENT
     - This means they will continue to path, even if you are not near them, if they are within render/sim distance.
-    - If you are having major performance concerns (esp on a server) this may a big reason.
+    - If you are having major performance concerns (esp on a server) this may be a big reason.
         - The major performance cost is only when you move out of their range, ie more than 32 blocks away. You may notice some sputtering. But otherwise the performance is the same as before the 26.3 update in terms of pathing, that hasn't changed
         - We worked hard to optimise this, but I can see someone who has a million cows being confused why all the sudden their TPS went crazy when they left the farm
 - Mending has been Removed
@@ -271,6 +271,8 @@ For the Winter Drop
 # DOCKET 
 - Update cow and pig fed effects to be the same file structure
 
+- Make sure when trough is removed that neaby animals are cleared of the tag, and display a particle
+
 - Prayer of Lu Ban should be made useful again
 
 - Add Saddles to Dungeon LT
@@ -292,7 +294,7 @@ For the Winter Drop
 
 - Make a way for the farmer to sell and "breed" different cultivars, EX. giving an egg and a special item (not obol) will give a small egg with lore "Curious" 
 
-- 
+- Phase out Nether Stars
 
 ## BUGS
 - FISHING IS FUCKED!!!!!!!!! I made some changes in main for quality and weights, those might not have been carried over
