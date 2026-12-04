@@ -15,7 +15,7 @@
 	"result": {
 		"components": {
 			"minecraft:stored_enchantments": {
-				"minecraft:mending": 1
+				"minecraft:protection": 4
 			},
 			"minecraft:item_name": {
 				"translate": "item.kleispack.blessing"

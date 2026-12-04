@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:set_enchantments",
+	"enchantments": {
+		"minecraft:mending": -1
+	},
+	"add": true
+}
