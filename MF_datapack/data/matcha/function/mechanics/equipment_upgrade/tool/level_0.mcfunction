@@ -1,0 +1,1 @@
+item modify entity @s weapon.mainhand matcha:equipment_upgrade/tool/level_0

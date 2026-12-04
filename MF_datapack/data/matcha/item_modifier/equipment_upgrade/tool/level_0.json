@@ -1,0 +1,6 @@
+{
+	"type": "minecraft:set_custom_data",
+	"tag": {
+		"level": 0
+	}
+}

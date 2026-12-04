@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:set_enchantments",
+	"enchantments": {
+		"matcha:electrum_tool": 2,
+		"minecraft:fortune": -1
+	},
+	"add": true
+}

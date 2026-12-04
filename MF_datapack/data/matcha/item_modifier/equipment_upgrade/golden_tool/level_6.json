@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:sequence",
+	"functions": [
+		"matcha:equipment_upgrade/register/level_6",
+		"matcha:equipment_upgrade/hone/efficiency",
+		"matcha:equipment_upgrade/hone/electrum_tool_2"
+	]
+}
