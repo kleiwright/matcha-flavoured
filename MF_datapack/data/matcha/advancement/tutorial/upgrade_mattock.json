@@ -36,6 +36,18 @@
 			"conditions": {
 				"recipes": "matcha:smithing/electrum_dolabra"
 			}
+		},
+		"hepatizon_mattock": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "matcha:smithing/hepatizon_mattock"
+			}
+		},
+		"hepatizon_dolabra": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "matcha:smithing/hepatizon_dolabra"
+			}
 		}
 	},
 	"display": {
@@ -69,7 +81,9 @@
 			"steel_dolabra",
 			"steel_mattock",
 			"electrum_dolabra",
-			"electrum_mattock"
+			"electrum_mattock",
+			"hepatizon_mattock",
+			"hepatizon_dolabra"
 		]
 	],
 	"rewards": {

@@ -36,7 +36,7 @@
 
   
 ### Bug Fixes
-- 
+- "Three in One?" Adv now includes hepatizon mattocks and dolabras
 
 ### Technical Improvements & Changes
 - Removed matcha_item/* namespace and the functions that were in it (FOR NOW)
