@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "raw_diamond_shard",
+	"ingredients": [
+		"minecraft:vindicator_spawn_egg"
+	],
+	"result": {
+		"id": "minecraft:evoker_spawn_egg",
+		"count": 9,
+		"components": {
+			"!minecraft:entity_data": {},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}

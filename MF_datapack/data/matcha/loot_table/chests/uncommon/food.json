@@ -1,0 +1,141 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sweet_berry_jam",
+					"weight": 10,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 3
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/glow_jam",
+					"weight": 10,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 4
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/canned_apples",
+					"weight": 6,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pickled_potatoes",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 3
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pickled_carrots",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 4
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pickled_tomatoes",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pumpkin_jam",
+					"weight": 5,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sparkling_hard_pumpkin_cider",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sparkling_watermelon_wine",
+					"weight": 4,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sparkling_hard_apple_cider",
+					"weight": 3,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 2
+						}
+					}
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/uncommon/food"
+}

@@ -8,17 +8,19 @@
 					"type": "minecraft:loot_table",
 					"value": "matcha:equipment/horse_armour/leather",
 					"weight": 35,
-                    "quality": -1
+                    "quality": -2
 				},
 				{
 					"type": "minecraft:loot_table",
 					"value": "matcha:equipment/horse_armour/copper",
-					"weight": 25
+					"weight": 25,
+                    "quality": -1
 				},
                 {
 					"type": "minecraft:loot_table",
 					"value": "matcha:equipment/horse_armour/gold",
-					"weight": 10
+					"weight": 10,
+                    "quality": -1
 				},
 				{
 					"type": "minecraft:loot_table",

@@ -1,0 +1,61 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_11",
+                    "quality": -1
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_13",
+                    "quality": -1
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_blocks"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_cat"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_chirp"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_far"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_mall"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_mellohi"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_stal"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_strad"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_wait"
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_ward"
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:music_discs/basic_discs"
+}

@@ -1,0 +1,47 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:flint_and_steel"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:bucket"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:map"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:spyglass"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:lead",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 4
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/copper/shears"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/compass/any_weighted"
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/common/horse_items"
+}

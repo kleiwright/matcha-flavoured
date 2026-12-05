@@ -1,0 +1,61 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sweet_berry_jam",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/glow_jam",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/canned_apples",
+					"weight": 6
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pickled_potatoes",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pickled_carrots",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pickled_tomatoes",
+					"weight": 8
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/pickled_shelf_mushroom",
+					"weight": 8
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sparkling_hard_pumpkin_cider",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sparkling_watermelon_wine",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/matcha/sparkling_hard_apple_cider",
+					"weight": 3
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/common/food"
+}

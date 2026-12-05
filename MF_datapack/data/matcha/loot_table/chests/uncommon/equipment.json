@@ -1,0 +1,32 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/copper/equipment",
+					"weight": 10,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/gold/equipment",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/iron/equipment",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/diamond/equipment",
+					"weight": 2
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/uncommon/equipment"
+}

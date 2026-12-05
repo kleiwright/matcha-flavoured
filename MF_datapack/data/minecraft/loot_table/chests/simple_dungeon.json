@@ -2,284 +2,153 @@
 	"type": "minecraft:chest",
 	"pools": [
 		{
-			"bonus_rolls": 0,
+			"rolls": 1,
 			"entries": [
 				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/junk"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/seeds",
+					"weight": 3
+				},
+				{
 					"type": "minecraft:item",
+					"name": "minecraft:cocoa_beans",
+					"weight": 1,
 					"modifier": {
-						"add": false,
+						"type": "minecraft:set_count",
 						"count": {
 							"type": "minecraft:uniform",
-							"max": 5,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:leather",
-					"weight": 20
+							"min": 1,
+							"max": 4
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:jungle_log",
+					"weight": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/food"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/ores",
+					"weight": 3,
+					"quality": -1
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/golden_apple",
-					"weight": 15
+					"value": "matcha:chests/uncommon/ores",
+					"weight": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 1,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/horse_items",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/uncommon/horse_items",
+					"weight": 1,
+					"quality": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 1,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/equipment",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:enchant_randomly",
+						"options": "#minecraft:on_random_loot"
+					}
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 1,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/discs",
+					"weight": 2
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 5,
+					"quality": -1
 				},
 				{
 					"type": "minecraft:loot_table",
 					"value": "matcha:food/minecraft/enchanted_golden_apple",
-					"weight": 2
+					"weight": 1
 				},
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:music_disc_otherside",
-					"weight": 2
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:music_disc_13",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:music_disc_cat",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:name_tag",
-					"weight": 20
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:golden_horse_armor",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:copper_horse_armor",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:iron_horse_armor",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:diamond_horse_armor",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:item",
+					"name": "minecraft:book",
+					"weight": 10,
 					"modifier": {
 						"type": "minecraft:enchant_randomly",
 						"options": "#minecraft:on_random_loot"
-					},
-					"name": "minecraft:book",
-					"weight": 10
-				}
-			],
-			"rolls": {
-				"type": "minecraft:uniform",
-				"max": 3,
-				"min": 1
-			}
-		},
-		{
-			"bonus_rolls": 0,
-			"entries": [
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:raw_iron",
-					"weight": 10
+					}
 				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:raw_gold",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/bread",
-					"weight": 20
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:wheat",
-					"weight": 20
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:bucket",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:glowstone_dust",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:coal",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:melon_seeds",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:pumpkin_seeds",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:beetroot_seeds",
-					"weight": 10
-				}
-			],
-			"rolls": {
-				"type": "minecraft:uniform",
-				"max": 4,
-				"min": 1
-			}
-		},
-		{
-			"bonus_rolls": 0,
-			"entries": [
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 8,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:bone",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 8,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:gunpowder",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"add": false,
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 8,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:string",
-					"weight": 10
-				}
-			],
-			"rolls": 3
-		},
-		{
-			"rolls": {
-				"type": "minecraft:uniform",
-				"min": 0,
-				"max": 1
-			},
-			"entries": [
 				{
 					"type": "minecraft:loot_table",
 					"value": "matcha:treasure/enoch",
-					"weight": 1
+					"weight": 5
 				},
 				{
 					"type": "minecraft:loot_table",
 					"value": "matcha:treasure/crystal_heart",
-					"weight": 1
+					"weight": 10
 				}
 			]
 		}

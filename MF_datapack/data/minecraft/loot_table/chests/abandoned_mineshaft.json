@@ -2,180 +2,50 @@
 	"type": "minecraft:chest",
 	"pools": [
 		{
+			"rolls": 1,
 			"entries": [
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/golden_apple",
-					"weight": 20
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/enchanted_golden_apple",
-					"weight": 1,
-					"quality": 1
+					"value": "matcha:chests/common/junk",
+					"weight": 2
 				},
 				{
 					"type": "minecraft:item",
+					"name": "minecraft:cobblestone",
 					"modifier": {
-						"type": "minecraft:enchant_randomly",
-						"options": "#minecraft:on_random_loot"
-					},
-					"name": "minecraft:book",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:equipment/iron/equipment",
-					"weight": 20,
-					"quality": -1,
-					"modifier": {
-						"type": "minecraft:enchant_randomly",
-						"options": "#minecraft:on_random_loot"
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 6
+						}
 					}
 				},
 				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:food/recipe/gnocchi",
-					"weight": 5
+					"type": "minecraft:item",
+					"name": "minecraft:oak_log",
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 3
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:torch",
+					"modifier": {
+						"count": {
+							"type": "minecraft:uniform",
+							"max": 24,
+							"min": 12
+						},
+						"type": "minecraft:set_count"
+					}
 				}
-			],
-			"rolls": 1
-		},
-		{
-			"entries": [
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 5,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:raw_iron",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 3,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:raw_gold",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 9,
-							"min": 4
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:gunpowder",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 9,
-							"min": 4
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:lapis_lazuli",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:materials/raw_diamond",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"weight": 3
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 8,
-							"min": 3
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:coal",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/bread",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/glow_berries",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:melon_seeds",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:pumpkin_seeds",
-					"weight": 10
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 4,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:beetroot_seeds",
-					"weight": 10
-				}
-			],
-			"rolls": {
-				"type": "minecraft:uniform",
-				"max": 8,
-				"min": 5
-			}
+			]
 		},
 		{
 			"entries": [
@@ -230,50 +100,143 @@
 					},
 					"name": "minecraft:activator_rail",
 					"weight": 5
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 16,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:torch",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"condition": {
-						"type": "minecraft:location_check",
-						"predicate": {
-							"biomes": "minecraft:sulfur_caves"
-						}
-					},
-					"name": "minecraft:music_disc_bounce",
-					"weight": 10
 				}
 			],
-			"rolls": 3
+			"rolls": 2
 		},
 		{
-			"rolls": {
-				"type": "minecraft:uniform",
-				"min": 0,
-				"max": 1
-			},
+			"rolls": 1,
 			"entries": [
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/enoch",
+					"value": "matcha:chests/common/seeds",
+					"weight": 5
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/minecraft/glow_berries",
+					"weight": 8,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 1,
+							"max": 4
+						}
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/recipe/gnocchi",
 					"weight": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/uncommon/food",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/minecraft/bread",
+					"weight": 1,
+					"quality": -1,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 5
+						}
+					}
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/uncommon/ores",
+					"weight": 3,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/rare/ores",
+					"weight": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 1,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/uncommon/equipment",
+					"weight": 2,
+					"modifier": {
+						"type": "minecraft:enchant_randomly",
+						"options": "#minecraft:on_random_loot"
+					}
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 2,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/discs",
+					"weight": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 3,
+					"quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:food/minecraft/enchanted_golden_apple",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:book",
+					"weight": 10,
+					"modifier": {
+						"type": "minecraft:enchant_randomly",
+						"options": "#minecraft:on_random_loot"
+					}
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:treasure/enoch",
+					"weight": 5
 				},
 				{
 					"type": "minecraft:loot_table",
 					"value": "matcha:treasure/crystal_heart",
-					"weight": 1
+					"weight": 8
 				}
 			]
 		}

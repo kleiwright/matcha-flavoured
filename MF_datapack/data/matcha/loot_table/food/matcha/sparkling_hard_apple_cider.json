@@ -1,0 +1,56 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:splash_potion",
+					"modifier": [
+						{
+							"type": "minecraft:set_components",
+							"components": {
+								"minecraft:item_model": "matcha:sparkling_hard_apple_cider",
+								"minecraft:custom_name": {
+									"translate": "item.kleispack.sparkling_hard_apple_cider",
+									"italic": false
+								},
+								"minecraft:lore": [
+									{
+										"translate": "effect.kleispack.regeneration",
+										"with": ["5:00"],
+										"color": "#e85e8f",
+										"italic": false
+									}
+								],
+								"minecraft:potion_contents": {
+									"potion": "minecraft:awkward",
+									"custom_color": 14725422,
+									"custom_effects": [
+										{
+											"id": "minecraft:regeneration",
+											"amplifier": 0,
+											"duration": 6000,
+											"show_particles": true,
+											"show_icon": true
+										}
+									]
+								},
+								"minecraft:tooltip_display": {
+									"hidden_components": [
+										"minecraft:potion_contents"
+									]
+								},
+								"minecraft:max_stack_size": 64,
+								"minecraft:custom_data": {
+									"version": 1
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}

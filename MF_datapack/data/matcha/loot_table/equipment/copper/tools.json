@@ -1,0 +1,30 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/copper/pickaxe"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/copper/shovel"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/copper/hoe"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/copper/mattock"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/copper/dolabra"
+				}
+			]
+		}
+	]
+}

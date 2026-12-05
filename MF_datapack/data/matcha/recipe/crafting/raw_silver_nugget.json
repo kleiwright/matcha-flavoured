@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "raw_silver_nugget",
+	"ingredients": [
+		"minecraft:prismarine_crystals"
+	],
+	"result": {
+		"id": "minecraft:pillager_spawn_egg",
+		"count": 9,
+		"components": {
+			"!minecraft:entity_data": {},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	}
+}

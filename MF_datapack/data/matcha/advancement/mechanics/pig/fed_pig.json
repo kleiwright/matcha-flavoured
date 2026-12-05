@@ -18,6 +18,6 @@
 		}
 	},
 	"rewards": {
-		"function": "matcha:environmental/pig/forbid_breeding"
+		"function": "matcha:environmental/pig/fed_pig"
 	}
 }

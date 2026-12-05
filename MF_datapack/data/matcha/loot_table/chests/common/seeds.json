@@ -1,0 +1,82 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:wheat",
+					"weight": 25,
+                    "quality": -1,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 2,
+							"max": 5
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:wheat_seeds",
+					"weight": 25,
+					"modifier": {
+						"type": "minecraft:set_count",
+						"count": {
+							"type": "minecraft:uniform",
+							"min": 4,
+							"max": 12
+						}
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:melon_seeds",
+                    "quality": 1,
+					"weight": 10,
+					"modifier": {
+						"add": false,
+						"count": {
+							"type": "minecraft:uniform",
+							"max": 4,
+							"min": 2
+						},
+						"type": "minecraft:set_count"
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:pumpkin_seeds",
+					"weight": 10,
+					"modifier": {
+						"add": false,
+						"count": {
+							"type": "minecraft:uniform",
+							"max": 4,
+							"min": 2
+						},
+						"type": "minecraft:set_count"
+					}
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:beetroot_seeds",
+                    "quality": 1,
+					"weight": 10,
+					"modifier": {
+						"add": false,
+						"count": {
+							"type": "minecraft:uniform",
+							"max": 4,
+							"min": 2
+						},
+						"type": "minecraft:set_count"
+					}
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/common/seeds"
+}

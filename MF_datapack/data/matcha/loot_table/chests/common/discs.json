@@ -1,0 +1,32 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:music_disc/basic_discs",
+					"weight": 8
+				},
+                {
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_otherside",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:music_disc_bounce",
+					"weight": 5,
+					"condition": {
+						"type": "minecraft:location_check",
+						"predicate": {
+							"biomes": "minecraft:sulfur_caves"
+						}
+					}
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/common/equipment"
+}
