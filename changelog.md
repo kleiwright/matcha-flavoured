@@ -37,6 +37,7 @@
 
 ### Bug Fixes
 - "Three in One?" Adv now includes hepatizon mattocks and dolabras
+- Some Dolabras could mine obsidian, and can now no longer
 
 ### Nerfs
 - Elder Guardians now only drop 1 pith per
