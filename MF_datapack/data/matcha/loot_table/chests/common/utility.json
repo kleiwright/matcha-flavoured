@@ -6,23 +6,28 @@
 			"entries": [
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:flint_and_steel"
+					"name": "minecraft:flint_and_steel",
+					"weight": 10
 				},
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:bucket"
+					"name": "minecraft:bucket",
+					"weight": 10
 				},
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:map"
+					"name": "minecraft:map",
+					"weight": 10
 				},
 				{
 					"type": "minecraft:item",
-					"name": "minecraft:spyglass"
+					"name": "minecraft:spyglass",
+					"weight": 10
 				},
 				{
 					"type": "minecraft:item",
 					"name": "minecraft:lead",
+					"weight": 10,
 					"modifier": {
 						"type": "minecraft:set_count",
 						"count": {
@@ -34,11 +39,19 @@
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:equipment/copper/shears"
+					"value": "matcha:equipment/copper/shears",
+					"weight": 10
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:equipment/compass/any_weighted"
+					"value": "matcha:equipment/misc/lighter",
+					"weight": 1,
+					"quality": 2
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/compass/any_weighted",
+					"weight": 10
 				}
 			]
 		}

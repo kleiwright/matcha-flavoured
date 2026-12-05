@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:flint_and_steel",
+					"modifier": {
+						"type": "minecraft:set_components",
+						"components": {
+                            "minecraft:item_model": "matcha:lighter",
+                            "minecraft:item_name": {
+                                "translate": "item.kleispack.lighter"
+                            },
+                            "minecraft:unbreakable": {},
+                            "minecraft:custom_data": {
+                                "version": 1
+                            }
+                        }
+					}
+				}
+			]
+		}
+	]
+}
