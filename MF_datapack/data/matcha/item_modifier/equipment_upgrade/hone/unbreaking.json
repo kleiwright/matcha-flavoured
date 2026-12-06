@@ -1,7 +1,7 @@
 {
-	"type": "minecraft:set_enchantments",
-	"enchantments": {
-		"minecraft:unbreaking": 1
-	},
-	"add": true
+  "type": "minecraft:set_enchantments",
+  "enchantments": {
+    "minecraft:unbreaking": 1
+  },
+  "add": false
 }
