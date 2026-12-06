@@ -12,27 +12,8 @@
 							"condition": {
 								"type": "minecraft:any_of",
 								"terms": [
-									{
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"items": "minecraft:shears"
-										}
-									},
-									{
-										"type": "minecraft:match_tool",
-										"predicate": {
-											"predicates": {
-												"minecraft:enchantments": [
-													{
-														"enchantments": "minecraft:silk_touch",
-														"levels": {
-															"min": 1
-														}
-													}
-												]
-											}
-										}
-									}
+									"minecraft:tool/can_shear",
+									"minecraft:tool/can_silk_touch"
 								]
 							},
 							"name": "minecraft:oak_leaves"
@@ -50,27 +31,8 @@
 				"term": {
 					"type": "minecraft:any_of",
 					"terms": [
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"items": "minecraft:shears"
-							}
-						},
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"predicates": {
-									"minecraft:enchantments": [
-										{
-											"enchantments": "minecraft:silk_touch",
-											"levels": {
-												"min": 1
-											}
-										}
-									]
-								}
-							}
-						}
+						"minecraft:tool/can_shear",
+						"minecraft:tool/can_silk_touch"
 					]
 				}
 			},
@@ -102,27 +64,8 @@
 				"term": {
 					"type": "minecraft:any_of",
 					"terms": [
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"items": "minecraft:shears"
-							}
-						},
-						{
-							"type": "minecraft:match_tool",
-							"predicate": {
-								"predicates": {
-									"minecraft:enchantments": [
-										{
-											"enchantments": "minecraft:silk_touch",
-											"levels": {
-												"min": 1
-											}
-										}
-									]
-								}
-							}
-						}
+						"minecraft:tool/can_shear",
+						"minecraft:tool/can_silk_touch"
 					]
 				}
 			},
