@@ -8,6 +8,8 @@ execute store result score @s matcha.tool.level run data get entity @s SelectedI
 execute if score @s matcha.tool.damage < @s matcha.tool.max_damage run scoreboard players add @s matcha.tool.damage 1
 
 # Stop the tool updating if breaking
+# And tool calling this should check for function returning 0 as that mean the tool is broken
+# Or do something else
 execute if score @s matcha.tool.damage >= @s matcha.tool.max_damage run return fail
 
 # Save the damage
@@ -23,13 +25,13 @@ scoreboard players add @s matcha.tool.max_damage 1
 execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run execute store result storage matcha:tool xp double 1 run scoreboard players get @s matcha.tool.xp
 execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run item modify entity @s weapon.mainhand matcha:equipment_upgrade/data_modifiers/modify_xp
 
-execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run return fail
+execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run return 1
 
 # Set xp to 0
 scoreboard players set @s matcha.tool.xp 0
 
 #dont level up if exceed max level
-execute unless score @s matcha.tool.level matches ..6 run return fail
+execute unless score @s matcha.tool.level matches ..6 run return 1
 
 # level up
 scoreboard players add @s matcha.tool.level 1

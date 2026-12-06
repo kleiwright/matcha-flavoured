@@ -2,7 +2,7 @@
 advancement revoke @s only matcha:mechanics/equipment_upgrade/copper_shovel
 
 # Add xp
-function matcha:mechanics/equipment_upgrade/add_xp
+execute unless function matcha:mechanics/equipment_upgrade/add_xp run return fail
 
 # Modify item based on level
 execute if score @s matcha.tool.level matches 1 run item modify entity @s weapon.mainhand matcha:equipment_upgrade/tool/level_1
