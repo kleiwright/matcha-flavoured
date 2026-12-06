@@ -1,0 +1,110 @@
+{
+	"type": "minecraft:brewing",
+	"input": {
+		"item": "minecraft:poisonous_potato",
+		"potion_contents": {
+			"potions": "minecraft:awkward",
+			"effects": {
+				"contains": [
+					{
+						"minecraft:fire_resistance": {
+							"amplifier": 0,
+							"duration": 6000
+						}
+					}
+				]
+			}
+		}
+	},
+	"output": {
+		"id": "minecraft:poisonous_potato",
+		"components": {
+			"minecraft:item_model": "matcha:watermelon_boba",
+			"minecraft:item_name": {
+				"translate": "item.kleispack.watermelon_boba"
+			},
+			"minecraft:lore": [
+				{
+					"text": "\uE030",
+					"color": "red",
+					"italic": false
+				},
+				{
+					"translate": "effect.kleispack.fire_resistance",
+					"with": ["10:00"],
+					"color": "gold",
+					"italic": false
+				},
+				{
+					"translate": "effect.kleispack.levitation_3",
+					"with": ["0:01"],
+					"color": "#ae6cbc",
+					"italic": false
+				},
+				{
+					"translate": "desc.kleispack.cleanses_maleffect",
+					"color": "gray",
+					"italic": false
+				}
+			],
+			"!minecraft:food": {},
+			"minecraft:consumable": {
+				"consume_seconds": 0.8,
+				"animation": "drink",
+				"sound": "minecraft:entity.generic.drink",
+				"has_consume_particles": false,
+				"on_consume_effects": [
+					{
+						"type": "minecraft:apply_effects",
+						"effects": [
+							{
+								"id": "minecraft:regeneration",
+								"amplifier": 2,
+								"duration": 24,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:levitation",
+								"amplifier": 2,
+								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							}
+						]
+					},
+					{
+						"type": "minecraft:remove_effects",
+						"effects": "#matcha:harmful"
+					}
+				]
+			},
+            "minecraft:potion_contents": {
+				"potion": "minecraft:awkward",
+				"custom_effects": [
+					{
+						"id": "minecraft:fire_resistance",
+						"amplifier": 0,
+						"duration": 12000,
+						"show_particles": false,
+						"show_icon": true
+					}
+				]
+			},
+			"minecraft:use_remainder": {
+				"id": "minecraft:glass_bottle"
+			},
+			"minecraft:tooltip_display": {
+				"hidden_components": [
+					"minecraft:potion_contents"
+				]
+			},
+			"minecraft:custom_data": {
+				"version": 1
+			}
+		}
+	},
+	"reagent": {
+		"item": "minecraft:popped_chorus_fruit"
+	}
+}

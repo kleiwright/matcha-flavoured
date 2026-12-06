@@ -21,9 +21,7 @@
 				},
 				{
 					"translate": "effect.kleispack.haste_2",
-					"with": [
-						"2:30"
-					],
+					"with": ["2:30"],
 					"color": "yellow",
 					"italic": false
 				}

@@ -276,6 +276,7 @@ For the Winter Drop
 
 
 # DOCKET 
+
 - Prayer of Lu Ban should be made useful again
 
 - Look over the new cow bucket system that person added (Does it work? I think it does from what they said)
@@ -286,11 +287,13 @@ For the Winter Drop
 
 - When done with brewing
 - Update Iglu potion with a sparkling Crimson Kombucha
-- Update Rind Jam, Melon sorbet, Brownie, Chocolate Chip Cookie
 
-- Add Raw Diamond Shard to Lang
+- Add more trades for stablemaster
+- Teamaster? Idk what to do with that villager
 
 - WAIT FOR THIS UNTIL POST 26.4!!! ----------------- \/  \/  \/  \/
+
+- Update all chilly drinks, iced water, to have freezing
 
 - Nerf Engineer
 - Nerf Shepherd

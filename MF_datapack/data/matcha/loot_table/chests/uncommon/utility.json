@@ -1,0 +1,37 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:map",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:spyglass",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/steel/shears",
+					"weight": 10
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/misc/lighter",
+					"weight": 10,
+					"quality": 1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/compass/any_weighted",
+					"weight": 10
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/uncommon/utility"
+}

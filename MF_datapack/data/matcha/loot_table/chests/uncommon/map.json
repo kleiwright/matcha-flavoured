@@ -1,0 +1,164 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:exploration_map",
+							"decoration": "minecraft:ancient_city",
+							"destination": "#minecraft:on_ancient_city_maps"
+						},
+						{
+							"type": "minecraft:filtered",
+							"item_filter": {
+								"predicates": {
+									"minecraft:map_id": {}
+								}
+							},
+							"on_fail": {
+								"type": "minecraft:discard"
+							}
+						}
+					],
+					"name": "minecraft:buried_ancient_city_map"
+				},
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:exploration_map",
+							"decoration": "minecraft:trial_chambers",
+							"destination": "#minecraft:on_buried_trial_chambers_maps"
+						},
+						{
+							"type": "minecraft:filtered",
+							"item_filter": {
+								"predicates": {
+									"minecraft:map_id": {}
+								}
+							},
+							"on_fail": {
+								"type": "minecraft:discard"
+							}
+						}
+					],
+					"name": "minecraft:buried_trial_chambers_map"
+				},
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:exploration_map",
+							"decoration": "minecraft:mineshaft",
+							"destination": "#minecraft:on_mineshaft_maps"
+						},
+						{
+							"type": "minecraft:filtered",
+							"item_filter": {
+								"predicates": {
+									"minecraft:map_id": {}
+								}
+							},
+							"on_fail": {
+								"type": "minecraft:discard"
+							}
+						}
+					],
+					"name": "minecraft:buried_mineshaft_map"
+				},
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:exploration_map",
+							"decoration": "minecraft:desert_pyramid",
+							"destination": "#minecraft:on_desert_pyramid_maps"
+						},
+						{
+							"type": "minecraft:filtered",
+							"item_filter": {
+								"predicates": {
+									"minecraft:map_id": {}
+								}
+							},
+							"on_fail": {
+								"type": "minecraft:discard"
+							}
+						}
+					],
+					"name": "minecraft:desert_pyramid_map"
+				},
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:exploration_map",
+							"decoration": "minecraft:jungle_temple",
+							"destination": "#minecraft:on_jungle_pyramid_maps"
+						},
+						{
+							"type": "minecraft:filtered",
+							"item_filter": {
+								"predicates": {
+									"minecraft:map_id": {}
+								}
+							},
+							"on_fail": {
+								"type": "minecraft:discard"
+							}
+						}
+					],
+					"name": "minecraft:jungle_pyramid_map"
+				},
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:exploration_map",
+							"decoration": "minecraft:ocean_ruin_warm",
+							"destination": "#minecraft:on_ocean_ruin_warm_maps"
+						},
+						{
+							"type": "minecraft:filtered",
+							"item_filter": {
+								"predicates": {
+									"minecraft:map_id": {}
+								}
+							},
+							"on_fail": {
+								"type": "minecraft:discard"
+							}
+						}
+					],
+					"name": "minecraft:warm_ocean_ruins_map"
+				},
+				{
+					"type": "minecraft:item",
+					"modifier": [
+						{
+							"type": "minecraft:exploration_map",
+							"destination": "#minecraft:on_woodland_mansion_maps"
+						},
+						{
+							"type": "minecraft:filtered",
+							"item_filter": {
+								"predicates": {
+									"minecraft:map_id": {}
+								}
+							},
+							"on_fail": {
+								"type": "minecraft:discard"
+							}
+						}
+					],
+					"name": "minecraft:woodland_mansion_map"
+				}
+			],
+			"rolls": 1
+		}
+	],
+	"random_sequence": "minecraft:chests/abandoned_camp_common_chest"
+}
