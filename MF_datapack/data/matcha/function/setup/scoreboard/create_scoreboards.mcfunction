@@ -170,5 +170,8 @@ scoreboard objectives add matcha.raydist dummy
 # Used for loot summon animation on altars
 scoreboard objectives add matcha.playing_altar_animation dummy
 
-# Used for Tool "XP"
-function matcha:mechanics/equipment_upgrade/create_scoreboards
+# Used for Tool
+scoreboard objectives add matcha.tool.xp dummy
+scoreboard objectives add matcha.tool.level dummy
+scoreboard objectives add matcha.tool.damage dummy
+scoreboard objectives add matcha.tool.max_damage dummy

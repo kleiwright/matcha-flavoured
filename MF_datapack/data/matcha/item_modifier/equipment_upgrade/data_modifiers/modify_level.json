@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:copy_custom_data",
+  "source": { "type": "minecraft:storage", "source": "matcha:tool" },
+  "ops": [{ "source": "level", "target": "level", "op": "replace" }]
+}

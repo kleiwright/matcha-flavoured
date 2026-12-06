@@ -5,15 +5,13 @@
 			"trigger": "minecraft:item_durability_changed",
 			"conditions": {
 				"item": {
-					"components": {
-						"minecraft:item_model": "minecraft:copper_shovel"
-					}
+					"items": "minecraft:copper_shovel"
 				}
 			}
 		}
 	},
 	"rewards": {
 		"recipes": [],
-		"function": "matcha:mechanics/equipment_upgrade/copper_shovel"
+		"function": "matcha:mechanics/equipment_upgrade/tool/copper_shovel"
 	}
 }
