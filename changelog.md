@@ -12,7 +12,7 @@
 - Old Hepatizon and Shakudo tools will not be able to be broken down by new Grindstone villagers
 - If you need to break something down, do it before updating, or do it with a Grindstone Villager before you amnestisise them
 
-#### Deep Freeze Small Additions and Tweaks
+#### Small Additions and Tweaks
 - Frostbite texture added
   - I modelled this off of [Ötzi](https://en.wikipedia.org/wiki/%C3%96tzi), so the frostbite looks super gross and twisted
 - All the other new textures made to taste like matcha (nothing crazy, i love the new jukebox JAPPA texture)
@@ -33,6 +33,8 @@
   - Most made more efficient (aka 1:1 stair to plank)
   - Its annoying but I think its good overall, it just takes getting used to
 - Frostbite can spawn in Snowy beaches and Groves unlike vanilla
+- Wolf Armour Buffed and can protect against more damage types
+- Wooden Hoes now drop leaves for early game saplings
 
 
 ### Bug Fixes
@@ -60,6 +62,7 @@
   - Husks will still spawn, but the new husk spawning mechanic means that a spawning pool is no longer needed. I will remove husks from other biomes later
 - Ice Cave biome file added. I changed the colours a bit, to be less saturated (Im sorry I hate colour)
 - Ice Caves biome added to fishing LT
+- Leaf LTs updated to match the new prediacates that I think were added in 26.3
 
 ### Adding soon but not yet
 - Early game frost prot armour (Still working it out, I don't want wool armour, but we might end up doing that)
