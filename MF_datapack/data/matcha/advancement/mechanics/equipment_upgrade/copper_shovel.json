@@ -5,7 +5,9 @@
 			"trigger": "minecraft:item_durability_changed",
 			"conditions": {
 				"item": {
-					"items": "minecraft:copper_shovel"
+					"components": {
+						"minecraft:item_model": "minecraft:copper_shovel"
+					}
 				}
 			}
 		}

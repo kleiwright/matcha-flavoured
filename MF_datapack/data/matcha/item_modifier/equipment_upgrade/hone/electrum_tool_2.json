@@ -4,5 +4,5 @@
 		"matcha:electrum_tool": 2,
 		"minecraft:fortune": -1
 	},
-  "add": false
+  "add": true
 }

@@ -5,7 +5,9 @@
 			"trigger": "minecraft:item_durability_changed",
 			"conditions": {
 				"item": {
-					"items": "minecraft:golden_pickaxe"
+					"components": {
+						"minecraft:item_model": "minecraft:golden_pickaxe"
+					}
 				}
 			}
 		}

@@ -3,5 +3,5 @@
 	"enchantments": {
 		"minecraft:efficiency": 1
 	},
-  "add": false
+  "add": true
 }

@@ -25,13 +25,13 @@ scoreboard players add @s matcha.tool.max_damage 1
 execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run execute store result storage matcha:tool xp double 1 run scoreboard players get @s matcha.tool.xp
 execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run item modify entity @s weapon.mainhand matcha:equipment_upgrade/data_modifiers/modify_xp
 
-execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run return 1
+execute if score @s matcha.tool.xp < @s matcha.tool.max_damage run return fail
 
 # Set xp to 0
 scoreboard players set @s matcha.tool.xp 0
 
 #dont level up if exceed max level
-execute unless score @s matcha.tool.level matches ..6 run return 1
+execute unless score @s matcha.tool.level matches ..6 run return fail
 
 # level up
 scoreboard players add @s matcha.tool.level 1
@@ -46,3 +46,5 @@ execute store result storage matcha:tool level double 1 run scoreboard players g
 # Modify the item
 item modify entity @s weapon.mainhand matcha:equipment_upgrade/data_modifiers/modify_xp
 item modify entity @s weapon.mainhand matcha:equipment_upgrade/data_modifiers/modify_level
+
+execute if score @s matcha.tool.level matches 1..5 run return 1

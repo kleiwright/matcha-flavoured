@@ -3,5 +3,5 @@
   "enchantments": {
     "minecraft:unbreaking": 1
   },
-  "add": false
+  "add": true
 }
