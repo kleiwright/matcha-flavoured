@@ -313,6 +313,7 @@ For the Winter Drop
 - Gudis
 - Kettles and Drinks
 - Equipment Levelling
+- Binding Candles
 - _MAYBE_ Vermeil
 - Maybe Camp Changes and Silver Nuggets
 
