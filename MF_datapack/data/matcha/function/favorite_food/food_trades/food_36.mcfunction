@@ -26,7 +26,6 @@ data modify entity @s Offers.Recipes append value \
 					"italic": false\
 				}\
 			],\
-			"!minecraft:food": {},\
 			"minecraft:consumable": {\
 				"consume_seconds": 3.0,\
 				"animation": "drink",\

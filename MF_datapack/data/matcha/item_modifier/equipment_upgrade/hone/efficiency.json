@@ -3,5 +3,23 @@
 	"enchantments": {
 		"minecraft:efficiency": 1
 	},
-  "add": true
+  	"add": true,
+	"condition": {
+		"type": "minecraft:inverted",
+		"term": {
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"minecraft:equipment": {
+					"mainhand": {
+						"components": {
+							"minecraft:enchantments": {
+								"minecraft:efficiency": 5
+							}
+						}
+					}
+				}
+			}
+		}
+	}
 }

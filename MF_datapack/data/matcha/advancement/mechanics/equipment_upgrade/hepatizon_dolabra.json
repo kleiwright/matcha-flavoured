@@ -1,0 +1,19 @@
+{
+	"parent": "matcha:imm_revoke",
+	"criteria": {
+		"item_durability_changed": {
+			"trigger": "minecraft:item_durability_changed",
+			"conditions": {
+				"item": {
+					"components": {
+						"minecraft:item_model": "matcha:hepatizon_dolabra"
+					}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [],
+		"function": "matcha:mechanics/equipment_upgrade/tool/hepatizon_dolabra"
+	}
+}

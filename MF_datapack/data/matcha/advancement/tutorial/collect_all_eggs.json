@@ -1,5 +1,5 @@
 {
-	"parent": "matcha:tutorial/place_trough",
+	"parent": "matcha:tutorial/place_nest",
 	"criteria": {
 		"green_egg": {
 			"trigger": "minecraft:inventory_changed",
@@ -87,7 +87,7 @@
 		],
 		"icon": {
 			"components": {
-				"minecraft:item_model": "matcha:all_eggs"
+				"minecraft:item_model": "minecraft:egg"
 			},
 			"count": 1,
 			"id": "minecraft:poisonous_potato"

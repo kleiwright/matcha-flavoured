@@ -1,3 +1,6 @@
+# Abort if waxed (Waxed equipment does not upgrade)
+execute if data entity @s SelectedItem.components."minecraft:waxed" run return fail
+
 # Get all the data to scoreboard
 execute store result score @s matcha.tool.damage run data get entity @s SelectedItem.components."minecraft:damage"
 execute store result score @s matcha.tool.max_damage run data get entity @s SelectedItem.components."minecraft:max_damage"
@@ -42,6 +45,7 @@ playsound minecraft:entity.player.levelup player @s ~ ~ ~ 0.25 0.75
 # Store data to storage
 execute store result storage matcha:tool xp double 1 run scoreboard players get @s matcha.tool.xp
 execute store result storage matcha:tool level double 1 run scoreboard players get @s matcha.tool.level
+advancement grant @s only matcha:tutorial/hone_tool
 
 # Modify the item
 item modify entity @s weapon.mainhand matcha:equipment_upgrade/data_modifiers/modify_xp

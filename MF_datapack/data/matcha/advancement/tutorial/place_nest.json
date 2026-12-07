@@ -1,0 +1,57 @@
+{
+	"parent": "matcha:tutorial/place_trough",
+	"criteria": {
+		"roost_hay": {
+			"trigger": "minecraft:item_used_on_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:match_tool",
+					"predicate": {
+						"components": {
+							"minecraft:item_model": "matcha:roost_hay"
+						}
+					}
+				}
+			}
+		},
+		"roost_twig": {
+			"trigger": "minecraft:item_used_on_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:match_tool",
+					"predicate": {
+						"components": {
+							"minecraft:item_model": "matcha:roost_twig"
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"roost_hay",
+			"roost_twig"
+		]
+	],
+	"display": {
+		"title": {
+			"translate": "adv.kleispack.place_nest"
+		},
+		"description": [
+			{
+				"translate": "adv.kleispack.place_nest.desc",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"components": {
+				"minecraft:item_model": "matcha:roost_hay"
+			},
+			"count": 1,
+			"id": "minecraft:poisonous_potato"
+		},
+		"hidden": false,
+		"frame": "task"
+	}
+}

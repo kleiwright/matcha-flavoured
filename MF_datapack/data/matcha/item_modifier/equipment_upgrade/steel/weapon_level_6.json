@@ -1,0 +1,7 @@
+{
+	"type": "minecraft:sequence",
+	"functions": [
+		"matcha:equipment_upgrade/hone/sharpness",
+		"matcha:equipment_upgrade/hone/knockback"
+	]
+}

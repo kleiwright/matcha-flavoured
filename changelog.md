@@ -5,6 +5,13 @@ Update Ecologic
 Let me know if the new animal systems are fun/engaging! I've had a blast playing with them in my world, but I'm very biased. Datapacks are very limited but I managed to get away with quite a bit, I'm sure theres more we can do!
 
 ### Major Additions and Changes (Spoiler Free)
+- Equipment Experience
+    - Equipment will now "level up" when you use, repair, and reuse them
+    - Some tools level faster than others, copper and gold level fast, while steel is very slow
+    - Most of the time this results in flat stat increase enchants being applied (aka. Sharpness, Unbreaking, Eff, Prot, etc)
+    - Sometimes it can awaken new enchants or enhance pre-existing enchants
+    - Mending has been Removed
+    - Equipment can be waxed in a smithing table to stop it from levelling up
 - Update Ecologic
     - Farm animals have been reworked to reward players for taking care of their animals
     - Cows, Chickens, and Pigs have special requirements, when these are met, they will become "Happy"
@@ -34,10 +41,6 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - If you are having major performance concerns (esp on a server) this may be a big reason.
         - The major performance cost is only when you move out of their range, ie more than 32 blocks away. You may notice some sputtering. But otherwise the performance is the same as before the 26.3 update in terms of pathing, that hasn't changed
         - We worked hard to optimise this, but I can see someone who has a million cows being confused why all the sudden their TPS went crazy when they left the farm
-- Mending has been Removed
-    - With infinite repairs and a focus away from mob grinders, mending doesn't make sense in a pack like this
-    - If this makes you very upset, please go to the Github and let me know how you feel. BUT I only ask one thing first
-    - Play with it, and see if you miss it.
 
 #### Spoilers from here on (have fun puzzling this stuff out on your own!)
 - Chicken Overhaul
@@ -128,6 +131,7 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
 ### Nerfed
 - Rind Jam, Melon Sorbet
 - Honey from Molasses recipe
+- Golden Spears' looting II -> I
 
 ### Bug Fixes
 
@@ -277,7 +281,7 @@ For the Winter Drop
 
 # DOCKET 
 
-- Prayer of Lu Ban should be made useful again
+- Prayer of Lu Ban should be made more thematiclly relevenat
 
 - Look over the new cow bucket system that person added (Does it work? I think it does from what they said)
 
@@ -291,9 +295,20 @@ For the Winter Drop
 - Add more trades for stablemaster
 - Teamaster? Idk what to do with that villager
 
+- hepatizon nosense needs speed boosts to be enchants rather than attribute modifiers so they can be modified
+- This will help with levelling up and Vermeil
+
+- Tool XP for armour needs to be added
+
+- Advs for everythign, troughs, animals, honing, everything
+
 - WAIT FOR THIS UNTIL POST 26.4!!! ----------------- \/  \/  \/  \/
 
+- Waxing needs to be added, it should remove enchant glint, and add waxing tag
+- Copper should not patina once waxed
+
 - Update all chilly drinks, iced water, to have freezing
+- Changed iced water drinks to have not clear texture
 
 - Nerf Engineer
 - Nerf Shepherd

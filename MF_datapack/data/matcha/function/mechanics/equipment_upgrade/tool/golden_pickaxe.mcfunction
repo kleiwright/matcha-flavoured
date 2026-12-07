@@ -10,4 +10,4 @@ execute if score @s matcha.tool.level matches 2 run item modify entity @s weapon
 execute if score @s matcha.tool.level matches 3 run item modify entity @s weapon.mainhand matcha:equipment_upgrade/tool/level_3
 execute if score @s matcha.tool.level matches 4 run item modify entity @s weapon.mainhand matcha:equipment_upgrade/tool/level_4
 execute if score @s matcha.tool.level matches 5 run item modify entity @s weapon.mainhand matcha:equipment_upgrade/tool/level_5
-execute if score @s matcha.tool.level matches 6 run item modify entity @s weapon.mainhand matcha:equipment_upgrade/golden_tool/level_6
+execute if score @s matcha.tool.level matches 6 run item modify entity @s weapon.mainhand matcha:equipment_upgrade/gold/tool_level_6

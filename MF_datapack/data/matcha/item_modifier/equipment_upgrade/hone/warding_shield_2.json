@@ -1,0 +1,26 @@
+{
+	"type": "minecraft:set_enchantments",
+	"enchantments": {
+		"matcha:warding_2": 1,
+		"matcha:warding_1": -1
+	},
+  	"add": true,
+	"condition": {
+		"type": "minecraft:inverted",
+		"term": {
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"minecraft:equipment": {
+					"offhand": {
+						"components": {
+							"minecraft:enchantments": {
+								"matcha:warding_2": 1
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

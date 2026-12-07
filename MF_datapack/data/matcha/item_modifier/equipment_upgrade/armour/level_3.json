@@ -1,0 +1,6 @@
+{
+	"type": "minecraft:sequence",
+	"functions": [
+		"matcha:equipment_upgrade/hone/unbreaking"
+	]
+}

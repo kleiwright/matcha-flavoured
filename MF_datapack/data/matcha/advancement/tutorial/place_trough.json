@@ -8,7 +8,7 @@
 					"type": "minecraft:match_tool",
 					"predicate": {
 						"components": {
-							"minecraft:item_model": "matcha:trough"
+							"minecraft:item_model": "matcha:trough_item"
 						}
 					}
 				}
@@ -24,7 +24,7 @@
 		],
 		"icon": {
 			"components": {
-				"minecraft:item_model": "matcha:trough"
+				"minecraft:item_model": "matcha:trough_item"
 			},
 			"count": 1,
 			"id": "minecraft:poisonous_potato"

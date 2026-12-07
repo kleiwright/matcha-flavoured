@@ -1,0 +1,28 @@
+{
+	"parent": "matcha:tutorial/cook_food",
+	"criteria": {
+		"place_kettle": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"title": {
+			"translate": "adv.kleispack.kettle"
+		},
+		"description": [
+			{
+				"translate": "adv.kleispack.kettle.desc",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"components": {
+				"minecraft:item_model": "minecraft:brewing_stand"
+			},
+			"count": 1,
+			"id": "minecraft:poisonous_potato"
+		},
+		"hidden": false,
+		"frame": "task"
+	}
+}

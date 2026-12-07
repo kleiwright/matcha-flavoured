@@ -1,0 +1,25 @@
+{
+	"type": "minecraft:set_enchantments",
+	"enchantments": {
+		"minecraft:looting": 1
+	},
+	"add": true,
+	"condition": {
+		"type": "minecraft:inverted",
+		"term": {
+			"type": "minecraft:entity_properties",
+			"entity": "this",
+			"predicate": {
+				"minecraft:equipment": {
+					"mainhand": {
+						"components": {
+							"minecraft:enchantments": {
+								"minecraft:looting": 3
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

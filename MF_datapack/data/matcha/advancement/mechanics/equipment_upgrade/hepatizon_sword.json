@@ -1,0 +1,37 @@
+{
+	"parent": "matcha:imm_revoke",
+	"criteria": {
+		"item_durability_changed": {
+			"trigger": "minecraft:player_hurt_entity",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:equipment": {
+							"mainhand": {
+								"components": {
+									"minecraft:item_model": "matcha:hepatizon_sword"
+								}
+							}
+						}
+					}
+				},
+				"entity": {
+					"type": "minecraft:inverted",
+					"term": {
+						"type": "minecraft:entity_properties",
+						"entity": "this",
+						"predicate": {
+							"minecraft:entity_type": "#matcha:life_steal_exceptions"
+						}
+					}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"recipes": [],
+		"function": "matcha:mechanics/equipment_upgrade/tool/hepatizon_sword"
+	}
+}

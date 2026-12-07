@@ -1,5 +1,5 @@
 {
-  "parent": "matcha:tutorial/cook_food",
+  "parent": "matcha:tutorial/kettle",
   "criteria": {
     "get_furnace": {
       "trigger": "minecraft:inventory_changed",

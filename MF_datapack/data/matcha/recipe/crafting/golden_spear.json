@@ -37,7 +37,7 @@
 			},
 			"minecraft:enchantment_glint_override": false,
 			"minecraft:enchantments": {
-				"minecraft:looting": 2
+				"minecraft:looting": 1
 			},
 			"minecraft:max_damage": 350,
 			"minecraft:item_name": {

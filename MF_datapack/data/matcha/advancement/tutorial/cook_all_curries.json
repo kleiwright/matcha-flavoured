@@ -53,7 +53,8 @@
 		"title": {
 			"translate": "adv.kleispack.cook_all_curries"
 		},
-		"hidden": false
+		"hidden": false,
+		"frame": "goal"
 	},
 	"rewards": {
 		"loot": [
