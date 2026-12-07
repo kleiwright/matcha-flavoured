@@ -35,7 +35,7 @@
 - Frostbite can spawn in Snowy beaches and Groves unlike vanilla
 - Wolf Armour Buffed and can protect against more damage types
 - Wooden Hoes now drop leaves for early game saplings
-
+- Chiseled Bookshelves no longer need silk touch to drop
 
 ### Bug Fixes
 - "Three in One?" Adv now includes hepatizon mattocks and dolabras
