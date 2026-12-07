@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"group": "wolf_armour",
+	"category": "equipment",
+	"key": {
+		"X": "minecraft:leather",
+		"C": "minecraft:rabbit_hide"
+	},
+	"pattern": [
+		"C  ",
+		"XXX",
+		"C C"
+	],
+	"result": {
+		"id": "minecraft:wolf_armor"
+	}
+}

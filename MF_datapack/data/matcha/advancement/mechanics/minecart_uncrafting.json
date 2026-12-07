@@ -1,0 +1,44 @@
+{
+	"parent": "matcha:imm_revoke",
+	"criteria": {
+		"chest_minecart_uncraft": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "matcha:crafting/chest_minecart_uncraft"
+			}
+			
+		},
+        "hopper_minecart_uncraft": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "matcha:crafting/hopper_minecart_uncraft"
+			}
+			
+		},
+        "furnace_minecart_uncraft": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "matcha:crafting/furnace_minecart_uncraft"
+			}
+			
+		},
+        "tnt_minecart_uncraft": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "matcha:crafting/tnt_minecart_uncraft"
+			}
+			
+		}
+	},
+	"requirements": [
+		[
+			"chest_minecart_uncraft",
+			"hopper_minecart_uncraft",
+			"furnace_minecart_uncraft",
+			"tnt_minecart_uncraft"
+		]
+	],
+	"rewards": {
+		"function": "matcha:additional_crafting_outputs/minecart_uncrafting"
+	}
+}

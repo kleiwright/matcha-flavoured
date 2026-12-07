@@ -33,9 +33,18 @@
   - Most made more efficient (aka 1:1 stair to plank)
   - Its annoying but I think its good overall, it just takes getting used to
 - Frostbite can spawn in Snowy beaches and Groves unlike vanilla
-- Wolf Armour Buffed and can protect against more damage types
 - Wooden Hoes now drop leaves for early game saplings
 - Chiseled Bookshelves no longer need silk touch to drop
+- Wolf Armour
+  - Can protect against more damage types
+  - Can now be made from and repaired with leather
+  - Texture changed to be an in-between of the red scutes and the brown leather
+- Warding Stones Buffed
+  - Can now be found in Ruined Portal Chests
+  - Now provides strength and resistance for non-player villager friends
+  - Healing/buffing range doubled 16 -> 32; BUT Warding range is still 16
+  - I want warding Stones to be able to protect villages, but I still think that they should be primarily concentrated on entrances/openings to a villages, rather than the centre
+- Minecarts can now be uncrafted (ie. tnt, chest, etc) and blasted to give iron ingots
 
 ### Bug Fixes
 - "Three in One?" Adv now includes hepatizon mattocks and dolabras
@@ -46,6 +55,7 @@
   - I thought there was only 1 Elder guardian per temple bc I never visit them whoops
   - Ill redo the Ocean Temple at another time (Update Adventure) to make the guardian a bit more special and Ill re-buff the drops then
 - Ocean Monuments are now more rare (About half as common)
+- Removed leather player armour from freeze_immune_wearables, thats what frost prot is for
 
 ### Technical Improvements & Changes
 - Removed matcha_item/* namespace and the functions that were in it (FOR NOW)
@@ -63,6 +73,7 @@
 - Ice Cave biome file added. I changed the colours a bit, to be less saturated (Im sorry I hate colour)
 - Ice Caves biome added to fishing LT
 - Leaf LTs updated to match the new prediacates that I think were added in 26.3
+- I removed a shader we had in the files, I don't think we use it anymore but if something crazy happens thats why
 
 ### Adding soon but not yet
 - Early game frost prot armour (Still working it out, I don't want wool armour, but we might end up doing that)
