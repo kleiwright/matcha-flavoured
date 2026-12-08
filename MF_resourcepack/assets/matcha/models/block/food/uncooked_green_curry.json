@@ -3,6 +3,6 @@
 	"textures": {
 		"0": "matcha:item/models/bowl",
 		"1": "matcha:item/models/green_curry",
-		"particle": "matcha:item/raw_green_curry"
+		"particle": "minecraft:item/zombified_piglin_spawn_egg"
 	}
 }

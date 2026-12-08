@@ -28,7 +28,8 @@
 - Valencia-oh: Allowed pigs to dig sand and coral (They also helped a lot with the Ecology based design I implemented)
 - pythonsnake602: Fixed bugs with the intrinsic enchant system
 - ThePinkPotato: Removed XP orbs and sounds
-- hominhlsStupid: Allowed a work around for milking cows with buckets
+- hominhlsStupid: Allowed a work around for milking cows with buckets, Tool XP
+- greetthemoth: 2x2 crafting system, and all of the recipes for it
 - All of the translation volunteers
 - Thank you so much everyone!
 #### Assets

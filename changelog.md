@@ -74,6 +74,7 @@
 - Ice Caves biome added to fishing LT
 - Leaf LTs updated to match the new prediacates that I think were added in 26.3
 - I removed a shader we had in the files, I don't think we use it anymore but if something crazy happens thats why
+- Removed some unused models and item models
 
 ### Adding soon but not yet
 - Early game frost prot armour (Still working it out, I don't want wool armour, but we might end up doing that)
