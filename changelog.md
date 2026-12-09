@@ -302,6 +302,8 @@ For the Winter Drop
 
 - Advs for everythign, troughs, animals, honing, everything
 
+- Warding Sword needs to be something other than stone, same with silver sword. I dont know what that would be though, maybe poison potato?...Why didn't I do this for every tool...
+
 - WAIT FOR THIS UNTIL POST 26.4!!! ----------------- \/  \/  \/  \/
 
 - Waxing needs to be added, it should remove enchant glint, and add waxing tag
