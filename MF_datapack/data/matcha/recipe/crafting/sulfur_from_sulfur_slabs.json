@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:crafting_shaped",
   "group": "sulfur",
   "category": "building",
-  "ingredients": [
-    "minecraft:sulfur_slab",
-    "minecraft:sulfur_slab"
+  "key": {
+    "#": "minecraft:sulfur_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "id": "minecraft:sulfur",

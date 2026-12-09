@@ -1,7 +1,7 @@
 {
   "pack": {
-	"min_format": [121.0],
-	"max_format": [121.0],
+	"min_format": [129.0],
+	"max_format": [129.0],
     "description": [
       {
         "text": "Matcha Flavoured DP",
@@ -11,7 +11,7 @@
         "text": "\n"
       },
       {
-        "text": "1.12.8 for 26.3",
+        "text": "INDEV for 26.4",
         "color": "#908b8b"
       }
     ]
@@ -1222,6 +1222,9 @@
 			"path": "recipe/clock.json"
 		},{
 			"namespace": "minecraft",
+			"path": "recipe/rabbit_stew_from_shelf_mushroom.json"
+		},{
+			"namespace": "minecraft",
 			"path": "advancement/recipes/.*/mace.json"
 		},{
 			"namespace": "minecraft",
@@ -2411,6 +2414,9 @@
 		},{
 			"namespace": "minecraft",
 			"path": "recipe/brewing/*"
+		},{
+			"namespace": "minecraft",
+			"path": "advancement/recipes/.*/rabbit_stew_from_shelf_mushroom.json"
 		}]
 	}
 }

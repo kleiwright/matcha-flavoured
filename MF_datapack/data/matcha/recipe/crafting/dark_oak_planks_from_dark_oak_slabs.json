@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "dark_oak_planks",
+  "type": "minecraft:crafting_shaped",
+  "group": "planks",
   "category": "building",
-  "ingredients": [
-    "minecraft:dark_oak_slab",
-    "minecraft:dark_oak_slab"
+  "key": {
+    "#": "minecraft:dark_oak_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "count": 1,

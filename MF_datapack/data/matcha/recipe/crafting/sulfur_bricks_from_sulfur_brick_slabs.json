@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:crafting_shaped",
   "group": "sulfur_bricks",
   "category": "building",
-  "ingredients": [
-    "minecraft:sulfur_brick_slab",
-    "minecraft:sulfur_brick_slab"
+  "key": {
+    "#": "minecraft:sulfur_brick_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "id": "minecraft:sulfur_bricks",

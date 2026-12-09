@@ -97,6 +97,11 @@
 					},
 					"name": "minecraft:lodestone",
 					"weight": 2
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:misc/warding_stone",
+					"weight": 1
 				}
 			],
 			"rolls": 1

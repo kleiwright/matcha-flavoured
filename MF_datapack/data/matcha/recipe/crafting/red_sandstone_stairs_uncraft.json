@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "red_sandstone",
+  "category": "building",
+  "ingredients": [
+    "minecraft:red_sandstone_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:red_sandstone"
+  }
+}

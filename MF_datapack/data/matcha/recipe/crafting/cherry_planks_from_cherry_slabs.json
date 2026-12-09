@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "cherry_planks",
+  "type": "minecraft:crafting_shaped",
+  "group": "planks",
   "category": "building",
-  "ingredients": [
-    "minecraft:cherry_slab",
-    "minecraft:cherry_slab"
+  "key": {
+    "#": "minecraft:cherry_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "count": 1,

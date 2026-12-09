@@ -1,7 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "group": "wool_from_carpet",
+  "category": "building",
+  "group": "wool",
   "key": {
     "#": [
       "minecraft:yellow_carpet"

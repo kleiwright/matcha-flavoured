@@ -15,7 +15,7 @@
 					"type": "minecraft:loot_table",
 					"value": "minecraft:gameplay/fishing/treasure",
 					"weight": 5,
-					"quality": 2,
+					"quality": 1,
 					"condition": {
 						"type": "minecraft:entity_properties",
 						"entity": "this",
@@ -30,7 +30,7 @@
 					"type": "minecraft:loot_table",
 					"value": "minecraft:gameplay/fishing/fish",
 					"weight": 85,
-					"quality": -1
+					"quality": 1
 				}
 			]
 		}

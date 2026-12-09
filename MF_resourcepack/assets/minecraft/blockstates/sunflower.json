@@ -1,0 +1,18 @@
+{
+	"variants": {
+		"half=lower": {
+			"model": "minecraft:block/sunflower_bottom"
+		},
+		"half=upper": [
+            {
+    			"model": "minecraft:block/sunflower_top_2"
+            },
+            {
+    			"model": "minecraft:block/sunflower_top_1"
+            },
+            {
+    			"model": "minecraft:block/sunflower_top"
+            }
+        ]
+	}
+}

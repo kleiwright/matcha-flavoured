@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "building",
+	"group": "stained_glass",
+	"ingredients": [
+		"#matcha:glass_panes"
+	],
+	"result": {
+		"count": 1,
+		"id": "minecraft:glass_pane"
+	}
+}

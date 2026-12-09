@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "warped_planks",
+  "type": "minecraft:crafting_shaped",
+  "group": "planks",
   "category": "building",
-  "ingredients": [
-    "minecraft:warped_slab",
-    "minecraft:warped_slab"
+  "key": {
+    "#": "minecraft:warped_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "count": 1,

@@ -1,0 +1,16 @@
+{
+  	"type": "minecraft:crafting_shaped",
+	"group": "cobbled_deepslate",
+	"category": "building",
+  	"key": {
+   		"#": "minecraft:cobbled_deepslate_slab"
+  	},
+  	"pattern": [
+    	"#",
+		"#"
+  	],
+  	"result": {
+    	"id": "minecraft:cobbled_deepslate",
+		"count": 1
+  	}
+}

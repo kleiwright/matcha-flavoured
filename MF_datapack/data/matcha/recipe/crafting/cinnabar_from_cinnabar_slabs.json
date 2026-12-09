@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
+  "type": "minecraft:crafting_shaped",
   "group": "cinnabar",
   "category": "building",
-  "ingredients": [
-    "minecraft:cinnabar_slab",
-    "minecraft:cinnabar_slab"
+  "key": {
+    "#": "minecraft:cinnabar_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "id": "minecraft:cinnabar",

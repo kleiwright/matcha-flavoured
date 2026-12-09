@@ -1,0 +1,11 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"group": "minecart_uncrafting",
+	"category": "equipment",
+	"ingredients": [
+		"minecraft:chest_minecart"
+	],
+	"result": {
+		"id": "minecraft:chest"
+	}
+}

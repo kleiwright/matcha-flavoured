@@ -1,7 +1,7 @@
 {
 	"parent": "matcha:imm_revoke",
 	"criteria": {
-		"eat_glow_jam": {
+		"use_bedrock_buster": {
 			"trigger": "minecraft:item_used_on_block",
 			"conditions": {
 				"location": {
@@ -17,10 +17,10 @@
 	},
 	"requirements": [
 		[
-			"eat_glow_jam"
+			"use_bedrock_buster"
 		]
 	],
 	"rewards": {
-		"function": "matcha:mechanics/bedrock_buster"
+		"function": "matcha:mechanics/bedrock_buster/bedrock_buster"
 	}
 }

@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "cut_sandstone",
 	"category": "building",
-	"ingredients": [
-		"minecraft:cut_sandstone_slab",
-		"minecraft:cut_sandstone_slab"
+	"key": {
+		"#": "minecraft:cut_sandstone_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:cut_sandstone",

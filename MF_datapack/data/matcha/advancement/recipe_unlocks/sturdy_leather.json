@@ -25,7 +25,8 @@
 			"matcha:crafting/sturdy_leather_pants",
 			"matcha:crafting/sturdy_leather_helmet",
 			"matcha:crafting/sack",
-			"matcha:crafting/leather_from_leather_materials"
+			"matcha:crafting/leather_from_leather_materials",
+			"matcha:crafting/wolf_armour_from_leather"
 		]
 	}
 }

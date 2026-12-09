@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "concrete",
+  "category": "building",
+  "key": {
+    "#": "minecraft:orange_concrete_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:orange_concrete"
+  }
+}

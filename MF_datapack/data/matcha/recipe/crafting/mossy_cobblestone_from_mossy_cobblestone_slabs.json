@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "mossy_cobblestone",
 	"category": "building",
-	"ingredients": [
-		"minecraft:mossy_cobblestone_slab",
-		"minecraft:mossy_cobblestone_slab"
+	"key": {
+		"#": "minecraft:mossy_cobblestone_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:mossy_cobblestone"

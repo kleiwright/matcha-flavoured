@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "polished_sulfur",
+  "category": "building",
+  "ingredients": [
+    "minecraft:polished_sulfur_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:polished_sulfur"
+  }
+}

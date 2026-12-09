@@ -1,10 +1,13 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "group": "spruce_planks",
+  "type": "minecraft:crafting_shaped",
+  "group": "planks",
   "category": "building",
-  "ingredients": [
-    "minecraft:spruce_slab",
-    "minecraft:spruce_slab"
+  "key": {
+    "#": "minecraft:spruce_slab"
+  },
+  "pattern": [
+    "#",
+    "#"
   ],
   "result": {
     "count": 1,

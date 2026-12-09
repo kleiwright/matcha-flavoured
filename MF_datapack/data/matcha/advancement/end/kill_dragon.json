@@ -41,8 +41,8 @@
     ],
     "rewards": {
         "loot": [
-            "matcha:advancement/obol_3"
-        ],
-        "function": "matcha:mechanics/first_dragon_killed_reward"
+			"matcha:advancement/obol_3"
+		],
+        "function": "matcha:mechanics/spawn_mechanic/first_dragon_killed_reward"
     }
 }

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    "minecraft:poplar_fence",
+    "minecraft:poplar_fence"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:poplar_planks"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "nether_bricks",
+  "category": "building",
+  "ingredients": [
+    "minecraft:nether_brick_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:nether_bricks"
+  }
+}

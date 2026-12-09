@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "cinnabar_bricks",
+  "category": "building",
+  "ingredients": [
+    "minecraft:cinnabar_brick_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:cinnabar_bricks"
+  }
+}

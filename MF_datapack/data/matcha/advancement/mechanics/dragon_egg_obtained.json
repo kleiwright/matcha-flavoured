@@ -1,0 +1,18 @@
+{
+	"parent": "matcha:imm_revoke",
+	"criteria": {
+		"has_estus": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": "minecraft:dragon_egg"
+					}
+				]
+			}
+		}
+	},
+	"rewards": {
+		"function": "matcha:mechanics/spawn_mechanic/banish_evil"
+	}
+}

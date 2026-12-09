@@ -8,16 +8,50 @@
 					"type": "minecraft:alternatives",
 					"children": [
 						{
+							"type": "minecraft:group",
+							"children": [
+								{
+									"type": "minecraft:loot_table",
+									"value": "matcha:food/matcha/tomato",
+									"modifier": {
+										"type": "minecraft:set_count",
+										"count": 2
+									},
+									"condition": {
+										"blocks": "minecraft:beetroots",
+										"type": "minecraft:match_block",
+										"state": {
+											"age": "3"
+										}
+									}
+								},
+								{
+									"type": "minecraft:item",
+									"name": "minecraft:beetroot_seeds",
+									"modifier": {
+										"type": "minecraft:set_count",
+										"count": 2
+									}
+								}
+							],
+							"condition": {
+								"type": "minecraft:entity_properties",
+								"entity": "this",
+								"predicate": {
+									"minecraft:entity_type": "minecraft:villager"
+								}
+							}
+						},
+						{
 							"type": "minecraft:loot_table",
 							"value": "matcha:food/matcha/tomato",
 							"condition": {
-								"block": "minecraft:beetroots",
+								"blocks": "minecraft:beetroots",
 								"type": "minecraft:match_block",
 								"state": {
 									"age": "3"
 								}
 							},
-							"name": "minecraft:beetroot",
 							"modifier": {
 								"type": "minecraft:sequence",
 								"functions": [

@@ -1,0 +1,35 @@
+{
+	"parent": "matcha:imm_revoke",
+	"criteria": {
+		"used_egg": {
+			"trigger": "minecraft:item_used_on_block",
+			"conditions": {
+				"location": {
+					"type": "minecraft:all_of",
+					"terms": [
+						{
+							"type": "minecraft:match_tool",
+							"predicate": {
+								"items": "minecraft:dragon_egg"
+							}
+						},
+						{
+							"type": "minecraft:location_check",
+							"predicate": {
+								"dimension": "minecraft:the_end",
+								"block": {
+									"blocks": [
+										"minecraft:bedrock"
+									]
+								}
+							}
+						}
+					]
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "matcha:mechanics/spawn_mechanic/reinstate_evil"
+	}
+}

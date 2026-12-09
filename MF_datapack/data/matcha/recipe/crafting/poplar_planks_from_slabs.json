@@ -1,0 +1,16 @@
+{
+  	"type": "minecraft:crafting_shaped",
+	"group": "planks",
+	"category": "building",
+  	"key": {
+   		"#": "minecraft:poplar_slab"
+  	},
+  	"pattern": [
+    	"#",
+		"#"
+  	],
+  	"result": {
+    	"id": "minecraft:poplar_planks",
+		"count": 1
+  	}
+}

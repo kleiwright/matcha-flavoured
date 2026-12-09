@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "mud_bricks",
+  "category": "building",
+  "ingredients": [
+    "minecraft:mud_brick_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:mud_bricks"
+  }
+}

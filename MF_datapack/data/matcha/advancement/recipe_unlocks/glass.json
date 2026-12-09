@@ -20,7 +20,9 @@
 	"rewards": {
 		"recipes": [
 			"matcha:crafting/glass_bottle",
-			"matcha:crafting/spyglass"
+			"matcha:crafting/spyglass",
+			"matcha:crafting/glass_undye",
+			"matcha:crafting/glass_pane_undye"
 		]
 	}
 }

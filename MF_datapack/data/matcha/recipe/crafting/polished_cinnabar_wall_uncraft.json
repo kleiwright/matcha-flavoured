@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "polished_cinnabar",
+  "category": "building",
+  "ingredients": [
+    "minecraft:polished_cinnabar_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:polished_cinnabar"
+  }
+}

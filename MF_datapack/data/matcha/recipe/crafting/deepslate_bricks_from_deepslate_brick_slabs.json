@@ -1,10 +1,13 @@
 {
-	"type": "minecraft:crafting_shapeless",
+	"type": "minecraft:crafting_shaped",
 	"group": "deepslate_bricks",
 	"category": "building",
-	"ingredients": [
-		"minecraft:deepslate_brick_slab",
-		"minecraft:deepslate_brick_slab"
+	"key": {
+		"#": "minecraft:deepslate_brick_slab"
+	},
+	"pattern": [
+		"#",
+		"#"
 	],
 	"result": {
 		"id": "minecraft:deepslate_bricks",

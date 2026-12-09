@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "polished_blackstone",
+  "category": "building",
+  "ingredients": [
+    "minecraft:polished_blackstone_wall"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:polished_blackstone"
+  }
+}

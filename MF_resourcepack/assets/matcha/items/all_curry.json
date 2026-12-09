@@ -1,6 +1,10 @@
 {
 	"model": {
 		"type": "minecraft:model",
+<<<<<<<< HEAD:MF_resourcepack/assets/matcha/items/all_curry.json
 		"model": "matcha:item/all_curry"
+========
+		"model": "matcha:item/springy_stroganoff"
+>>>>>>>> snapshot:MF_resourcepack/assets/matcha/items/springy_stroganoff.json
 	}
 }

@@ -310,5 +310,11 @@
 			}
 		],
 		"subtitle": "subtitles.kleispack.seagull_hurt"
+	},
+	"entity.experience_orb.pickup": {
+		"sounds": [
+			"random/orb"
+		],
+		"subtitle": "subtitles.kleispack.experience_orb.pickup"
 	}
 }

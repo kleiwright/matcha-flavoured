@@ -3,11 +3,16 @@
 	"addition": "minecraft:shulker_shell",
 	"base": "minecraft:copper_axe",
 	"result": {
-		"id": "minecraft:stone_axe",
+		"id": "minecraft:copper_axe",
 		"components": {
 			"minecraft:max_damage": 1000,
 			"minecraft:tool": {
 				"rules": [
+					{
+						"blocks": "minecraft:obsidian",
+						"speed": 3,
+						"correct_for_drops": false
+					},
 					{
 						"blocks": "#minecraft:mineable/axe",
 						"speed": 7,

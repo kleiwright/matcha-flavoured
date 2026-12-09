@@ -21,7 +21,8 @@
     "minecraft:chainmail_boots",
     "minecraft:raw_iron",
     "minecraft:iron_nautilus_armor",
-    "minecraft:iron_spear"
+    "minecraft:iron_spear",
+    "minecraft:minecart"
   ],
   "result": {
     "id": "minecraft:iron_ingot"

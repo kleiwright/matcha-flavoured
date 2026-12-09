@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "weathered_cut_copper",
+  "category": "building",
+  "ingredients": [
+    "minecraft:weathered_cut_copper_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:weathered_cut_copper"
+  }
+}

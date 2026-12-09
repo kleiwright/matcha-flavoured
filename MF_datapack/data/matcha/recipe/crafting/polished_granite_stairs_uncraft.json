@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "polished_granite",
+  "category": "building",
+  "ingredients": [
+    "minecraft:polished_granite_stairs"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:polished_granite"
+  }
+}
