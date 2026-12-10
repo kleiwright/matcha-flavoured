@@ -1,5 +1,5 @@
 {
-	"parent": "matcha:with_songs/root",
+	"parent": "matcha:with_songs/find_ruin",
 	"criteria": {
 		"craft_cross": {
 			"trigger": "minecraft:recipe_crafted",

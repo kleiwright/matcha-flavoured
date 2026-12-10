@@ -1,0 +1,28 @@
+{
+	"parent": "matcha:with_songs/find_ruin",
+	"criteria": {
+		"placed_trough": {
+			"trigger": "minecraft:impossible"
+		}
+	},
+	"display": {
+		"description": [
+			{
+				"translate": "adv.kleispack.altar.desc",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"components": {
+				"minecraft:item_model": "matcha:warding_stone"
+			},
+			"count": 1,
+			"id": "minecraft:bone"
+		},
+		"title": {
+			"translate": "adv.kleispack.altar"
+		},
+		"hidden": false,
+		"frame": "task"
+	}
+}

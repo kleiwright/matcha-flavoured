@@ -1,5 +1,5 @@
 {
-	"parent": "matcha:with_songs/trade_with_cartographer",
+	"parent": "matcha:with_songs/root",
 	"criteria": {
 		"craft_cross": {
 			"trigger": "minecraft:recipe_crafted",

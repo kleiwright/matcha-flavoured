@@ -1,6 +1,4 @@
 # Sound
-execute if score @s matcha.playing_altar_animation matches 20..40 run playsound minecraft:weather.end_flash ambient @a ~ ~ ~ 1
-execute if score @s matcha.playing_altar_animation matches 40 run playsound minecraft:ambient.cave ambient @a ~ ~ ~ 0.5
 # Particles and Motion
 execute if score @s matcha.playing_altar_animation matches 40 run data merge entity @s {NoGravity:1b}
 execute if score @s matcha.playing_altar_animation matches 40 run data merge entity @s {Motion:[0.0,0.0,0.0]}
