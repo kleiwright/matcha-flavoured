@@ -27,6 +27,7 @@
 			],
 			"minecraft:consumable": {
 				"consume_seconds": 0.8,
+				"sound": "minecraft:entity.generic.eat",
 				"on_consume_effects": [
 					{
 						"type": "minecraft:apply_effects",

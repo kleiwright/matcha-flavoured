@@ -31,6 +31,7 @@
 								"!minecraft:food": {},
 								"minecraft:consumable": {
 									"consume_seconds": 3.0,
+									"sound": "minecraft:entity.generic.eat",
 									"animation": "drink",
 									"has_consume_particles": true,
 									"on_consume_effects": [

@@ -90,6 +90,12 @@
 			"conditions": {
 				"recipes": "matcha:food/crafting/pickled_crimson_fungus"
 			}
+		},
+		"pickled_shelf_mushrooms": {
+			"trigger": "minecraft:recipe_crafted",
+			"conditions": {
+				"recipes": "matcha:food/crafting/pickled_shelf_mushrooms"
+			}
 		}
 	},
 	"display": {
@@ -125,7 +131,8 @@
 			"pickled_mushrooms",
 			"pickled_red_mushrooms",
 			"pickled_warped_fungus",
-			"pickled_crimson_fungus"
+			"pickled_crimson_fungus",
+			"pickled_shelf_mushrooms"
 		]
 	]
 }
