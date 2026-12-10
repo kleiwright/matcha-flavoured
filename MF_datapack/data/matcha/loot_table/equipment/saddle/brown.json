@@ -16,7 +16,12 @@
 							"minecraft:item_model": "matcha:brown_saddle",
 							"minecraft:equippable": {
 								"slot": "saddle",
-								"asset_id": "matcha:brown_saddle"
+								"asset_id": "matcha:brown_saddle",
+								"equip_sound": "minecraft:entity.horse.saddle",
+								"shearing_sound": "minecraft:item.saddle.unequip",
+								"allowed_entities": "#matcha:can_wear_reinforced_saddle",
+								"equip_on_interact": true,
+								"can_be_sheared": true
 							},
 							"minecraft:attribute_modifiers": [
 								{

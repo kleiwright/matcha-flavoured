@@ -16,7 +16,12 @@
 							"minecraft:item_model": "matcha:reinforced_saddle",
 							"minecraft:equippable": {
 								"slot": "saddle",
-								"asset_id": "matcha:reinforced_saddle"
+								"asset_id": "matcha:reinforced_saddle",
+								"equip_sound": "minecraft:entity.horse.saddle",
+								"shearing_sound": "minecraft:item.saddle.unequip",
+								"allowed_entities": "#matcha:can_wear_reinforced_saddle",
+								"equip_on_interact": true,
+								"can_be_sheared": true
 							},
 							"minecraft:attribute_modifiers": [
 								{
@@ -37,13 +42,17 @@
 							"minecraft:lore": [
 								{
 									"translate": "desc.kleispack.armour",
-									"with": ["1"],
+									"with": [
+										"1"
+									],
 									"color": "dark_green",
 									"italic": false
 								},
 								{
 									"translate": "desc.kleispack.jump_strength_attribute",
-									"with": ["0.2"],
+									"with": [
+										"0.2"
+									],
 									"color": "dark_green",
 									"italic": false
 								}
