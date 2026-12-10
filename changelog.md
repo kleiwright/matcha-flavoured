@@ -5,33 +5,11 @@ Update Ecologic
 Let me know if the new animal systems are fun/engaging! I've had a blast playing with them in my world, but I'm very biased. Datapacks are very limited but I managed to get away with quite a bit, I'm sure theres more we can do!
 
 ### Major Additions and Changes (Spoiler Free)
-- Equipment Experience
-    - Equipment will now "level up" when you use, repair, and reuse them
-    - Some tools level faster than others, copper and gold level fast, while steel is very slow
-    - Most of the time this results in flat stat increase enchants being applied (aka. Sharpness, Unbreaking, Eff, Prot, etc)
-    - Sometimes it can awaken new enchants or enhance pre-existing enchants
-    - Mending has been Removed
-    - Equipment can be waxed in a smithing table to stop it from levelling up
 - Update Ecologic
     - Farm animals have been reworked to reward players for taking care of their animals
-    - Cows, Chickens, and Pigs have special requirements, when these are met, they will become "Happy"
-    - Happy animals drop unique loot, more of it, or perform useful tasks more often. Some animals can also become sad, pay attention to their needs and act accordingly
-    - Each animal's requirements are hinted in the advancements
     - I encourage you to pay attention to animal behaviours and environments, there are other factors not outlined in the advancements that can affect loot
-- Animal Spawning and Breeding Changes
     - Animal spawning and breeding has been changed. If you have pre-existing chickens. They will not have unique behavious like newly-generated wild ones.
     - Pigs, Sheep, and Cows are unaffected, pre-existing ones will be given unique behaviours
-- Animal behaviour changes
-    - Farm Animals tend not to wander far from where they were born
-    - Animals tend to stick around where they were last fed
-    - All animals tempt ranges increased (To be less frustrating to lead them back home)
-- Kettles! 
-    - With around 100 new drinks, what lovely teas, coffees, and wines will you concot?
-    - Kettles can't be fully automated due to how their heating mechanic works
-    - Yes, making every texture and recipe sucked, and no im not going to add loot tables for them, thats CRAZY
-    - (Ill probably do it eventually)
-- [Gudis](https://en.wikipedia.org/wiki/Gudi_%28instrument%29) (HapppySpud + Me)
-    - Can be found via archaeology in places people often visited or lived
 - Troughs/Roosts + Persistent Pathing (TB-0411 + Me)
     - Mojang recently made the decision to limit animal pathing if they are a certain distance away from the player.
     - "Persistent mobs' random walk/swim behaviors will now deactivate when players are not nearby, in the same way as non-persistent mobs."
@@ -41,8 +19,30 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - If you are having major performance concerns (esp on a server) this may be a big reason.
         - The major performance cost is only when you move out of their range, ie more than 32 blocks away. You may notice some sputtering. But otherwise the performance is the same as before the 26.3 update in terms of pathing, that hasn't changed
         - We worked hard to optimise this, but I can see someone who has a million cows being confused why all the sudden their TPS went crazy when they left the farm
+- Kettles! 
+    - With around 100 new drinks, what lovely teas, coffees, and wines will you concot?
+- [Gudis](https://en.wikipedia.org/wiki/Gudi_%28instrument%29) (HapppySpud + Me)
+    - Can be found via archaeology in places people often visited or lived
+- Equipment Experience (Honing) (hominhIsStupid + Me)
+    - Equipment will now "level up" when you use, repair, and reuse them
+    - Mending has been Removed
+- Cenotaphs
+    - Abandoned Camps now taste like Matcha
 
-#### Spoilers from here on (have fun puzzling this stuff out on your own!)
+
+#### Spoilers from here on!! (have fun puzzling this stuff out on your own!)
+- Honing
+    - Some tools level faster than others, copper and gold level fast, while steel is very slow
+    - Most of the time this results in flat stat increase enchants being applied (aka. Sharpness, Unbreaking, Eff, Prot, etc)
+    - Sometimes it can awaken new enchants or enhance pre-existing enchants
+    - Equipment can be waxed in a smithing table to stop it from levelling up
+- Animals
+    - Cows, Chickens, and Pigs have special requirements, when these are met, they will become "Happy"
+    - Happy animals drop unique loot, more of it, or perform useful tasks more often. Some animals can also become sad, pay attention to their needs and act accordingly
+    - Each animal's requirements are hinted in the advancements
+    - Farm Animals tend not to wander far from where they were born
+    - Animals tend to stick around where they were last fed
+    - All animals tempt ranges increased (To be less frustrating to lead them back home)
 - Chicken Overhaul
     - More "chickens" have been added, and spawn only in their corresponding home. Birds no longer spawn naturally, only in their roosts. (Some exceptions)
     - Chickens no longer give live birth, but its still good to feed them
@@ -76,13 +76,16 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - Sheep must be bred with hay bales, but its still a good idea to feed them, it may cause them to overgraze less often
     - Remember that coarse dirt can be tilled into regular dirt
 - Kettles & Tea
+    - Kettles can't be fully automated due to how their heating mechanic works
+    - Yes, making every texture and recipe sucked, and no im not going to add loot tables for them, thats CRAZY
+    - (Ill probably do it eventually)
     - Teas focus on effects, Foods focus on health recovery
     - So if you need health, opt for food, if you need effect, opt for tea
     - Kettles are the only way to make "Sparkling" variants of foods (splash potions)
     - Kettles are the only way to make "Putrid" variants of foods (linering potions)
-    - Coffees are a great way to have combined effects, foods typically give you at most one or two effects, coffees can give you up to 4
+    - Coffees and Teas are a great way to have combined effects, foods typically give you at most one or two effects, coffees can give you up to 4
         - Think about drinks you would make in real life, and what would you add to zest them up?
-    - I want to expand them so you can make more coffees and teas, with variants of each (Earl grey v London Fog) || (Green Tea, Green Milk Tea, Green Boba Milk Tea)
+    - I want to expand them so you can make more coffees and teas, with variants of each (Earl grey v London Fog)
         - But thats a lot of texture work, if you are good with textures and want to help out, go to the github and send in your tea-lightful submissions
 - Gudis
     - Bound per pet per Gudi, AKA regardless of colour, a specific gudi item will bind with a specific pet
@@ -91,15 +94,21 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - Unbinding a pet will remove its chunkloading
     - Amnestics now work on pets and will cause them to forget their owners and unbind from any gudis (DOUBLE CHECK THE CODE WITH HAPPPY)
     - You may only bind a pet if you own it
+- Cenotaphs & Raw Silver Nuggets
+    - Found in all Abandoned Camps
+    - I hope silver nuggets will allow for a more consistent way to obtain silver. Rather than giving an entire boullion, I can give smaller pieces more consistently 
+    - Cenotaphs are one of the ways to get it but I've added it into other Loottables as well
+    - I've done the same with diamonds, by adding Raw Diamond Shards
+    - The Abandoned Camp Loot may look pretty mid at first, and..I suppose it is, but to encourage even late-game players to check them out im going to try and add more unique, novel loot to specific structures
+    - For example, Abandoned camps are the only way to obtain the Lighter, an unbreakable flint and steel item
+    - I think little things like that will make them worth checking out, but not so OP as to ruin an early-game player's fun with max kit
 
 
 ### Tweaks and Small Additions
 - Ladders now have a 3D model
-- Horse, Nautilus, Beacon, and Crafter UI Textures added
 - Heart Container loss can now be toggled by running:
     - `/function matcha:config/heart_container_loss_on_death/toggle` (fautore)
 - Chickens no longer drop feathers on death
-- Scaffolding can now also be made from sticks, bamboo scaffolding buffed
 - Nerfed Fossil Ore, appears less often and drops less bones (I want it to be worth mining, there was too much and it was too easily ignored)
 - Sugar Cane made to look like Sugar Cane instead of Bamboo
 - Sguar cane can now grow on mud, clay, and muddy mangrove roots
@@ -108,8 +117,6 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
 - Removed Apple, Golden Apple, Golden carrot 3D models (I only want models for matcha foods and a couple other exceptions)
 - Farmer no longer sells bonemeal
 - Coarse dirt and Gravel textures made more distinct
-- Raw Silver Nuggets & Raw Diamond Shards
-    - Why?: This allows me to give a reward that is in-between a full diamond or silver, but is still good! I needed more mid-tier rewards for loot
 - Loottable Rework
     - More consistent "good" loot, and certain structures are given more unique loot
     - For example, mineshafts now give better loot than dungeons, but only dungeons have horse-related exclusive items
@@ -287,7 +294,6 @@ For the Winter Drop
 
 - Enchanted Sugar Cubes
 
-- Advancements (With songs, but parsed down a bit)
 
 - When done with brewing
 - Update Iglu potion with a sparkling Crimson Kombucha
@@ -300,7 +306,9 @@ For the Winter Drop
 
 - Tool XP for armour needs to be added
 
+- Advancements (With songs, but parsed down a bit)
 - Advs for everythign, troughs, animals, honing, everything
+- Change advs like Happy pigs to have @n but within a set range (~30 blocks?)
 
 - Warding Sword needs to be something other than stone, same with silver sword. I dont know what that would be though, maybe poison potato?...Why didn't I do this for every tool...
 
