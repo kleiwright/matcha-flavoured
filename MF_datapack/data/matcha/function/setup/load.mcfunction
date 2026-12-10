@@ -27,6 +27,9 @@ advancement revoke @a from matcha:imm_revoke
 # Enable Heartbreaker trigger command
 scoreboard players enable @a undo_heartbreaker
 
+# Enable Info trigger command
+scoreboard players enable @a matcha_info
+
 # Start favorite food setup
 function matcha:favorite_food/favorite_food_setup
 

@@ -11,7 +11,9 @@
     "resource_pack": {
         "load": ["MF_resourcepack"]
     },
-    "pipeline": [],
+    "pipeline": [
+        "matcha_flavoured.add_version"
+    ],
 
     "output": "build"
 }
