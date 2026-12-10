@@ -1,0 +1,17 @@
+[project]
+name = "matcha-flavoured"
+version = "0.1.0"
+description = "A Minecraft Datapack"
+readme = "README.md"
+authors = [ ]
+requires-python = ">=3.14"
+dependencies = [
+    "beet>=0.122.0",
+]
+
+[project.scripts]
+painting-cycle-brush = "matcha:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"

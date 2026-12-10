@@ -1,0 +1,17 @@
+{
+    "name": "Matcha Flavoured",
+    "description": "A Minecraft Datapack",
+
+    "require": [
+        "beet.contrib.unknown_files"
+    ],
+    "data_pack": {
+        "load": ["MF_datapack"]
+    },
+    "resource_pack": {
+        "load": ["MF_resourcepack"]
+    },
+    "pipeline": [],
+
+    "output": "build"
+}
