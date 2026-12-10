@@ -16,8 +16,8 @@ execute if predicate matcha:mob_checks/has_sheep_vehicle \
 
 execute unless predicate matcha:mob_checks/has_vehicle \
     if score @s matcha.chicken_mounting_cooldown matches ..0 \
-    if entity @n[type=sheep,distance=..2] \
-    run function matcha:environmental/chicken/mount/mount    
+    if entity @n[type=sheep,distance=..2,predicate=!matcha:mob_checks/has_chicken_passenger] \
+    run function matcha:environmental/chicken/mount/mount
 
 # I use mounting cooldown in these commands because otherwise it will mount and dismount in the same tick, i just need someway of having the function knowing that one of the other already happened
 
