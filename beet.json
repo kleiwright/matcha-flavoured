@@ -1,0 +1,34 @@
+{
+    "name": "Matcha Flavoured",
+    "description": "A Minecraft Datapack",
+
+    "require": [
+        "beet.contrib.unknown_files"
+    ],
+    "data_pack": {
+        "load": ["MF_datapack"]
+    },
+    "resource_pack": {
+        "load": ["MF_resourcepack"]
+    },
+    "pipeline": [
+        "matcha_flavoured.add_version",
+        "beet.contrib.copy_files"
+    ],
+    "meta": {
+        "copy_files": {
+            "data_pack": {
+                ".": [
+                    "./MF_datapack/*.md"
+                ]
+            },
+            "resource_pack": {
+                ".": [
+                    "./MF_resourcepack/*.md"
+                ]
+            }
+        }
+    },
+
+    "output": "build"
+}

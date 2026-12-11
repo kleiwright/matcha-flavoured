@@ -178,3 +178,6 @@ scoreboard objectives add matcha.tool.max_damage dummy
 
 # Add Trigger Scoreboard to set heart loss
 scoreboard objectives add undo_heartbreaker trigger
+
+# Add Trigger Scoreboard to set heart loss
+scoreboard objectives add matcha_info trigger

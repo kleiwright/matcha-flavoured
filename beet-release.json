@@ -1,0 +1,19 @@
+{
+    "extend": ["beet.json"],
+    "directory": ".",
+    "version": "1.12.1",
+    "data_pack": {
+        "name": "MF_DP_{{ project_version.replace('.', '_') }}",
+        "zipped": true
+    },
+    "resource_pack": {
+        "name": "MF_RP_{{ project_version.replace('.', '_') }}",
+        "zipped": true
+    },
+    "meta": {
+        "autosave": {
+            "link": false
+        }
+    },
+    "output": "build"
+}
