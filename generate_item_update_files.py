@@ -847,7 +847,7 @@ def creationHelper(obj, item):
     temp_models_predicates = []
     models_predicates = []
     for i in range(len(models)):
-        temp_models_predicates.append(item_predicate({"components": {"minecraft:item_name": models[i]}}, slots).createDict)
+        temp_models_predicates.append(item_predicate({"components": {"minecraft:item_model": models[i]}}, slots).createDict)
         for i2 in range(len(temp_models_predicates[i])):
             models_predicates.append(temp_models_predicates[i][i2])
     version_predicates = item_predicate({"predicates": {"minecraft:custom_data": {"version": version}}}, slots).createDict
