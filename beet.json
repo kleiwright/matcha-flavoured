@@ -12,8 +12,23 @@
         "load": ["MF_resourcepack"]
     },
     "pipeline": [
-        "matcha_flavoured.add_version"
+        "matcha_flavoured.add_version",
+        "beet.contrib.copy_files"
     ],
+    "meta": {
+        "copy_files": {
+            "data_pack": {
+                ".": [
+                    "./MF_datapack/*.md"
+                ]
+            },
+            "resource_pack": {
+                ".": [
+                    "./MF_resourcepack/*.md"
+                ]
+            }
+        }
+    },
 
     "output": "build"
 }
