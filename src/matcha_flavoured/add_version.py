@@ -1,7 +1,10 @@
 from beet import Context, Language, Function
 import subprocess
 
-def get_version_string():
+def get_version_string(ctx: Context):
+    if ctx.project_version != None:
+        return ctx.project_version
+
     version = "Unknown"
 
     try:
@@ -20,7 +23,7 @@ def get_version_string():
     return version
 
 def rp_version_lang(ctx: Context):
-    version = get_version_string()
+    version = get_version_string(ctx)
 
     for lang in ctx.assets.languages.values():
         lang.data["log.kleispack.rp_version"] = version
@@ -28,7 +31,7 @@ def rp_version_lang(ctx: Context):
 
 def beet_default(ctx: Context):
     ctx.require(rp_version_lang)
-    version = get_version_string()
+    version = get_version_string(ctx)
     click_hover = f'"click_event":{{"action":"copy_to_clipboard","value":"{version}"}},"hover_event":{{"action":"show_text","value":{{"translate":"chat.copy.click"}}}}'
 
     ctx.data["matcha:info"] = Function(
