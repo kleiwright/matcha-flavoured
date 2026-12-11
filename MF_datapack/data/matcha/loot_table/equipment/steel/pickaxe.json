@@ -68,7 +68,12 @@
 								]
 							},
 							"minecraft:custom_data": {
-								"version": 1
+								"version": 2
+							},
+							"minecraft:tooltip_display": {
+								"hidden_components": [
+									"minecraft:attribute_modifiers"
+								]
 							}
 						}
 					}

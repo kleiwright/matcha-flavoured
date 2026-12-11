@@ -141,6 +141,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -165,7 +166,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -227,6 +228,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -258,7 +260,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -294,6 +296,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -311,7 +314,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -355,6 +358,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -379,7 +383,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -415,6 +419,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -432,7 +437,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -489,6 +494,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -513,7 +519,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -568,6 +574,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -591,7 +598,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -648,6 +655,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -672,7 +680,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -713,6 +721,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -734,7 +743,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -779,6 +788,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -804,7 +814,7 @@
 				},
 				"!minecraft:use_remainder": {},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -840,6 +850,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -857,7 +868,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -893,6 +904,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -910,7 +922,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -946,6 +958,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -963,7 +976,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -999,6 +1012,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1016,7 +1030,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1052,6 +1066,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1069,7 +1084,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1105,6 +1120,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1122,7 +1138,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1158,6 +1174,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1175,7 +1192,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1230,6 +1247,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1254,7 +1272,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1298,6 +1316,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.5,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1322,7 +1341,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1369,6 +1388,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1386,7 +1406,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1430,6 +1450,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1448,7 +1469,7 @@
 				},
 				"minecraft:custom_data": {
 					"matcha:aura_3s": {},
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1505,6 +1526,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1529,7 +1551,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1581,6 +1603,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 3.0,
+					"sound": "minecraft:entity.generic.eat",
 					"animation": "drink",
 					"has_consume_particles": true,
 					"on_consume_effects": [
@@ -1609,7 +1632,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1664,6 +1687,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1688,7 +1712,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1743,6 +1767,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -1767,7 +1792,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -1912,6 +1937,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 3.0,
+					"sound": "minecraft:entity.generic.eat",
 					"animation": "drink",
 					"has_consume_particles": true,
 					"on_consume_effects": [
@@ -1940,7 +1966,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2015,6 +2041,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.2,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2032,7 +2059,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2084,6 +2111,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 3.0,
+					"sound": "minecraft:entity.generic.eat",
 					"animation": "drink",
 					"has_consume_particles": true,
 					"on_consume_effects": [
@@ -2112,7 +2140,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2156,6 +2184,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2180,7 +2209,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2232,6 +2261,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 3.0,
+					"sound": "minecraft:entity.generic.eat",
 					"animation": "drink",
 					"has_consume_particles": true,
 					"on_consume_effects": [
@@ -2260,7 +2290,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2270,9 +2300,6 @@
 			"folder": [
 				[
 					"food_oven"
-				],
-				[
-					"crafting"
 				]
 			],
 			"names": [
@@ -2315,6 +2342,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 3.0,
+					"sound": "minecraft:entity.generic.eat",
 					"animation": "drink",
 					"has_consume_particles": true,
 					"on_consume_effects": [
@@ -2343,7 +2371,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2398,6 +2426,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2422,7 +2451,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2463,6 +2492,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2487,7 +2517,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2579,6 +2609,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2603,7 +2634,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2727,6 +2758,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2744,7 +2776,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2796,6 +2828,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2820,7 +2853,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -2872,6 +2905,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -2896,7 +2930,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3011,6 +3045,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.2,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3035,7 +3070,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3123,6 +3158,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -3150,7 +3186,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3209,6 +3245,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -3243,7 +3280,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3295,6 +3332,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3319,7 +3357,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3352,6 +3390,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3369,7 +3408,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3421,6 +3460,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3445,7 +3485,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3497,6 +3537,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3521,7 +3562,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3561,24 +3602,14 @@
 					"translate": "item.kleispack.chorus_mochi",
 					"color": "#ae6cbc"
 				},
-				"minecraft:lore": [
-					{
-						"text": "\ue030\ue030",
-						"color": "red",
-						"italic": false
-					},
-					{
-						"translate": "effect.kleispack.levitation_30",
-						"with": [
-							"0:01"
-						],
-						"color": "#ae6cbc",
-						"italic": false
-					}
-				],
-				"!minecraft:food": {},
+				"minecraft:food": {
+					"nutrition": 0,
+					"saturation": 0,
+					"can_always_eat": true
+				},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3602,9 +3633,26 @@
 						}
 					]
 				},
+				"minecraft:max_stack_size": 64,
+				"minecraft:lore": [
+					{
+						"text": "\ue030\ue030",
+						"color": "red",
+						"italic": false
+					},
+					{
+						"translate": "effect.kleispack.levitation_30",
+						"with": [
+							"0:01"
+						],
+						"color": "#ae6cbc",
+						"italic": false
+					}
+				],
 				"minecraft:custom_data": {
-					"version": 1
-				}
+					"version": 2
+				},
+				"!minecraft:food": {}
 			},
 			"ignore": null
 		},
@@ -3657,6 +3705,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3684,7 +3733,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3775,6 +3824,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.5,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3799,7 +3849,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3843,6 +3893,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 2.0,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3860,7 +3911,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -3979,6 +4030,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -3996,7 +4048,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4048,6 +4100,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4072,7 +4125,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4124,6 +4177,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4142,7 +4196,7 @@
 				},
 				"minecraft:custom_data": {
 					"matcha:aura_60s": {},
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4227,10 +4281,6 @@
 			"folder": [
 				[
 					"food_crafting"
-				],
-				[
-					"food",
-					"recipe"
 				]
 			],
 			"names": [
@@ -4267,6 +4317,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4287,7 +4338,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4333,6 +4384,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4364,7 +4416,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4423,6 +4475,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4454,7 +4507,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4495,6 +4548,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4519,7 +4573,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4573,6 +4627,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4597,7 +4652,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4651,6 +4706,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -4678,7 +4734,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4730,6 +4786,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4754,7 +4811,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4803,6 +4860,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.3,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4824,7 +4882,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -4963,6 +5021,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 2.0,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -4980,7 +5039,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5040,6 +5099,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.2,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -5071,7 +5131,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5204,6 +5264,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -5228,7 +5289,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5261,6 +5322,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -5278,7 +5340,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5457,6 +5519,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -5481,7 +5544,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5606,6 +5669,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -5640,7 +5704,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5717,6 +5781,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -5744,7 +5809,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5796,6 +5861,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -5823,7 +5889,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5931,6 +5997,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -5951,7 +6018,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -5995,6 +6062,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -6015,7 +6083,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6130,6 +6198,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -6157,7 +6226,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6266,6 +6335,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6283,7 +6353,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6335,6 +6405,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6359,7 +6430,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6411,6 +6482,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6435,7 +6507,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6560,6 +6632,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6577,7 +6650,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6629,6 +6702,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6656,7 +6730,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6708,6 +6782,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": false,
 					"on_consume_effects": [
 						{
@@ -6735,7 +6810,7 @@
 					"id": "minecraft:glass_bottle"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6804,6 +6879,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6821,7 +6897,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6865,6 +6941,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6885,7 +6962,7 @@
 					"id": "minecraft:bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -6934,6 +7011,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -6958,7 +7036,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -7076,21 +7154,14 @@
 					"translate": "item.kleispack.sweet_berry_toast",
 					"color": "#e85e8f"
 				},
-				"minecraft:lore": [
-					{
-						"text": "\ue030\ue030\ue030\ue030\ue030",
-						"color": "red",
-						"italic": false
-					},
-					{
-						"text": "\ue030\ue030\ue030\ue030 (8:00)",
-						"color": "gray",
-						"italic": false
-					}
-				],
-				"!minecraft:food": {},
+				"minecraft:food": {
+					"nutrition": 0,
+					"saturation": 0,
+					"can_always_eat": true
+				},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -7114,9 +7185,23 @@
 						}
 					]
 				},
+				"minecraft:max_stack_size": 64,
+				"minecraft:lore": [
+					{
+						"text": "\ue030\ue030\ue030\ue030\ue030",
+						"color": "red",
+						"italic": false
+					},
+					{
+						"text": "\ue030\ue030\ue030\ue030 (8:00)",
+						"color": "gray",
+						"italic": false
+					}
+				],
 				"minecraft:custom_data": {
-					"version": 1
-				}
+					"version": 2
+				},
+				"!minecraft:food": {}
 			},
 			"ignore": null
 		},
@@ -7154,6 +7239,7 @@
 				],
 				"minecraft:consumable": {
 					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
 					"on_consume_effects": [
 						{
 							"type": "minecraft:apply_effects",
@@ -7180,7 +7266,7 @@
 					"can_always_eat": true
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -7347,6 +7433,7 @@
 					"can_always_eat": true
 				},
 				"minecraft:consumable": {
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -7402,7 +7489,7 @@
 					}
 				],
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -7449,6 +7536,7 @@
 				},
 				"minecraft:consumable": {
 					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
 					"on_consume_effects": [
 						{
 							"type": "minecraft:apply_effects",
@@ -7491,7 +7579,7 @@
 					"id": "bowl"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -7535,6 +7623,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -7552,7 +7641,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -7596,6 +7685,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -7613,7 +7703,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -7657,6 +7747,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -7674,7 +7765,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -7718,6 +7809,7 @@
 				"!minecraft:food": {},
 				"minecraft:consumable": {
 					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
 					"has_consume_particles": true,
 					"on_consume_effects": [
 						{
@@ -7735,7 +7827,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -8640,7 +8732,7 @@
 				"minecraft:max_damage": 1000,
 				"minecraft:custom_data": {
 					"has_intrinsic_enchants": 1,
-					"version": 1
+					"version": 2
 				},
 				"minecraft:stored_enchantments": {
 					"matcha:adamant_armour": 1,
@@ -8711,7 +8803,7 @@
 				"minecraft:repairable": {
 					"items": [
 						"minecraft:diamond_block",
-						"minecraft:netherite_scrap"
+						"minecraft:gold_block"
 					]
 				},
 				"minecraft:item_name": {
@@ -11177,6 +11269,11 @@
 				"minecraft:tool": {
 					"rules": [
 						{
+							"blocks": "minecraft:obsidian",
+							"speed": 3,
+							"correct_for_drops": false
+						},
+						{
 							"blocks": "#minecraft:mineable/axe",
 							"speed": 15,
 							"correct_for_drops": true
@@ -11273,7 +11370,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -12782,6 +12879,11 @@
 				"minecraft:tool": {
 					"rules": [
 						{
+							"blocks": "minecraft:obsidian",
+							"speed": 3,
+							"correct_for_drops": false
+						},
+						{
 							"blocks": "#minecraft:mineable/axe",
 							"speed": 7,
 							"correct_for_drops": true
@@ -12802,7 +12904,7 @@
 				"minecraft:item_model": "matcha:shakudo_dolabra",
 				"minecraft:custom_data": {
 					"has_intrinsic_enchants": 1,
-					"version": 1
+					"version": 2
 				},
 				"minecraft:stored_enchantments": {
 					"minecraft:silk_touch": 1
@@ -14608,6 +14710,11 @@
 				"minecraft:tool": {
 					"rules": [
 						{
+							"blocks": "minecraft:obsidian",
+							"speed": 3,
+							"correct_for_drops": false
+						},
+						{
 							"blocks": "#minecraft:mineable/axe",
 							"speed": 7,
 							"correct_for_drops": true
@@ -14680,7 +14787,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -15216,7 +15323,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -15370,7 +15477,7 @@
 					]
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -23435,7 +23542,7 @@
 					"version": 1
 				}
 			},
-			"ignore": null
+			"ignore": true
 		},
 		"carbon_rich_iron": {
 			"version": 1,
@@ -23489,12 +23596,17 @@
 			"type": "enchanted_boots",
 			"processed": true,
 			"components": {
+				"minecraft:item_model": "minecraft:chainmail_boots",
+				"minecraft:item_name": {
+					"translate": "item.minecraft.chainmail_boots",
+					"color": "white"
+				},
 				"minecraft:max_damage": 300,
 				"minecraft:lore": [
 					{
 						"translate": "desc.kleispack.armour",
 						"with": [
-							"2"
+							2
 						],
 						"color": "dark_green",
 						"italic": false
@@ -23518,12 +23630,12 @@
 				"minecraft:enchantments": {
 					"minecraft:thorns": 3
 				},
-				"minecraft:item_name": {
-					"translate": "item.minecraft.chainmail_boots",
-					"color": "white"
+				"minecraft:equippable": {
+					"slot": "feet",
+					"asset_id": "minecraft:chainmail"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -23555,6 +23667,11 @@
 			"type": "enchanted_chestplate",
 			"processed": true,
 			"components": {
+				"minecraft:item_model": "minecraft:chainmail_chestplate",
+				"minecraft:item_name": {
+					"translate": "item.minecraft.chainmail_chestplate",
+					"color": "white"
+				},
 				"minecraft:max_damage": 300,
 				"minecraft:lore": [
 					{
@@ -23584,12 +23701,12 @@
 				"minecraft:enchantments": {
 					"minecraft:thorns": 3
 				},
-				"minecraft:item_name": {
-					"translate": "item.minecraft.chainmail_chestplate",
-					"color": "white"
+				"minecraft:equippable": {
+					"slot": "chest",
+					"asset_id": "minecraft:chainmail"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -23621,6 +23738,11 @@
 			"type": "enchanted_helmet",
 			"processed": true,
 			"components": {
+				"minecraft:item_model": "minecraft:chainmail_helmet",
+				"minecraft:item_name": {
+					"translate": "item.minecraft.chainmail_helmet",
+					"color": "white"
+				},
 				"minecraft:max_damage": 300,
 				"minecraft:lore": [
 					{
@@ -23650,12 +23772,12 @@
 				"minecraft:enchantments": {
 					"minecraft:thorns": 3
 				},
-				"minecraft:item_name": {
-					"translate": "item.minecraft.chainmail_helmet",
-					"color": "white"
+				"minecraft:equippable": {
+					"slot": "head",
+					"asset_id": "minecraft:chainmail"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -23687,6 +23809,11 @@
 			"type": "enchanted_leggings",
 			"processed": true,
 			"components": {
+				"minecraft:item_model": "minecraft:chainmail_leggings",
+				"minecraft:item_name": {
+					"translate": "item.minecraft.chainmail_leggings",
+					"color": "white"
+				},
 				"minecraft:max_damage": 300,
 				"minecraft:lore": [
 					{
@@ -23716,12 +23843,12 @@
 				"minecraft:enchantments": {
 					"minecraft:thorns": 3
 				},
-				"minecraft:item_name": {
-					"translate": "item.minecraft.chainmail_leggings",
-					"color": "white"
+				"minecraft:equippable": {
+					"slot": "legs",
+					"asset_id": "minecraft:chainmail"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -24627,42 +24754,10 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:heart_container",
-				"minecraft:item_name": {
-					"translate": "item.kleispack.crystal_heart"
-				},
-				"minecraft:rarity": "rare",
 				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"!minecraft:food": {},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
+				"minecraft:rarity": "rare",
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -28073,9 +28168,7 @@
 					{
 						"translate": "desc.kleispack.armour",
 						"with": [
-							{
-								"text": "2"
-							}
+							2
 						],
 						"color": "dark_green",
 						"italic": false
@@ -28083,19 +28176,7 @@
 					{
 						"translate": "desc.kleispack.fall_height_attribute",
 						"with": [
-							{
-								"text": "2"
-							}
-						],
-						"color": "dark_green",
-						"italic": false
-					},
-					{
-						"translate": "desc.kleispack.step_height",
-						"with": [
-							{
-								"text": "1"
-							}
+							2
 						],
 						"color": "dark_green",
 						"italic": false
@@ -28131,13 +28212,6 @@
 						"amount": 2,
 						"operation": "add_value",
 						"slot": "feet"
-					},
-					{
-						"type": "minecraft:step_height",
-						"id": "leather_boot_step_height",
-						"amount": 1,
-						"operation": "add_value",
-						"slot": "feet"
 					}
 				],
 				"minecraft:enchantments": {
@@ -28158,7 +28232,7 @@
 					"items": "minecraft:rabbit_hide"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -28401,14 +28475,16 @@
 			"type": "enchanted_leggings",
 			"processed": true,
 			"components": {
-				"minecraft:max_damage": 350,
+				"minecraft:item_name": {
+					"translate": "item.kleispack.sturdy_leather_leggings",
+					"color": "white"
+				},
+				"minecraft:item_model": "matcha:sturdy_leather_leggings",
 				"minecraft:lore": [
 					{
 						"translate": "desc.kleispack.armour",
 						"with": [
-							{
-								"text": "3"
-							}
+							3
 						],
 						"color": "dark_green",
 						"italic": false
@@ -28416,9 +28492,7 @@
 					{
 						"translate": "desc.kleispack.fall_height_attribute",
 						"with": [
-							{
-								"text": "2"
-							}
+							2
 						],
 						"color": "dark_green",
 						"italic": false
@@ -28457,22 +28531,19 @@
 					}
 				],
 				"minecraft:enchantments": {
-					"minecraft:projectile_protection": 3
+					"minecraft:projectile_protection": 3,
+					"matcha:step_height": 1
 				},
-				"minecraft:item_model": "matcha:sturdy_leather_leggings",
 				"minecraft:equippable": {
 					"slot": "legs",
 					"asset_id": "matcha:sturdy_leather"
 				},
-				"minecraft:item_name": {
-					"translate": "item.kleispack.sturdy_leather_leggings",
-					"color": "white"
-				},
+				"minecraft:max_damage": 350,
 				"minecraft:repairable": {
 					"items": "minecraft:rabbit_hide"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30101,20 +30172,12 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:hepatizon_laurel",
-				"minecraft:equippable": {
-					"slot": "head",
-					"asset_id": "matcha:hepatizon_laurel"
-				},
-				"minecraft:item_name": {
-					"translate": "item.kleispack.hepatizon_laurel",
-					"color": "#ac7b5c"
-				},
+				"minecraft:max_damage": 250,
 				"minecraft:lore": [
 					{
 						"translate": "desc.kleispack.armour",
 						"with": [
-							"1"
+							1
 						],
 						"color": "dark_green",
 						"italic": false
@@ -30128,31 +30191,46 @@
 						"italic": false
 					}
 				],
+				"minecraft:item_name": {
+					"translate": "item.kleispack.hepatizon_laurel",
+					"color": "#ac7b5c"
+				},
 				"minecraft:attribute_modifiers": [
 					{
-						"id": "minecraft:armor.helmet",
-						"type": "minecraft:armor",
+						"type": "minecraft:movement_speed",
+						"id": "bronze_helmet",
+						"amount": 0.1,
 						"operation": "add_value",
-						"amount": 1,
 						"slot": "head"
 					},
 					{
-						"id": "bronze_helmet",
-						"type": "minecraft:movement_speed",
+						"type": "minecraft:armor",
+						"id": "minecraft:armor.helmet",
+						"amount": 1,
 						"operation": "add_value",
-						"amount": 0.1,
+						"slot": "head"
+					},
+					{
+						"type": "minecraft:knockback_resistance",
+						"id": "minecraft:armor.helmet",
+						"amount": 0,
+						"operation": "add_value",
 						"slot": "head"
 					}
 				],
-				"minecraft:max_stack_size": 1,
-				"!minecraft:consumable": {},
 				"minecraft:tooltip_display": {
 					"hidden_components": [
 						"minecraft:attribute_modifiers"
 					]
 				},
+				"minecraft:item_model": "matcha:hepatizon_laurel",
+				"minecraft:equippable": {
+					"slot": "head",
+					"asset_id": "matcha:hepatizon_laurel"
+				},
+				"minecraft:unbreakable": {},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30345,41 +30423,21 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:heart_container",
 				"minecraft:item_name": {
-					"translate": "item.kleispack.crystal_heart"
+					"translate": "item.kleispack.divine_comedy"
 				},
-				"minecraft:rarity": "rare",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
+				"minecraft:rarity": "uncommon",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:divine_comedy",
+				"minecraft:lore": [
+					{
+						"translate": "item.kleispack.divine_comedy.desc",
+						"color": "gray",
+						"italic": false
+					}
+				],
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30439,41 +30497,21 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:heart_container",
 				"minecraft:item_name": {
-					"translate": "item.kleispack.crystal_heart"
+					"translate": "item.kleispack.paradise_lost"
 				},
-				"minecraft:rarity": "rare",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
+				"minecraft:rarity": "uncommon",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:paradise_lost",
+				"minecraft:lore": [
+					{
+						"translate": "item.kleispack.paradise_lost.desc",
+						"color": "gray",
+						"italic": false
+					}
+				],
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30508,22 +30546,13 @@
 			"processed": true,
 			"components": {
 				"minecraft:item_name": {
-					"translate": "item.kleispack.ofuda"
+					"translate": "item.kleispack.avesta"
 				},
-				"minecraft:lore": [
-					{
-						"translate": "item.kleispack.blessing.ahura_mazda",
-						"color": "dark_gray",
-						"italic": false
-					}
-				],
-				"minecraft:item_model": "matcha:ofuda",
-				"minecraft:stored_enchantments": {
-					"minecraft:efficiency": 2,
-					"minecraft:unbreaking": 1
-				},
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:avesta",
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30558,21 +30587,20 @@
 			"processed": true,
 			"components": {
 				"minecraft:item_name": {
-					"translate": "item.kleispack.ofuda"
+					"translate": "item.kleispack.quran"
 				},
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:quran",
 				"minecraft:lore": [
 					{
-						"translate": "item.kleispack.blessing.muhammad",
-						"color": "dark_gray",
+						"translate": "item.kleispack.quran.desc",
+						"color": "gray",
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:ofuda",
-				"minecraft:stored_enchantments": {
-					"minecraft:protection": 2
-				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30607,23 +30635,20 @@
 			"processed": true,
 			"components": {
 				"minecraft:item_name": {
-					"translate": "item.kleispack.ofuda"
+					"translate": "item.kleispack.tanakh"
 				},
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:tanakh",
 				"minecraft:lore": [
 					{
-						"translate": "item.kleispack.blessing.moshe",
-						"color": "dark_gray",
+						"translate": "item.kleispack.tanakh.desc",
+						"color": "gray",
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:ofuda",
-				"minecraft:stored_enchantments": {
-					"minecraft:loyalty": 3,
-					"matcha:traversal": 3,
-					"minecraft:power": 2
-				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30658,21 +30683,20 @@
 			"processed": true,
 			"components": {
 				"minecraft:item_name": {
-					"translate": "item.kleispack.ofuda"
+					"translate": "item.kleispack.enoch"
 				},
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:enoch",
 				"minecraft:lore": [
 					{
-						"translate": "item.kleispack.blessing.samyaza",
-						"color": "dark_gray",
+						"translate": "item.kleispack.enoch.desc",
+						"color": "gray",
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:ofuda",
-				"minecraft:stored_enchantments": {
-					"minecraft:sharpness": 3
-				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30707,21 +30731,20 @@
 			"processed": true,
 			"components": {
 				"minecraft:item_name": {
-					"translate": "item.kleispack.ofuda"
+					"translate": "item.kleispack.key_of_solomon"
 				},
+				"minecraft:rarity": "epic",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:solomon",
 				"minecraft:lore": [
 					{
-						"translate": "item.kleispack.blessing.belial",
-						"color": "dark_gray",
+						"translate": "item.kleispack.key_of_solomon.desc",
+						"color": "gray",
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:ofuda",
-				"minecraft:stored_enchantments": {
-					"minecraft:mending": 1
-				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30818,7 +30841,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_andesite"
 				},
-				"minecraft:item_model": "matcha:bulk_andesite",
+				"minecraft:item_model": "minecraft:andesite",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_andesite.desc",
@@ -30843,7 +30866,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30881,7 +30904,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_granite"
 				},
-				"minecraft:item_model": "matcha:bulk_granite",
+				"minecraft:item_model": "minecraft:granite",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_granite.desc",
@@ -30906,7 +30929,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -30944,7 +30967,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_diorite"
 				},
-				"minecraft:item_model": "matcha:bulk_diorite",
+				"minecraft:item_model": "minecraft:diorite",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_diorite.desc",
@@ -30969,7 +30992,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31007,7 +31030,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_stone"
 				},
-				"minecraft:item_model": "matcha:bulk_stone",
+				"minecraft:item_model": "minecraft:stone",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_stone.desc",
@@ -31032,7 +31055,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31139,7 +31162,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_smooth_red_sandstone"
 				},
-				"minecraft:item_model": "matcha:bulk_smooth_red_sandstone",
+				"minecraft:item_model": "minecraft:smooth_red_sandstone",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_smooth_red_sandstone.desc",
@@ -31164,7 +31187,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31202,7 +31225,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_smooth_sandstone"
 				},
-				"minecraft:item_model": "matcha:bulk_smooth_sandstone",
+				"minecraft:item_model": "minecraft:smooth_sandstone",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_smooth_sandstone.desc",
@@ -31227,7 +31250,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31265,7 +31288,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_terracotta"
 				},
-				"minecraft:item_model": "matcha:bulk_terracotta",
+				"minecraft:item_model": "minecraft:terracotta",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_terracotta.desc",
@@ -31290,7 +31313,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31328,7 +31351,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_deepslate"
 				},
-				"minecraft:item_model": "matcha:bulk_deepslate",
+				"minecraft:item_model": "minecraft:deepslate",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_deepslate.desc",
@@ -31353,7 +31376,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31391,7 +31414,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_glass"
 				},
-				"minecraft:item_model": "matcha:bulk_glass",
+				"minecraft:item_model": "minecraft:glass",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_glass.desc",
@@ -31416,7 +31439,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31454,7 +31477,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_tuff"
 				},
-				"minecraft:item_model": "matcha:bulk_tuff",
+				"minecraft:item_model": "minecraft:tuff",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_tuff.desc",
@@ -31479,7 +31502,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31517,7 +31540,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_dripstone"
 				},
-				"minecraft:item_model": "matcha:bulk_flowstone",
+				"minecraft:item_model": "minecraft:dripstone_block",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_dripstone.desc",
@@ -31542,7 +31565,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31580,7 +31603,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_prismarine"
 				},
-				"minecraft:item_model": "matcha:bulk_malachite",
+				"minecraft:item_model": "minecraft:prismarine",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_prismarine.desc",
@@ -31605,7 +31628,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31643,7 +31666,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_cinnabar"
 				},
-				"minecraft:item_model": "matcha:bulk_cinnabar",
+				"minecraft:item_model": "minecraft:cinnabar",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_cinnabar.desc",
@@ -31668,7 +31691,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31706,7 +31729,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_calcite"
 				},
-				"minecraft:item_model": "matcha:bulk_calcite",
+				"minecraft:item_model": "minecraft:calcite",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_calcite.desc",
@@ -31731,7 +31754,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31790,7 +31813,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_smooth_quartz"
 				},
-				"minecraft:item_model": "matcha:bulk_smooth_quartz",
+				"minecraft:item_model": "minecraft:smooth_quartz",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_smooth_quartz.desc",
@@ -31815,7 +31838,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31853,7 +31876,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_smooth_basalt"
 				},
-				"minecraft:item_model": "matcha:bulk_smooth_basalt",
+				"minecraft:item_model": "minecraft:smooth_basalt",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_smooth_basalt.desc",
@@ -31878,7 +31901,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -31916,7 +31939,7 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.trade.bulk_blackstone"
 				},
-				"minecraft:item_model": "matcha:bulk_blackstone",
+				"minecraft:item_model": "minecraft:blackstone",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.trade.bulk_blackstone.desc",
@@ -31941,7 +31964,7 @@
 					"count": 64
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -34013,15 +34036,69 @@
 					},
 					{
 						"id": "minecraft:sweet_berries",
-						"count": 8
+						"count": 8,
+						"components": {
+							"minecraft:lore": [
+								{
+									"text": "\ue032",
+									"color": "red",
+									"italic": false
+								}
+							],
+							"minecraft:consumable": {
+								"consume_seconds": 1.6,
+								"has_consume_particles": true,
+								"on_consume_effects": [
+									{
+										"type": "minecraft:apply_effects",
+										"effects": [
+											{
+												"id": "minecraft:regeneration",
+												"amplifier": 2,
+												"duration": 12,
+												"show_particles": false,
+												"show_icon": false
+											}
+										]
+									}
+								]
+							}
+						}
 					},
 					{
 						"id": "minecraft:glow_berries",
-						"count": 8
+						"count": 8,
+						"components": {
+							"minecraft:lore": [
+								{
+									"text": "\ue032",
+									"color": "red",
+									"italic": false
+								}
+							],
+							"minecraft:consumable": {
+								"consume_seconds": 1.6,
+								"has_consume_particles": true,
+								"on_consume_effects": [
+									{
+										"type": "minecraft:apply_effects",
+										"effects": [
+											{
+												"id": "minecraft:regeneration",
+												"amplifier": 2,
+												"duration": 12,
+												"show_particles": false,
+												"show_icon": false
+											}
+										]
+									}
+								]
+							}
+						}
 					}
 				],
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -34145,19 +34222,23 @@
 				"minecraft:bundle_contents": [
 					{
 						"id": "minecraft:red_mushroom",
-						"count": 21
+						"count": 16
 					},
 					{
 						"id": "minecraft:brown_mushroom",
-						"count": 21
+						"count": 16
 					},
 					{
 						"id": "minecraft:glow_lichen",
-						"count": 21
+						"count": 16
+					},
+					{
+						"id": "minecraft:shelf_mushroom",
+						"count": 16
 					}
 				],
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -34203,7 +34284,34 @@
 					},
 					{
 						"id": "minecraft:carrot",
-						"count": 4
+						"count": 4,
+						"components": {
+							"minecraft:lore": [
+								{
+									"text": "\ue032",
+									"color": "red",
+									"italic": false
+								}
+							],
+							"minecraft:consumable": {
+								"consume_seconds": 1.6,
+								"has_consume_particles": true,
+								"on_consume_effects": [
+									{
+										"type": "minecraft:apply_effects",
+										"effects": [
+											{
+												"id": "minecraft:regeneration",
+												"amplifier": 2,
+												"duration": 12,
+												"show_particles": false,
+												"show_icon": false
+											}
+										]
+									}
+								]
+							}
+						}
 					},
 					{
 						"id": "minecraft:potato",
@@ -34211,7 +34319,7 @@
 					}
 				],
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -35451,41 +35559,20 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:heart_container",
+				"minecraft:item_model": "matcha:cheerful_clay_statue",
 				"minecraft:item_name": {
-					"translate": "item.kleispack.crystal_heart"
+					"translate": "item.kleispack.cheerful_clay_statue"
 				},
-				"minecraft:rarity": "rare",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
+				"minecraft:instrument": {
+					"sound_event": "minecraft:ambient.soul_sand_valley.mood",
+					"range": 16,
+					"use_duration": 30,
+					"description": {
+						"translate": "item.kleispack.cheerful_clay_statue.desc"
+					}
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -35519,41 +35606,20 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:heart_container",
+				"minecraft:item_model": "matcha:mournful_clay_statue",
 				"minecraft:item_name": {
-					"translate": "item.kleispack.crystal_heart"
+					"translate": "item.kleispack.mournful_clay_statue"
 				},
-				"minecraft:rarity": "rare",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
+				"minecraft:instrument": {
+					"sound_event": "minecraft:ambient.soul_sand_valley.mood",
+					"range": 16,
+					"use_duration": 30,
+					"description": {
+						"translate": "item.kleispack.mournful_clay_statue.desc"
+					}
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -37652,14 +37718,16 @@
 			"type": "enchanted_leggings",
 			"processed": true,
 			"components": {
-				"minecraft:max_damage": 350,
+				"minecraft:item_name": {
+					"translate": "item.kleispack.sturdy_leather_leggings",
+					"color": "white"
+				},
+				"minecraft:item_model": "matcha:sturdy_leather_leggings",
 				"minecraft:lore": [
 					{
 						"translate": "desc.kleispack.armour",
 						"with": [
-							{
-								"text": "3"
-							}
+							3
 						],
 						"color": "dark_green",
 						"italic": false
@@ -37667,9 +37735,7 @@
 					{
 						"translate": "desc.kleispack.fall_height_attribute",
 						"with": [
-							{
-								"text": "2"
-							}
+							2
 						],
 						"color": "dark_green",
 						"italic": false
@@ -37708,22 +37774,19 @@
 					}
 				],
 				"minecraft:enchantments": {
-					"minecraft:projectile_protection": 3
+					"minecraft:projectile_protection": 3,
+					"matcha:step_height": 1
 				},
-				"minecraft:item_model": "matcha:sturdy_leather_leggings",
 				"minecraft:equippable": {
 					"slot": "legs",
 					"asset_id": "matcha:sturdy_leather"
 				},
-				"minecraft:item_name": {
-					"translate": "item.kleispack.sturdy_leather_leggings",
-					"color": "white"
-				},
+				"minecraft:max_damage": 350,
 				"minecraft:repairable": {
 					"items": "minecraft:rabbit_hide"
 				},
 				"minecraft:custom_data": {
-					"version": 1
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -38162,6 +38225,5252 @@
 				"minecraft:item_model": "matcha:axolotl",
 				"minecraft:entity_data": {
 					"id": "minecraft:axolotl"
+				},
+				"minecraft:custom_data": {
+					"version": 1
+				}
+			},
+			"ignore": null
+		},
+		"braised_shelf_mushroom": {
+			"version": null,
+			"folder": [
+				[
+					"food_campfire"
+				],
+				[
+					"food_oven"
+				]
+			],
+			"names": [
+				{
+					"translate": "item.kleispack.braised_shelf_mushroom"
+				},
+				"Braised Shelf Mushrooms"
+			],
+			"models": [
+				"matcha:braised_shelf_mushroom"
+			],
+			"id": "minecraft:poisonous_potato",
+			"use": [
+				false,
+				false,
+				true
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {
+				"minecraft:item_model": "matcha:braised_shelf_mushroom",
+				"minecraft:item_name": {
+					"translate": "item.kleispack.braised_shelf_mushroom"
+				},
+				"minecraft:lore": [
+					{
+						"text": "\ue030",
+						"color": "red",
+						"italic": false
+					},
+					{
+						"translate": "effect.kleispack.jump_boost_2",
+						"with": [
+							"0:30"
+						],
+						"color": "#ece85f",
+						"italic": false
+					}
+				],
+				"!minecraft:food": {},
+				"minecraft:consumable": {
+					"consume_seconds": 0.8,
+					"sound": "minecraft:entity.generic.eat",
+					"has_consume_particles": true,
+					"on_consume_effects": [
+						{
+							"type": "minecraft:apply_effects",
+							"effects": [
+								{
+									"id": "minecraft:regeneration",
+									"amplifier": 2,
+									"duration": 24,
+									"show_particles": false,
+									"show_icon": false
+								},
+								{
+									"id": "minecraft:jump_boost",
+									"amplifier": 1,
+									"duration": 600,
+									"show_particles": false,
+									"show_icon": false
+								}
+							]
+						}
+					]
+				}
+			},
+			"ignore": null
+		},
+		"pickled_shelf_mushrooms": {
+			"version": null,
+			"folder": [
+				[
+					"food_crafting"
+				]
+			],
+			"names": [
+				{
+					"translate": "item.kleispack.pickled_shelf_mushrooms"
+				},
+				"Pickled Shelf Mushrooms"
+			],
+			"models": [
+				"matcha:pickled_shelf_mushrooms"
+			],
+			"id": "minecraft:poisonous_potato",
+			"use": [
+				false,
+				false,
+				true
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {
+				"minecraft:item_model": "matcha:pickled_shelf_mushrooms",
+				"minecraft:item_name": {
+					"translate": "item.kleispack.pickled_shelf_mushrooms"
+				},
+				"minecraft:lore": [
+					{
+						"text": "\ue030\ue030",
+						"color": "red",
+						"italic": false
+					},
+					{
+						"translate": "effect.kleispack.jump_boost_2",
+						"with": [
+							"5:00"
+						],
+						"color": "#ece85f",
+						"italic": false
+					}
+				],
+				"minecraft:food": {
+					"nutrition": 0,
+					"saturation": 0,
+					"can_always_eat": true
+				},
+				"minecraft:consumable": {
+					"consume_seconds": 1.6,
+					"sound": "minecraft:entity.generic.eat",
+					"has_consume_particles": false,
+					"on_consume_effects": [
+						{
+							"type": "minecraft:apply_effects",
+							"effects": [
+								{
+									"id": "minecraft:regeneration",
+									"amplifier": 2,
+									"duration": 48,
+									"show_particles": false,
+									"show_icon": false
+								},
+								{
+									"id": "minecraft:jump_boost",
+									"amplifier": 1,
+									"duration": 6000,
+									"show_particles": false,
+									"show_icon": true
+								}
+							]
+						}
+					]
+				},
+				"minecraft:use_remainder": {
+					"id": "minecraft:glass_bottle"
+				}
+			},
+			"ignore": null
+		},
+		"shelf_mushroom_kombucha": {
+			"version": null,
+			"folder": [
+				[
+					"food_crafting"
+				]
+			],
+			"names": [],
+			"models": [
+				"matcha:shelf_mushroom_kombucha"
+			],
+			"id": "minecraft:splash_potion",
+			"use": [
+				false,
+				true,
+				true
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {
+				"minecraft:item_model": "matcha:shelf_mushroom_kombucha",
+				"minecraft:custom_name": {
+					"translate": "item.kleispack.shelf_mushroom_kombucha",
+					"italic": false
+				},
+				"minecraft:lore": [
+					{
+						"translate": "desc.kleispack.throwable",
+						"color": "gray",
+						"italic": false
+					},
+					{
+						"translate": "effect.kleispack.jump_boost_3",
+						"with": [
+							"5:00"
+						],
+						"color": "#ece85f",
+						"italic": false
+					}
+				],
+				"minecraft:max_stack_size": 64,
+				"minecraft:potion_contents": {
+					"custom_color": 15515743,
+					"custom_effects": [
+						{
+							"id": "minecraft:jump_boost",
+							"amplifier": 2,
+							"duration": 6000,
+							"show_icon": true
+						}
+					]
+				},
+				"minecraft:tooltip_display": {
+					"hidden_components": [
+						"minecraft:potion_contents"
+					]
+				}
+			},
+			"ignore": null
+		},
+		"springy_stroganoff": {
+			"version": null,
+			"folder": [
+				[
+					"food_crafting"
+				]
+			],
+			"names": [
+				{
+					"translate": "item.kleispack.springy_stroganoff"
+				},
+				"Springy Stroganoff"
+			],
+			"models": [
+				"matcha:springy_stroganoff"
+			],
+			"id": "minecraft:poisonous_potato",
+			"use": [
+				false,
+				false,
+				true
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {
+				"minecraft:item_model": "matcha:springy_stroganoff",
+				"minecraft:item_name": {
+					"translate": "item.kleispack.springy_stroganoff"
+				},
+				"minecraft:lore": [
+					{
+						"text": "\ue030\ue030\ue030\ue030\ue030\ue030",
+						"color": "red",
+						"italic": false
+					},
+					{
+						"translate": "effect.kleispack.jump_boost_3",
+						"with": [
+							"10:00"
+						],
+						"color": "#ece85f",
+						"italic": false
+					}
+				],
+				"minecraft:food": {
+					"nutrition": 0,
+					"saturation": 0,
+					"can_always_eat": true
+				},
+				"minecraft:consumable": {
+					"consume_seconds": 1.8,
+					"sound": "minecraft:entity.generic.eat",
+					"on_consume_effects": [
+						{
+							"type": "minecraft:apply_effects",
+							"effects": [
+								{
+									"id": "minecraft:jump_boost",
+									"amplifier": 2,
+									"duration": 12000,
+									"show_particles": false,
+									"show_icon": true
+								},
+								{
+									"id": "minecraft:regeneration",
+									"amplifier": 2,
+									"duration": 144,
+									"show_particles": false,
+									"show_icon": false
+								}
+							]
+						}
+					]
+				},
+				"minecraft:use_remainder": {
+					"id": "bowl"
+				}
+			},
+			"ignore": null
+		},
+		"podzol": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:podzol",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"acacia_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:acacia_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"acacia_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:acacia_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"acacia_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:acacia_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"acacia_planks_from_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:acacia_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"acacia_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:acacia_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"andesite_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:andesite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"andesite_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:andesite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"bamboo_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bamboo_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"bamboo_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bamboo_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"bamboo_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bamboo_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"bamboo_mosaic_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bamboo_mosaic",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"bamboo_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bamboo_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"birch_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:birch_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"birch_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:birch_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"birch_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:birch_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"birch_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:birch_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"black_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:black_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"black_concrete_from_black_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:black_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"black_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:black_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"black_wool_from_black_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:black_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"black_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:black_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"blackstone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:blackstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"blackstone_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:blackstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"blue_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:blue_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"blue_concrete_from_blue_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:blue_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"blue_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:blue_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"blue_wool_from_blue_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:blue_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"blue_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:blue_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brown_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:brown_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brown_concrete_from_brown_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:brown_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brown_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:brown_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brown_dye_from_orange_black": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:brown_dye",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brown_wool_from_brown_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:brown_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"brown_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:brown_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"bucket_from_copper": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:bucket",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"candle_undye": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:candle",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cherry_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cherry_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cherry_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cherry_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cherry_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cherry_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cherry_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cherry_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"chest_minecart_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:chest",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cinnabar_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cinnabar_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cinnabar_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cinnabar_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cinnabar_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cinnabar",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cinnabar_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cinnabar",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cobbled_deepslate_from_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cobbled_deepslate",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cobbled_deepslate_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cobbled_deepslate",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cobbled_deepslate_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cobbled_deepslate",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cobblestone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cobblestone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cobblestone_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cobblestone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"crimson_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:crimson_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"crimson_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:crimson_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"crimson_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:crimson_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"crimson_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:crimson_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cyan_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cyan_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cyan_concrete_from_cyan_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cyan_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cyan_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cyan_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cyan_wool_from_cyan_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cyan_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"cyan_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:cyan_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"dark_oak_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:dark_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"dark_oak_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:dark_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"dark_oak_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:dark_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"dark_oak_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:dark_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"dark_prismarine_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:dark_prismarine",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"deepslate_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:deepslate_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"deepslate_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:deepslate_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"deepslate_tile_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:deepslate_tiles",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"deepslate_tile_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:deepslate_tiles",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"diorite_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:diorite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"diorite_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:diorite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"end_stone_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:end_stone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"end_stone_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:end_stone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"exposed_cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:exposed_cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"furnace_minecart_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:furnace",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"glass_pane_undye": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:glass_pane",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"glass_undye": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:glass",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"granite_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:granite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"granite_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:granite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"gray_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:gray_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"gray_concrete_from_gray_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:gray_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"gray_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:gray_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"gray_wool_from_gray_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:gray_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"gray_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:gray_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"green_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:green_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"green_concrete_from_green_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:green_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"green_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:green_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"green_dye_from_yellow_blue": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:green_dye",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"green_wool_from_green_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:green_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"green_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:green_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"hopper_minecart_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:hopper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"ice_from_ice_ball": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:ice",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"jungle_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:jungle_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"jungle_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:jungle_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"jungle_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:jungle_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"jungle_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:jungle_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_blue_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_blue_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_blue_concrete_from_light_blue_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_blue_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_blue_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_blue_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_blue_wool_from_light_blue_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_blue_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_blue_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_blue_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_gray_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_gray_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_gray_concrete_from_light_gray_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_gray_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_gray_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_gray_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_gray_wool_from_light_gray_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_gray_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"light_gray_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:light_gray_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"lime_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:lime_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"lime_concrete_from_lime_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:lime_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"lime_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:lime_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"lime_wool_from_lime_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:lime_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"lime_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:lime_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"magenta_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:magenta_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"magenta_concrete_from_magenta_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:magenta_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"magenta_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:magenta_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"magenta_wool_from_magenta_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:magenta_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"magenta_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:magenta_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mangrove_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mangrove_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mangrove_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mangrove_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mangrove_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mangrove_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mangrove_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mangrove_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mossy_cobblestone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mossy_cobblestone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mossy_cobblestone_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mossy_cobblestone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mossy_stone_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mossy_stone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mossy_stone_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mossy_stone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mud_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mud_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"mud_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:mud_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"nether_brick_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:nether_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"nether_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:nether_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"nether_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:nether_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"oak_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"oak_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"oak_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"oak_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"orange_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:orange_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"orange_concrete_from_orange_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:orange_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"orange_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:orange_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"orange_wool_from_orange_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:orange_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"orange_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:orange_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"oxidized_cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:oxidized_cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pale_oak_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pale_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pale_oak_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pale_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pale_oak_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pale_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pale_oak_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pale_oak_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pink_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pink_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pink_concrete_from_pink_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pink_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pink_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pink_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pink_wool_from_pink_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pink_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"pink_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:pink_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_andesite_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_andesite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_blackstone_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_blackstone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_blackstone_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_blackstone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_blackstone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_blackstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_blackstone_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_blackstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_cinnabar_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_cinnabar",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_cinnabar_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_cinnabar",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_deepslate_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_deepslate",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_deepslate_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_deepslate",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_diorite_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_diorite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_granite_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_granite",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_sulfur_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_sulfur",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_sulfur_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_sulfur",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_tuff_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_tuff",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"polished_tuff_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:polished_tuff",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"poplar_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:poplar_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"poplar_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:poplar_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"poplar_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:poplar_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"poplar_planks_from_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:poplar_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"poplar_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:poplar_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"prismarine_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:prismarine_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"prismarine_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:prismarine",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"prismarine_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:prismarine",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"purple_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:purple_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"purple_concrete_from_purple_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:purple_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"purple_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:purple_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"purple_wool_from_purple_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:purple_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"purple_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:purple_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"purpur_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:purpur_block",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"quartz_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:chiseled_quartz_block",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_concrete_from_red_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_nether_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_nether_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_nether_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_nether_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_sandstone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_sandstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_sandstone_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_sandstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_wool_from_red_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"red_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:red_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"resin_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:resin_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"resin_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:resin_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"sandstone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:sandstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"sandstone_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:sandstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"scaffolding_from_sticks": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:scaffolding",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"smooth_quartz_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:smooth_quartz",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"smooth_red_sandstone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:smooth_red_sandstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"smooth_sandstone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:smooth_sandstone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"spruce_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:spruce_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"spruce_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:spruce_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"spruce_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:spruce_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"spruce_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:spruce_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"stone_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:stone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"stone_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:stone_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"stone_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:stone",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"sulfur_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:sulfur_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"sulfur_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:sulfur_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"sulfur_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:sulfur",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"sulfur_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:sulfur",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"tnt_minecart_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:tnt",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"tuff_brick_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:tuff_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"tuff_brick_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:tuff_bricks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"tuff_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:tuff",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"tuff_wall_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:tuff",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"warped_door_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:warped_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"warped_fence_gate_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:warped_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"warped_fence_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:warped_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"warped_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:warped_planks",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"waxed_cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:waxed_cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"waxed_exposed_cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:waxed_exposed_cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"waxed_oxidized_cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:waxed_oxidized_cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"waxed_weathered_cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:waxed_weathered_cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"weathered_cut_copper_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:weathered_cut_copper",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"white_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:white_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"white_concrete_from_white_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:white_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"white_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:white_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"white_wool_from_white_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:white_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"white_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:white_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"wolf_armour_from_leather": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:wolf_armor",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"yellow_carpet_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:yellow_wool_slab",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"yellow_concrete_from_yellow_concrete_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:yellow_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"yellow_concrete_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:yellow_concrete",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"yellow_wool_from_yellow_wool_slabs": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:yellow_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"yellow_wool_stairs_uncraft": {
+			"version": null,
+			"folder": [
+				[
+					"crafting"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:yellow_wool",
+			"use": [
+				false,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {},
+			"ignore": true
+		},
+		"gnocchi_recipe": {
+			"version": 1,
+			"folder": [
+				[
+					"food",
+					"recipe"
+				]
+			],
+			"names": [
+				{
+					"translate": "item.kleispack.cooking_recipe"
+				},
+				"Cooking Recipe"
+			],
+			"models": [
+				"matcha:gnocchi_recipe"
+			],
+			"id": "minecraft:paper",
+			"use": [
+				false,
+				false,
+				true
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {
+				"minecraft:item_model": "matcha:gnocchi_recipe",
+				"minecraft:item_name": {
+					"translate": "item.kleispack.cooking_recipe"
+				},
+				"minecraft:lore": [
+					{
+						"translate": "item.kleispack.gnocchi",
+						"color": "#e1bc62",
+						"italic": false
+					}
+				],
+				"minecraft:custom_data": {
+					"version": 1
+				}
+			},
+			"ignore": null
+		},
+		"ice_ball": {
+			"version": 1,
+			"folder": [
+				[
+					"materials"
+				]
+			],
+			"names": [],
+			"models": [],
+			"id": "minecraft:ice_ball",
+			"use": [
+				true,
+				true,
+				false
+			],
+			"type": "generic",
+			"processed": false,
+			"components": {
+				"minecraft:custom_data": {
+					"version": 1
+				},
+				"minecraft:max_stack_size": 64
+			},
+			"ignore": null
+		},
+		"sturdy_leather_rare_leggings": {
+			"version": 1,
+			"folder": [
+				[
+					"equipment",
+					"sturdy_leather"
+				]
+			],
+			"names": [
+				{
+					"translate": "item.kleispack.sturdy_leather_leggings",
+					"color": "aqua"
+				},
+				"Sturdy Leather Leggings"
+			],
+			"models": [
+				"matcha:sturdy_leather_leggings"
+			],
+			"id": "minecraft:leather_leggings",
+			"use": [
+				false,
+				false,
+				true
+			],
+			"type": "enchanted_leggings",
+			"processed": false,
+			"components": {
+				"minecraft:item_name": {
+					"translate": "item.kleispack.sturdy_leather_leggings",
+					"color": "aqua"
+				},
+				"minecraft:item_model": "matcha:sturdy_leather_leggings",
+				"minecraft:lore": [
+					{
+						"translate": "desc.kleispack.armour",
+						"with": [
+							3
+						],
+						"color": "dark_green",
+						"italic": false
+					},
+					{
+						"translate": "desc.kleispack.fall_height_attribute",
+						"with": [
+							2
+						],
+						"color": "dark_green",
+						"italic": false
+					},
+					{
+						"translate": "desc.kleispack.repaired_with",
+						"color": "gray",
+						"italic": false
+					},
+					{
+						"translate": "item.minecraft.rabbit_hide",
+						"color": "dark_gray",
+						"italic": false
+					}
+				],
+				"minecraft:tooltip_display": {
+					"hidden_components": [
+						"minecraft:attribute_modifiers"
+					]
+				},
+				"minecraft:enchantment_glint_override": false,
+				"minecraft:attribute_modifiers": [
+					{
+						"type": "minecraft:safe_fall_distance",
+						"id": "leather_legs",
+						"amount": 2,
+						"operation": "add_value",
+						"slot": "legs"
+					},
+					{
+						"type": "minecraft:armor",
+						"id": "minecraft:armor.leggings",
+						"amount": 3,
+						"operation": "add_value",
+						"slot": "legs"
+					}
+				],
+				"minecraft:enchantments": {
+					"minecraft:projectile_protection": 3,
+					"matcha:step_height_2": 1
+				},
+				"minecraft:equippable": {
+					"slot": "legs",
+					"asset_id": "matcha:sturdy_leather"
+				},
+				"minecraft:max_damage": 350,
+				"minecraft:repairable": {
+					"items": "minecraft:rabbit_hide"
+				},
+				"minecraft:custom_data": {
+					"version": 1
+				}
+			},
+			"ignore": null
+		},
+		"sturdy_leather_uncommon_leggings": {
+			"version": 1,
+			"folder": [
+				[
+					"equipment",
+					"sturdy_leather"
+				]
+			],
+			"names": [
+				{
+					"translate": "item.kleispack.sturdy_leather_leggings",
+					"color": "yellow"
+				},
+				"Sturdy Leather Leggings"
+			],
+			"models": [
+				"matcha:sturdy_leather_leggings"
+			],
+			"id": "minecraft:leather_leggings",
+			"use": [
+				false,
+				false,
+				true
+			],
+			"type": "enchanted_leggings",
+			"processed": false,
+			"components": {
+				"minecraft:item_name": {
+					"translate": "item.kleispack.sturdy_leather_leggings",
+					"color": "yellow"
+				},
+				"minecraft:item_model": "matcha:sturdy_leather_leggings",
+				"minecraft:lore": [
+					{
+						"translate": "desc.kleispack.armour",
+						"with": [
+							3
+						],
+						"color": "dark_green",
+						"italic": false
+					},
+					{
+						"translate": "desc.kleispack.fall_height_attribute",
+						"with": [
+							2
+						],
+						"color": "dark_green",
+						"italic": false
+					},
+					{
+						"translate": "desc.kleispack.repaired_with",
+						"color": "gray",
+						"italic": false
+					},
+					{
+						"translate": "item.minecraft.rabbit_hide",
+						"color": "dark_gray",
+						"italic": false
+					}
+				],
+				"minecraft:tooltip_display": {
+					"hidden_components": [
+						"minecraft:attribute_modifiers"
+					]
+				},
+				"minecraft:enchantment_glint_override": false,
+				"minecraft:attribute_modifiers": [
+					{
+						"type": "minecraft:safe_fall_distance",
+						"id": "leather_legs",
+						"amount": 2,
+						"operation": "add_value",
+						"slot": "legs"
+					},
+					{
+						"type": "minecraft:armor",
+						"id": "minecraft:armor.leggings",
+						"amount": 3,
+						"operation": "add_value",
+						"slot": "legs"
+					}
+				],
+				"minecraft:enchantments": {
+					"minecraft:projectile_protection": 3,
+					"matcha:step_height_1_5": 1
+				},
+				"minecraft:equippable": {
+					"slot": "legs",
+					"asset_id": "matcha:sturdy_leather"
+				},
+				"minecraft:max_damage": 350,
+				"minecraft:repairable": {
+					"items": "minecraft:rabbit_hide"
 				},
 				"minecraft:custom_data": {
 					"version": 1

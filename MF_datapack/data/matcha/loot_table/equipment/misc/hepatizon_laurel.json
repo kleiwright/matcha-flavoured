@@ -23,7 +23,7 @@
 								{
 									"translate": "desc.kleispack.armour",
 									"with": [
-										"1"
+										1
 									],
 									"color": "dark_green",
 									"italic": false
@@ -39,17 +39,24 @@
 							],
 							"minecraft:attribute_modifiers": [
 								{
-									"id": "minecraft:armor.helmet",
-									"type": "minecraft:armor",
+									"type": "minecraft:movement_speed",
+									"id": "bronze_helmet",
+									"amount": 0.1,
 									"operation": "add_value",
-									"amount": 1,
 									"slot": "head"
 								},
 								{
-									"id": "bronze_helmet",
-									"type": "minecraft:movement_speed",
+									"type": "minecraft:armor",
+									"id": "minecraft:armor.helmet",
+									"amount": 1,
 									"operation": "add_value",
-									"amount": 0.1,
+									"slot": "head"
+								},
+								{
+									"type": "minecraft:knockback_resistance",
+									"id": "minecraft:armor.helmet",
+									"amount": 0,
+									"operation": "add_value",
 									"slot": "head"
 								}
 							],
@@ -61,8 +68,10 @@
 								]
 							},
 							"minecraft:custom_data": {
-								"version": 1
-							}
+								"version": 2
+							},
+							"minecraft:max_damage": 250,
+							"minecraft:unbreakable": {}
 						}
 					}
 				}

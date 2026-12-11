@@ -14,6 +14,11 @@
 							"minecraft:tool": {
 								"rules": [
 									{
+										"blocks": "minecraft:obsidian",
+										"speed": 3,
+										"correct_for_drops": false
+									},
+									{
 										"blocks": "#minecraft:mineable/axe",
 										"speed": 7,
 										"correct_for_drops": true
@@ -34,7 +39,7 @@
 							"minecraft:item_model": "matcha:shakudo_dolabra",
 							"minecraft:custom_data": {
 								"has_intrinsic_enchants": 1,
-								"version": 1
+								"version": 2
 							},
 							"minecraft:stored_enchantments": {
 								"minecraft:silk_touch": 1

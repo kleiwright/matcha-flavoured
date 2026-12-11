@@ -27,3 +27,7 @@ bin/
 
 ### Minecraft Modding ###
 references/
+
+### Miscellaneous ###
+new_*.txt
+original.txt
