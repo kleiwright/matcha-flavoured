@@ -8,7 +8,7 @@
 			"minecraft:enchantment_glint_override": true,
 			"minecraft:rarity": "rare",
 			"minecraft:custom_data": {
-				"version": 1
+				"version": 2
 			}
 		}
 	},

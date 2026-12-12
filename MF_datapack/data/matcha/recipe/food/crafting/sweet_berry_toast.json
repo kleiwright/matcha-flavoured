@@ -56,8 +56,14 @@
 				]
 			},
 			"minecraft:custom_data": {
-				"version": 1
-			}
+				"version": 2
+			},
+			"minecraft:food": {
+				"nutrition": 0,
+				"saturation": 0,
+				"can_always_eat": true
+			},
+			"minecraft:max_stack_size": 64
 		},
 		"count": 1
 	}

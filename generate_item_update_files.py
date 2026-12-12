@@ -520,6 +520,7 @@ def update(item):
             original_components = DB["files"][item]["components"].copy()
             folders = DB["folders"]
             new_components = []
+            new_components_paths = []
             for i in DB["files"][item]["folder"]:
                 json_ = {}
                 path = ""
@@ -602,17 +603,24 @@ def update(item):
                         files[item]["ignore"] = True
                     else: pass
                 else: pass
-                if new_component == original_components or new_component == None: pass
+                if new_component == original_components or new_component == None or new_component in new_components: pass
                 else:
                     new_components.append(new_component)
-            if new_components == []: pass
+                    new_components_paths.append(i)
+            components = None
+            if new_components == []:
+                pass
+            elif len(new_components) == 1:
+                components = new_components[0]
+                DB["files"][item]["components"] = components
+                version = DB["files"][item]["version"]+1
+                components["minecraft:custom_data"]["version"] = version
             else:
-                components = None
                 with open('original.txt', 'w') as f:
                     json.dump(original_components, f, indent="\t")
                 for i in range(len(new_components)):
                     with open('new_'+str(i+1)+'.txt', 'w') as f:
-                        json.dump(new_components[i], f, indent="\t")
+                        f.write('# from folder '+str(new_components_paths[i])+"\n"+json.dumps(new_components[i], indent="\t"))
                 component_action = input("Different components detected! Either keep the orginal components in original.txt [0], or replace it with new components [1"+("-"+str(len(new_components)) if len(new_components) > 1 else "")+"] ")
                 match int(component_action):
                     case 0:
@@ -622,14 +630,14 @@ def update(item):
                         DB["files"][item]["components"] = components
                         version = DB["files"][item]["version"]+1
                         components["minecraft:custom_data"]["version"] = version
+            if components != None:
                 print("[D] Components: "+str(components)) if debug else None
                 for i in DB["files"][item]["folder"]:
                     json_ = {}
                     path = ""
                     component = {}
-                    print("[D] Attempting write to folder "+i[0]+" with type "+folders[i[0]][1])
+                    print("[D] Attempting write to folder "+i[0]+" with type "+folders[i[0]][1]) if debug else None
                     if folders[i[0]][1] == "recipe":
-                        print("recipe")
                         path = os.path.join(Matcha,folders[i[0]][0],item+".json")
                         read = open(path, 'r')
                         json_ = json.load(read)
@@ -847,7 +855,7 @@ def creationHelper(obj, item):
     temp_models_predicates = []
     models_predicates = []
     for i in range(len(models)):
-        temp_models_predicates.append(item_predicate({"components": {"minecraft:item_name": models[i]}}, slots).createDict)
+        temp_models_predicates.append(item_predicate({"components": {"minecraft:item_model": models[i]}}, slots).createDict)
         for i2 in range(len(temp_models_predicates[i])):
             models_predicates.append(temp_models_predicates[i][i2])
     version_predicates = item_predicate({"predicates": {"minecraft:custom_data": {"version": version}}}, slots).createDict
