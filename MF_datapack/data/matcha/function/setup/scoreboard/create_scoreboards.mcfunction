@@ -159,6 +159,12 @@ scoreboard objectives add matcha.sheep_trample_cooldown dummy
 # Persistent Pathing
 scoreboard objectives add matcha.persistence_queue dummy
 scoreboard players set persistance_current_queue matcha.persistence_queue 0
+# Used to upgrade horse
+scoreboard objectives add matcha.horse.step_height dummy
+scoreboard objectives add matcha.horse.health dummy
+scoreboard objectives add matcha.horse.speed dummy
+scoreboard objectives add matcha.horse.jump_strength dummy
+
 
 # Used to keep track of pet whistle ids
 scoreboard objectives add whistleId dummy

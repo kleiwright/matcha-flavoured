@@ -34,7 +34,7 @@
 				"potion": "minecraft:awkward",
 				"custom_effects": [
 					{
-						"id": "minecraft:unluck",
+						"id": "minecraft:freezing",
 						"amplifier": 0,
 						"duration": 1200,
 						"show_particles": false,
@@ -56,6 +56,6 @@
 		}
 	},
 	"reagent": {
-		"item": "minecraft:ice"
+		"item": "minecraft:ice_ball"
 	}
 }

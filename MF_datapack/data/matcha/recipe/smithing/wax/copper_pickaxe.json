@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "minecraft:copper_pickaxe",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "minecraft:copper_pickaxe",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "minecraft:stone_shovel",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "minecraft:stone_shovel",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

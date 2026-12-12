@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "minecraft:netherite_pickaxe",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "minecraft:netherite_pickaxe",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

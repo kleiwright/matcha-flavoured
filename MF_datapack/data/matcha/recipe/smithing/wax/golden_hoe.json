@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "minecraft:golden_hoe",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "minecraft:golden_hoe",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

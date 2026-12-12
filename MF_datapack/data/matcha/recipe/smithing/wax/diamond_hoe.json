@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "minecraft:diamond_hoe",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "minecraft:diamond_hoe",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

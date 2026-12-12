@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "minecraft:copper_sword",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "minecraft:copper_sword",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

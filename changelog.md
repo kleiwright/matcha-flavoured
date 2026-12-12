@@ -27,7 +27,7 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - Equipment will now "level up" when you use, repair, and reuse them
     - Mending has been Removed
 - Cenotaphs
-    - Abandoned Camps now taste like Matcha
+    - Abandoned Camps are there for a reason, because something much more important--and much older--was there first
 
 
 #### Spoilers from here on!! (have fun puzzling this stuff out on your own!)
@@ -253,16 +253,8 @@ Update Adventure
 
 #
 ### Major Additions and Changes (Spoiler Free)
-- Abandoned Camps have been given the Matcha treatment
-- Raw Silver Nuggets can now be found
 
 #### Spoilers from here on (have fun puzzling this stuff out on your own!)
-- Abandoned Camps
-    - Abandoned Camps are there for a reason, beucase something much more important, and much older was there first
-    - Each Camp will bless only the first player to visit them
-- Raw Silver Nuggets (Mid-Level Loot)
-    - I wanted a more mid-level loot, not something crazy, but still felt good when you got it. That way when you loot a structure, it won't be insane or trash, but can be just "good"
-    - I hope to expand this idea into more aspects of adventuring
 
 ### Nerfed
 - Shipwrecks are now more rare
@@ -295,9 +287,6 @@ For the Winter Drop
 - Enchanted Sugar Cubes
 
 
-- When done with brewing
-- Update Iglu potion with a sparkling Crimson Kombucha
-
 - Add more trades for stablemaster
 - Teamaster? Idk what to do with that villager
 
@@ -308,16 +297,11 @@ For the Winter Drop
 
 - Advancements (With songs, but parsed down a bit)
 - Advs for everythign, troughs, animals, honing, everything
-- Change advs like Happy pigs to have @n but within a set range (~30 blocks?)
 
 - Warding Sword needs to be something other than stone, same with silver sword. I dont know what that would be though, maybe poison potato?...Why didn't I do this for every tool...
 
-- WAIT FOR THIS UNTIL POST 26.4!!! ----------------- \/  \/  \/  \/
-
-- Waxing needs to be added, it should remove enchant glint, and add waxing tag
 - Copper should not patina once waxed
 
-- Update all chilly drinks, iced water, to have freezing
 - Changed iced water drinks to have not clear texture
 
 - Nerf Engineer
@@ -339,8 +323,8 @@ For the Winter Drop
 - Kettles and Drinks
 - Equipment Levelling
 - Binding Candles
+- Camp Changes and Silver Nuggets
 - _MAYBE_ Vermeil
-- Maybe Camp Changes and Silver Nuggets
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
 

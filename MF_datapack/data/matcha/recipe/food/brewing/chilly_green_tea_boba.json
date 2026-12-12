@@ -43,7 +43,7 @@
 				},
 				{
 					"translate": "effect.kleispack.freezing",
-					"with": ["0:03"],
+					"with": ["0:01"],
 					"color": "#82c9e3",
 					"italic": false
 				},
@@ -74,6 +74,13 @@
 								"id": "minecraft:levitation",
 								"amplifier": 2,
 								"duration": 20,
+								"show_particles": false,
+								"show_icon": false
+							},
+							{
+								"id": "minecraft:freezing",
+								"amplifier": 0,
+								"duration": 25,
 								"show_particles": false,
 								"show_icon": false
 							}
@@ -111,6 +118,6 @@
 		}
 	},
 	"reagent": {
-		"item": "minecraft:ice"
+		"item": "minecraft:ice_ball"
 	}
 }

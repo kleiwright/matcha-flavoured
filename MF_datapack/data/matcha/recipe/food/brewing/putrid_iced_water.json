@@ -7,7 +7,7 @@
 			"effects": {
 				"contains": [
 					{
-						"minecraft:unluck": {
+						"minecraft:freezing": {
 							"amplifier": 0,
 							"duration": 6000
 						}
@@ -37,7 +37,7 @@
 				"custom_color": 8571363,
 				"custom_effects": [
 					{
-						"id": "minecraft:unluck",
+						"id": "minecraft:freezing",
 						"amplifier": 0,
 						"duration": 12000,
 						"show_particles": true,

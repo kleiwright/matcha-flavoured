@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:smithing_transform",
+	"base": "minecraft:netherite_spear",
+	"addition": "minecraft:honeycomb",
+	"result": {
+		"id": "minecraft:netherite_spear",
+		"components": {
+			"minecraft:waxed": {},
+			"minecraft:enchantment_glint_override": false
+		}
+	}
+}

@@ -83,6 +83,6 @@
 		}
 	},
 	"reagent": {
-		"item": "minecraft:ice"
+		"item": "minecraft:ice_ball"
 	}
 }
