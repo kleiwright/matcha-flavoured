@@ -1,18 +1,23 @@
 {
     "name": "Matcha Flavoured",
     "description": "A Minecraft Datapack",
+    "minecraft": "26.4",
 
     "require": [
-        "beet.contrib.unknown_files"
+        "beet.contrib.unknown_files",
+        "matcha_flavoured"
     ],
     "data_pack": {
-        "load": ["MF_datapack"]
+        "load": ["MF_datapack"],
+        "render": {
+            "functions": ["matcha:setup/load"]
+        }
     },
     "resource_pack": {
         "load": ["MF_resourcepack"]
     },
     "pipeline": [
-        "matcha_flavoured.add_version",
+        "matcha_flavoured",
         "beet.contrib.copy_files"
     ],
     "meta": {
