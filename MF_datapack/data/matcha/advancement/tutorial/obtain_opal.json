@@ -21,7 +21,7 @@
 				"color": "aqua"
 			},
 			{
-				"translate": "adv.kleispack.obtain_opal.desc",
+				"translate": "adv.kleispack.with_songs.kill_gaurdian.desc",
 				"color": "gray"
 			}
 		],
@@ -33,7 +33,7 @@
 			"id": "minecraft:emerald"
 		},
 		"title": {
-			"translate": "adv.kleispack.obtain_opal"
+			"translate": "adv.kleispack.with_songs.obtain_apocrypha"
 		}
 	},
 	"requirements": [

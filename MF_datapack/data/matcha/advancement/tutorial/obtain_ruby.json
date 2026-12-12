@@ -21,7 +21,7 @@
 				"color": "aqua"
 			},
 			{
-				"translate": "adv.kleispack.obtain_ruby.desc",
+				"translate": "adv.kleispack.with_songs.raid_bastion.desc",
 				"color": "gray"
 			}
 		],
@@ -33,7 +33,7 @@
 			"id": "minecraft:emerald"
 		},
 		"title": {
-			"translate": "adv.kleispack.obtain_ruby"
+			"translate": "adv.kleispack.with_songs.obtain_tanakh"
 		}
 	},
 	"requirements": [
