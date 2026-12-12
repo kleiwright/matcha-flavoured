@@ -5,7 +5,7 @@
 	},
 	"gives": {
 		"id": "minecraft:waxed_copper_bulb",
-		"count": 64
+		"count": 16
 	},
 	"max_uses": 999,
 	"reputation_discount": 0,

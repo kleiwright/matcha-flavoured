@@ -1,0 +1,32 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 35,
+                    "quality": -1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:treasure/enchanted_sugar_cube/speed"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:treasure/enchanted_sugar_cube/health"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:treasure/enchanted_sugar_cube/jump_strength"
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:treasure/enchanted_sugar_cube/step_height"
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:chests/common/enchanted_sugar_cubes"
+}

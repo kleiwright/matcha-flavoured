@@ -1,0 +1,32 @@
+{
+	"parent": "matcha:imm_revoke",
+	"criteria": {
+		"fed_cow": {
+			"trigger": "minecraft:player_interacted_with_entity",
+			"conditions": {
+				"item": {
+					"components": {
+						"minecraft:item_model": "matcha:sugar_cube",
+						"minecraft:lore": [
+							{
+								"text": "\uE030",
+								"color": "gray",
+								"italic": false
+							}
+						]
+					}
+				},
+				"entity": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:entity_type": "#matcha:horse_like"
+					}
+				}
+			}
+		}
+	},
+	"rewards": {
+		"function": "matcha:environmental/horse/fed_sugar_cube_health"
+	}
+}

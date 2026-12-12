@@ -16,8 +16,8 @@
 							"minecraft:item_model": "matcha:sugar_cube",
 							"minecraft:lore": [
 								{
-									"translate": "desc.kleispack.step_height",
-									"with": ["0.5"],
+									"translate": "desc.kleispack.jump_strength_attribute",
+									"with": ["0.2"],
 									"color": "dark_green",
 									"italic": false
 								}
@@ -25,7 +25,8 @@
 							"minecraft:custom_data": {
 								"version": 1
 							},
-							"!minecraft:entity_data": {}
+							"!minecraft:entity_data": {},
+							"!consumable":{}
 						}
 					}
 				}

@@ -28,6 +28,8 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - Mending has been Removed
 - Cenotaphs
     - Abandoned Camps are there for a reason, because something much more important--and much older--was there first
+- Horses
+    - More kit and gear to deck out your horses, no need to start a eugenics program!
 
 
 #### Spoilers from here on!! (have fun puzzling this stuff out on your own!)
@@ -102,7 +104,13 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
     - The Abandoned Camp Loot may look pretty mid at first, and..I suppose it is, but to encourage even late-game players to check them out im going to try and add more unique, novel loot to specific structures
     - For example, Abandoned camps are the only way to obtain the Lighter, an unbreakable flint and steel item
     - I think little things like that will make them worth checking out, but not so OP as to ruin an early-game player's fun with max kit
-
+- Horses
+    - A farmer can specialise into a Stablemaster
+    - Stablemasters allow for unique saddles which buff horses, but only if you find a special saddle first
+    - Enchanted Sugar Cubes can be found around the world, which perma buff your horses!
+    - Horse armour given intrinsics, added Alloyed Horse Armour
+    - Will you pick your kit based on aesthetics or mechanics? Porque no los dos?
+    - Remeber that certain structures specialise in specific loot
 
 ### Tweaks and Small Additions
 - Ladders now have a 3D model
@@ -139,6 +147,11 @@ Let me know if the new animal systems are fun/engaging! I've had a blast playing
 - Rind Jam, Melon Sorbet
 - Honey from Molasses recipe
 - Golden Spears' looting II -> I
+- Silver Ore (normal) to drop ~%25 the amount of silver it used to drop
+    - WHY!?: I dont want people stip-mining mountains, that isn't fun, See Above (Cenotaphs & Raw Silver Nuggets) for more info. 
+    - I want to make silver more *consistent* while still keeping it rare
+    - Deepslate Silver is normal, I think its fun to cave and see a silver ore rarley around, a little piece of candy! 
+- Engineer & Shepherd Trades
 
 ### Bug Fixes
 
@@ -284,8 +297,7 @@ For the Winter Drop
 
 - Look over the new cow bucket system that person added (Does it work? I think it does from what they said)
 
-- Enchanted Sugar Cubes
-
+- Adamant Horse Amrour
 
 - Add more trades for stablemaster
 - Teamaster? Idk what to do with that villager
@@ -304,8 +316,6 @@ For the Winter Drop
 
 - Changed iced water drinks to have not clear texture
 
-- Nerf Engineer
-- Nerf Shepherd
 - Nerf most trades to be more expensive
 - Add Bulk Cobblestone
 

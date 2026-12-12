@@ -65,6 +65,15 @@
 			"rolls": 1,
 			"entries": [
 				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/enchanted_sugar_cubes"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
 					"type": "minecraft:empty",
 					"weight": 2,
 					"quality": -1

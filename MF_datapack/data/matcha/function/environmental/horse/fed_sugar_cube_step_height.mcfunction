@@ -1,6 +1,7 @@
-function matcha:environmental/horse/fed_sugar_cube
+# function matcha:environmental/horse/fed_sugar_cube
+advancement revoke @s only matcha:mechanics/horse/fed_sugar_cube_step_height
 
-say hi
-scoreboard players add @s matcha.horse.step_height 1
-# execute if predicate matcha:enchanted_sugar_cube/step_height run scoreboard players add @s matcha.horse.step_height 1
-advancement revoke @s only matcha:mechanics/horse/fed_sugar_cube
+# Fed Effects, and set horse stats
+execute as @e[type=#matcha:horse_like,distance=..8] run function matcha:environmental/animal/store_inlove_score
+execute as @e[type=#matcha:horse_like,distance=..8,scores={InLove=1..}] run function matcha:environmental/horse/fed_effects/step_height
+execute as @e[type=#matcha:horse_like,distance=..8,scores={InLove=0..}] run scoreboard players reset @s InLove

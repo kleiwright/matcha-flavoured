@@ -1,0 +1,36 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:enchanted_golden_apple",
+					"modifier": {
+						"type": "minecraft:set_components",
+						"components": {
+							"minecraft:item_name": {
+								"translate": "item.kleispack.enchanted_sugar_cube"
+							},
+							"minecraft:item_model": "matcha:sugar_cube",
+							"minecraft:lore": [
+								{
+									"translate": "desc.kleispack.speed_attribute",
+									"with": ["+0.01"],
+									"color": "dark_green",
+									"italic": false
+								}
+							],
+							"minecraft:custom_data": {
+								"version": 1
+							},
+							"!minecraft:entity_data": {},
+							"!consumable":{}
+						}
+					}
+				}
+			]
+		}
+	]
+}

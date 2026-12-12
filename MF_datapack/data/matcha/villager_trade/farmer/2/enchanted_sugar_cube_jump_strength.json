@@ -1,0 +1,45 @@
+{
+	"gives": {
+		"id": "minecraft:enchanted_golden_apple",
+		"components": {
+			"minecraft:item_name": {
+				"translate": "item.kleispack.enchanted_sugar_cube"
+			},
+			"minecraft:item_model": "matcha:sugar_cube",
+			"minecraft:lore": [
+				{
+					"translate": "desc.kleispack.jump_strength_attribute",
+					"with": ["0.2"],
+					"color": "dark_green",
+					"italic": false
+				}
+			],
+			"minecraft:custom_data": {
+				"version": 1
+			},
+			"!minecraft:entity_data": {},
+			"!consumable":{}
+		}
+	},
+	"max_uses": 999,
+	"wants": {
+		"count": 5,
+		"id": "minecraft:emerald"
+	},
+	"additional_wants": {
+		"count": 16,
+		"id": "minecraft:sugar"
+	},
+	"xp": 70,
+	"merchant_predicate": {
+		"type": "minecraft:entity_properties",
+		"entity": "this",
+		"predicate": {
+			"minecraft:entity_tags": {
+				"any_of": [
+					"stable_master"
+				]
+			}
+		}
+	}
+}

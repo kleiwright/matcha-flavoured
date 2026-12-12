@@ -5,7 +5,7 @@
 	},
 	"gives": {
 		"id": "minecraft:piston",
-		"count": 32
+		"count": 24
 	},
 	"max_uses": 999,
 	"reputation_discount": 0,

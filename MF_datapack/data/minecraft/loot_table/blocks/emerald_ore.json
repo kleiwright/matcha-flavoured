@@ -25,37 +25,29 @@
 							}
 						},
 						{
-							"type": "minecraft:item",
-							"name": "minecraft:prismarine_crystals",
+							"type": "minecraft:loot_table",
+							"value": "matcha:materials/raw_silver_nugget",
 							"modifier": [
 								{
-									"type": "minecraft:apply_bonus",
-									"enchantment": "minecraft:fortune",
-									"formula": "minecraft:ore_drops"
-								},
-								{
-									"type": "minecraft:apply_bonus",
-									"enchantment": "matcha:electrum_tool",
-									"formula": "minecraft:ore_drops"
-								}
-							],
-							"condition": {
-								"type": "minecraft:match_tool",
-								"predicate": {
-									"predicates": {
-										"minecraft:enchantments": [
+									"type": "minecraft:set_count",
+									"count": {
+										"type": "minecraft:weighted_list",
+										"distribution": [
 											{
-												"enchantments": "matcha:adamant_tool"
+												"weight": 1,
+												"data": 1
+											},
+											{
+												"weight": 2,
+												"data": 2
+											},
+											{
+												"weight": 5,
+												"data": 3
 											}
 										]
 									}
-								}
-							}
-						},
-						{
-							"type": "minecraft:item",
-							"name": "minecraft:prismarine_shard",
-							"modifier": [
+								},
 								{
 									"type": "minecraft:apply_bonus",
 									"enchantment": "minecraft:fortune",

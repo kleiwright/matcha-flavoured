@@ -1,7 +1,7 @@
 {
 	"gives": {
 		"id": "minecraft:purple_wool",
-		"count": 64
+		"count": 32
 	},
 	"max_uses": 999,
 	"reputation_discount": 0,
