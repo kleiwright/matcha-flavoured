@@ -11,7 +11,7 @@
         "text": "\n"
       },
       {
-        "text": "1.12.11 for 26.4",
+        "text": "{{ matcha_version_info }} for {{ minecraft_version }}",
         "color": "#908b8b"
       }
     ]
