@@ -1,5 +1,8 @@
 ![Minecraft Matcha Flavoured - A datapack designed to reward casual players. No more mob grinders, xp farms, or villager torture chambers](https://cdn.modrinth.com/data/cached_images/9fe0e32873c6558ff6c38765b432bdc4da8bc676.png)
 
+**MATCHA IS CURRENTLY REMOVED FROM MODRINTH**
+See #770 for details
+
 Matcha Flavoured is a datapack designed to reward casual and non-technical players who don't enjoy making mob farms, or engaging in the technical aspects of minecraft. The goal being for casual players, who like to play slowly, to be able to gather the same amount of resources technical players do in the same amount of time. 
 
 This Github repo is for a more developer-facing community. If you'd like to help, you're in the right place! Otherwise, you may find it better to go check out the Modrinth page: [Modrinth](https://modrinth.com/datapack/matcha-flavoured)
