@@ -1,0 +1,1 @@
+$execute if entity @p[nbt={UUID:$(Thrower)}] run tag @s add player_dropped
