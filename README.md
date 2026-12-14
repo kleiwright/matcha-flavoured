@@ -149,7 +149,7 @@ Talk to the project manager, Nat. You can find the discord here: [discord](https
 
 ### Special Thanks & Inspirational Artists
 ***None of these people know of nor endorse me!**
-#### Raspmarry
+#### Raspmary
   I really enjoyed my time with Raspberry Flavoured. I think the design and attention to the resource economy and progression was stellar. Truly reworking the create mod into a brilliantly designed progression. I can’t give this modpack more praise. Electrum, Shakudo, Hepatizon, and Divine Fragments were directly inspired by this mod; plus much more!
   
   Go check out Raspmary’s modpack [here](https://www.curseforge.com/minecraft/modpacks/raspberry-flavoured).
