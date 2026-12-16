@@ -57,8 +57,6 @@ You might not want to put this into a pre-existing world, as items have been shu
 ### This Pack was ORIGINALLY Made by One Guy
 So there's bound to be bugs and issues I haven’t found. Please excuse my amateur production and if you have feedback, suggestions, or bugs, let me know [here](https://docs.google.com/forms/d/e/1FAIpQLSefX4JnnXGkIhsP_B8fmuy8_X3bf2XOAWzMqDVg-L0BM8ZZUA/viewform?usp=sharing&ouid=113389663213152539829). 
 
-Also I have a Kofi: [Kofi](https://ko-fi.com/kleiwright)
-
 I made github though: [here](https://github.com/kleiwright/matcha-flavoured)
 
 
