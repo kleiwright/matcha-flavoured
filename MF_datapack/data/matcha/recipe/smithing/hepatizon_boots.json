@@ -47,6 +47,13 @@
 					"slot": "feet"
 				},
 				{
+					"type": "minecraft:air_drag_modifier",
+					"id": "hepatizon_boots",
+					"amount": -0.0125,
+					"operation": "add_value",
+					"slot": "feet"
+				},
+				{
 					"type": "minecraft:armor",
 					"id": "minecraft:armor.boots",
 					"amount": 3,

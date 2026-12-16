@@ -47,6 +47,13 @@
 					"slot": "chest"
 				},
 				{
+					"type": "minecraft:air_drag_modifier",
+					"id": "hepatizon_chestplate",
+					"amount": -0.0125,
+					"operation": "add_value",
+					"slot": "chest"
+				},
+				{
 					"type": "minecraft:armor",
 					"id": "minecraft:armor.chestplate",
 					"amount": 8,

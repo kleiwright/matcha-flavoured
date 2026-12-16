@@ -47,6 +47,13 @@
 					"slot": "legs"
 				},
 				{
+					"type": "minecraft:air_drag_modifier",
+					"id": "hepatizon_leggings",
+					"amount": -0.0125,
+					"operation": "add_value",
+					"slot": "legs"
+				},
+				{
 					"type": "minecraft:armor",
 					"id": "minecraft:armor.leggings",
 					"amount": 6,
