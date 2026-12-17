@@ -1,2 +1,1 @@
-say <D> Triggered update function for molasses
 item override entity @s matcha_item:slots/molasses from matcha_item:grouped_slots matcha_item:modify/molassesadvancement revoke @s only matcha_item:trigger/molasses

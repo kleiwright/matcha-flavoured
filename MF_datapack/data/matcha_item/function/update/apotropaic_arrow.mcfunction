@@ -1,2 +1,1 @@
-say <D> Triggered update function for apotropaic_arrow
 item override entity @s matcha_item:slots/apotropaic_arrow from matcha_item:grouped_slots matcha_item:modify/apotropaic_arrowadvancement revoke @s only matcha_item:trigger/apotropaic_arrow

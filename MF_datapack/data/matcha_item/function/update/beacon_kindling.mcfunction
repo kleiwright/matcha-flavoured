@@ -1,2 +1,1 @@
-say <D> Triggered update function for beacon_kindling
 item override entity @s matcha_item:slots/beacon_kindling from matcha_item:grouped_slots matcha_item:modify/beacon_kindlingadvancement revoke @s only matcha_item:trigger/beacon_kindling

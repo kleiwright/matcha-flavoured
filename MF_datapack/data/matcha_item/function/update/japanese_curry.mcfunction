@@ -1,2 +1,1 @@
-say <D> Triggered update function for japanese_curry
 item override entity @s matcha_item:slots/japanese_curry from matcha_item:grouped_slots matcha_item:modify/japanese_curryadvancement revoke @s only matcha_item:trigger/japanese_curry

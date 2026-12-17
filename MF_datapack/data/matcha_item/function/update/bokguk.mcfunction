@@ -1,2 +1,1 @@
-say <D> Triggered update function for bokguk
 item override entity @s matcha_item:slots/bokguk from matcha_item:grouped_slots matcha_item:modify/bokgukadvancement revoke @s only matcha_item:trigger/bokguk

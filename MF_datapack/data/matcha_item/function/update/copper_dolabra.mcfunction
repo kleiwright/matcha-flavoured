@@ -1,2 +1,1 @@
-say <D> Triggered update function for copper_dolabra
 item override entity @s matcha_item:slots/copper_dolabra from matcha_item:grouped_slots matcha_item:modify/copper_dolabraadvancement revoke @s only matcha_item:trigger/copper_dolabra

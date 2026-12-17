@@ -1,2 +1,1 @@
-say <D> Triggered update function for warped_pizza
 item override entity @s matcha_item:slots/warped_pizza from matcha_item:grouped_slots matcha_item:modify/warped_pizzaadvancement revoke @s only matcha_item:trigger/warped_pizza

@@ -1,2 +1,1 @@
-say <D> Triggered update function for amethyst_earrings
 item override entity @s matcha_item:slots/amethyst_earrings from matcha_item:grouped_slots matcha_item:modify/amethyst_earringsadvancement revoke @s only matcha_item:trigger/amethyst_earrings

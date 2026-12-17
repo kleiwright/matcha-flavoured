@@ -1,2 +1,1 @@
-say <D> Triggered update function for baby_temperate_pig
 item override entity @s matcha_item:slots/baby_temperate_pig from matcha_item:grouped_slots matcha_item:modify/baby_temperate_pigadvancement revoke @s only matcha_item:trigger/baby_temperate_pig

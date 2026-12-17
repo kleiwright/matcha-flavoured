@@ -1,2 +1,1 @@
-say <D> Triggered update function for steel_shovel
 item override entity @s matcha_item:slots/steel_shovel from matcha_item:grouped_slots matcha_item:modify/steel_shoveladvancement revoke @s only matcha_item:trigger/steel_shovel

@@ -1,2 +1,1 @@
-say <D> Triggered update function for baked_apple
 item override entity @s matcha_item:slots/baked_apple from matcha_item:grouped_slots matcha_item:modify/baked_appleadvancement revoke @s only matcha_item:trigger/baked_apple

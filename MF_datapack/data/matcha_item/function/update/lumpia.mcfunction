@@ -1,2 +1,1 @@
-say <D> Triggered update function for lumpia
 item override entity @s matcha_item:slots/lumpia from matcha_item:grouped_slots matcha_item:modify/lumpiaadvancement revoke @s only matcha_item:trigger/lumpia

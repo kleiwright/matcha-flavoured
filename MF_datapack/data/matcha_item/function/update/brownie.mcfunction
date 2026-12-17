@@ -1,2 +1,1 @@
-say <D> Triggered update function for brownie
 item override entity @s matcha_item:slots/brownie from matcha_item:grouped_slots matcha_item:modify/brownieadvancement revoke @s only matcha_item:trigger/brownie

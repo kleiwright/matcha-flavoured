@@ -1,2 +1,1 @@
-say <D> Triggered update function for splash_wither
 item override entity @s matcha_item:slots/splash_wither from matcha_item:grouped_slots matcha_item:modify/splash_witheradvancement revoke @s only matcha_item:trigger/splash_wither

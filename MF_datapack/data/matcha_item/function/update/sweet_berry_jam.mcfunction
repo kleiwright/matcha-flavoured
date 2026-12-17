@@ -1,2 +1,1 @@
-say <D> Triggered update function for sweet_berry_jam
 item override entity @s matcha_item:slots/sweet_berry_jam from matcha_item:grouped_slots matcha_item:modify/sweet_berry_jamadvancement revoke @s only matcha_item:trigger/sweet_berry_jam

@@ -1,2 +1,1 @@
-say <D> Triggered update function for splash_oozing
 item override entity @s matcha_item:slots/splash_oozing from matcha_item:grouped_slots matcha_item:modify/splash_oozingadvancement revoke @s only matcha_item:trigger/splash_oozing

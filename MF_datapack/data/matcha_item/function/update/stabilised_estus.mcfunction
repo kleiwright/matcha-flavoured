@@ -1,2 +1,1 @@
-say <D> Triggered update function for stabilised_estus
 item override entity @s matcha_item:slots/stabilised_estus from matcha_item:grouped_slots matcha_item:modify/stabilised_estusadvancement revoke @s only matcha_item:trigger/stabilised_estus

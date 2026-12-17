@@ -1,2 +1,1 @@
-say <D> Triggered update function for flour_from_flour_bag
 item override entity @s matcha_item:slots/flour_from_flour_bag from matcha_item:grouped_slots matcha_item:modify/flour_from_flour_bagadvancement revoke @s only matcha_item:trigger/flour_from_flour_bag

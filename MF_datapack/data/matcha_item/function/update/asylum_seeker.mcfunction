@@ -1,2 +1,1 @@
-say <D> Triggered update function for asylum_seeker
 item override entity @s matcha_item:slots/asylum_seeker from matcha_item:grouped_slots matcha_item:modify/asylum_seekeradvancement revoke @s only matcha_item:trigger/asylum_seeker

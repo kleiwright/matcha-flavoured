@@ -1,2 +1,1 @@
-say <D> Triggered update function for uncooked_ramen
 item override entity @s matcha_item:slots/uncooked_ramen from matcha_item:grouped_slots matcha_item:modify/uncooked_ramenadvancement revoke @s only matcha_item:trigger/uncooked_ramen

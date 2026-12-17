@@ -1,2 +1,1 @@
-say <D> Triggered update function for diamond_axe
 item override entity @s matcha_item:slots/diamond_axe from matcha_item:grouped_slots matcha_item:modify/diamond_axeadvancement revoke @s only matcha_item:trigger/diamond_axe

@@ -1,2 +1,1 @@
-say <D> Triggered update function for diamond_mattock
 item override entity @s matcha_item:slots/diamond_mattock from matcha_item:grouped_slots matcha_item:modify/diamond_mattockadvancement revoke @s only matcha_item:trigger/diamond_mattock
