@@ -1,0 +1,1 @@
+{"criteria": {"gold_leggings": {"conditions": {"player": {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [["gold_leggings"]], "rewards": {"function": "matcha_item:update/gold_leggings"}}

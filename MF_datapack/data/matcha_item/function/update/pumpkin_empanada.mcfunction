@@ -1,0 +1,2 @@
+say <D> Triggered update function for pumpkin_empanada
+item override entity @s matcha_item:slots/pumpkin_empanada from matcha_item:grouped_slots matcha_item:modify/pumpkin_empanadaadvancement revoke @s only matcha_item:trigger/pumpkin_empanada

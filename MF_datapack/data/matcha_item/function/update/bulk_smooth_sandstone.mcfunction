@@ -1,0 +1,2 @@
+say <D> Triggered update function for bulk_smooth_sandstone
+item override entity @s matcha_item:slots/bulk_smooth_sandstone from matcha_item:grouped_slots matcha_item:modify/bulk_smooth_sandstoneadvancement revoke @s only matcha_item:trigger/bulk_smooth_sandstone

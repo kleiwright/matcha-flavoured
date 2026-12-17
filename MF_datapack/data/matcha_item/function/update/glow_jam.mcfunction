@@ -1,0 +1,2 @@
+say <D> Triggered update function for glow_jam
+item override entity @s matcha_item:slots/glow_jam from matcha_item:grouped_slots matcha_item:modify/glow_jamadvancement revoke @s only matcha_item:trigger/glow_jam

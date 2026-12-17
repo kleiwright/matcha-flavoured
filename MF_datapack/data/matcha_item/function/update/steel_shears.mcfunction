@@ -1,0 +1,2 @@
+say <D> Triggered update function for steel_shears
+item override entity @s matcha_item:slots/steel_shears from matcha_item:grouped_slots matcha_item:modify/steel_shearsadvancement revoke @s only matcha_item:trigger/steel_shears

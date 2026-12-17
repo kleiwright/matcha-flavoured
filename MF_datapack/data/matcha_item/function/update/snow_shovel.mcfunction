@@ -1,0 +1,2 @@
+say <D> Triggered update function for snow_shovel
+item override entity @s matcha_item:slots/snow_shovel from matcha_item:grouped_slots matcha_item:modify/snow_shoveladvancement revoke @s only matcha_item:trigger/snow_shovel

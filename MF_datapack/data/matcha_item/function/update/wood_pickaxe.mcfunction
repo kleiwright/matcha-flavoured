@@ -1,0 +1,2 @@
+say <D> Triggered update function for wood_pickaxe
+item override entity @s matcha_item:slots/wood_pickaxe from matcha_item:grouped_slots matcha_item:modify/wood_pickaxeadvancement revoke @s only matcha_item:trigger/wood_pickaxe

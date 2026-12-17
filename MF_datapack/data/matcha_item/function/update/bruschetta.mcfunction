@@ -1,0 +1,2 @@
+say <D> Triggered update function for bruschetta
+item override entity @s matcha_item:slots/bruschetta from matcha_item:grouped_slots matcha_item:modify/bruschettaadvancement revoke @s only matcha_item:trigger/bruschetta

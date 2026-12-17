@@ -38258,7 +38258,7 @@
 				true
 			],
 			"type": "generic",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:item_model": "matcha:braised_shelf_mushroom",
 				"minecraft:item_name": {
@@ -38332,7 +38332,7 @@
 				true
 			],
 			"type": "generic",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:item_model": "matcha:pickled_shelf_mushrooms",
 				"minecraft:item_name": {
@@ -38408,7 +38408,7 @@
 				true
 			],
 			"type": "generic",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:item_model": "matcha:shelf_mushroom_kombucha",
 				"minecraft:custom_name": {
@@ -38473,7 +38473,7 @@
 				true
 			],
 			"type": "generic",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:item_model": "matcha:springy_stroganoff",
 				"minecraft:item_name": {
@@ -43234,7 +43234,7 @@
 				true
 			],
 			"type": "generic",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:item_model": "matcha:gnocchi_recipe",
 				"minecraft:item_name": {
@@ -43269,7 +43269,7 @@
 				false
 			],
 			"type": "generic",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:custom_data": {
 					"version": 1
@@ -43303,7 +43303,7 @@
 				true
 			],
 			"type": "enchanted_leggings",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:item_name": {
 					"translate": "item.kleispack.sturdy_leather_leggings",
@@ -43403,7 +43403,7 @@
 				true
 			],
 			"type": "enchanted_leggings",
-			"processed": false,
+			"processed": true,
 			"components": {
 				"minecraft:item_name": {
 					"translate": "item.kleispack.sturdy_leather_leggings",

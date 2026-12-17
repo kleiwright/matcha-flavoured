@@ -1,0 +1,2 @@
+say <D> Triggered update function for compass_titanium
+item override entity @s matcha_item:slots/compass_titanium from matcha_item:grouped_slots matcha_item:modify/compass_titaniumadvancement revoke @s only matcha_item:trigger/compass_titanium

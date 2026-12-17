@@ -1,0 +1,1 @@
+{"criteria": {"adamant_leggings": {"conditions": {"player": {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [["adamant_leggings"]], "rewards": {"function": "matcha_item:update/adamant_leggings"}}

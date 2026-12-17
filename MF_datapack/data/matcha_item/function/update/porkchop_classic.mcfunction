@@ -1,0 +1,2 @@
+say <D> Triggered update function for porkchop_classic
+item override entity @s matcha_item:slots/porkchop_classic from matcha_item:grouped_slots matcha_item:modify/porkchop_classicadvancement revoke @s only matcha_item:trigger/porkchop_classic

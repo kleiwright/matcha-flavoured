@@ -1,0 +1,1 @@
+{"criteria": {"copper_leggings": {"conditions": {"player": {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [["copper_leggings"]], "rewards": {"function": "matcha_item:update/copper_leggings"}}

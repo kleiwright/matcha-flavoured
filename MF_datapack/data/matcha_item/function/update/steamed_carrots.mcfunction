@@ -1,0 +1,2 @@
+say <D> Triggered update function for steamed_carrots
+item override entity @s matcha_item:slots/steamed_carrots from matcha_item:grouped_slots matcha_item:modify/steamed_carrotsadvancement revoke @s only matcha_item:trigger/steamed_carrots

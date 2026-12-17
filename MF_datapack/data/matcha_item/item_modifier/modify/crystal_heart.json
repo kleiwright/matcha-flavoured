@@ -1,0 +1,1 @@
+{"type": "sequence", "functions": [{"type": "filtered", "item_filter": {"predicates": {"minecraft:custom_data": {"version": 1}}}, "on_pass": {"type": "minecraft:discard"}}, {"type": "set_components", "components": {"minecraft:enchantment_glint_override": true, "minecraft:rarity": "rare", "minecraft:custom_data": {"version": 2}}}]}

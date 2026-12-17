@@ -1,0 +1,2 @@
+say <D> Triggered update function for bedrock_buster
+item override entity @s matcha_item:slots/bedrock_buster from matcha_item:grouped_slots matcha_item:modify/bedrock_busteradvancement revoke @s only matcha_item:trigger/bedrock_buster

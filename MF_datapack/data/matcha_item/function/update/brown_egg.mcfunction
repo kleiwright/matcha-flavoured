@@ -1,0 +1,2 @@
+say <D> Triggered update function for brown_egg
+item override entity @s matcha_item:slots/brown_egg from matcha_item:grouped_slots matcha_item:modify/brown_eggadvancement revoke @s only matcha_item:trigger/brown_egg

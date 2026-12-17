@@ -1,0 +1,2 @@
+say <D> Triggered update function for diamond_dolabra
+item override entity @s matcha_item:slots/diamond_dolabra from matcha_item:grouped_slots matcha_item:modify/diamond_dolabraadvancement revoke @s only matcha_item:trigger/diamond_dolabra

@@ -1,0 +1,2 @@
+say <D> Triggered update function for mushy_bundle
+item override entity @s matcha_item:slots/mushy_bundle from matcha_item:grouped_slots matcha_item:modify/mushy_bundleadvancement revoke @s only matcha_item:trigger/mushy_bundle

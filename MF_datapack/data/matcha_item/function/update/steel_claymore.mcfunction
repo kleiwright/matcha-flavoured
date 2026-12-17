@@ -1,0 +1,2 @@
+say <D> Triggered update function for steel_claymore
+item override entity @s matcha_item:slots/steel_claymore from matcha_item:grouped_slots matcha_item:modify/steel_claymoreadvancement revoke @s only matcha_item:trigger/steel_claymore

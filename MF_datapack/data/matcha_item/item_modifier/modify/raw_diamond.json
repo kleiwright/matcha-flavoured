@@ -1,0 +1,1 @@
+{"type": "sequence", "functions": [{"type": "filtered", "item_filter": {"predicates": {"minecraft:custom_data": {"version": 1}}}, "on_pass": {"type": "minecraft:discard"}}, {"type": "set_components", "components": {"!minecraft:entity_data": {}, "minecraft:custom_data": {"version": 1}}}]}

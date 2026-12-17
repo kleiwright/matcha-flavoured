@@ -1,0 +1,2 @@
+say <D> Triggered update function for pickled_tomatoes
+item override entity @s matcha_item:slots/pickled_tomatoes from matcha_item:grouped_slots matcha_item:modify/pickled_tomatoesadvancement revoke @s only matcha_item:trigger/pickled_tomatoes

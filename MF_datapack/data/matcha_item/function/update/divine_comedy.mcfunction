@@ -1,0 +1,2 @@
+say <D> Triggered update function for divine_comedy
+item override entity @s matcha_item:slots/divine_comedy from matcha_item:grouped_slots matcha_item:modify/divine_comedyadvancement revoke @s only matcha_item:trigger/divine_comedy

@@ -1,0 +1,1 @@
+{"criteria": {"golden_chestplate": {"conditions": {"player": {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [["golden_chestplate"]], "rewards": {"function": "matcha_item:update/golden_chestplate"}}

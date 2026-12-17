@@ -1,0 +1,2 @@
+say <D> Triggered update function for anglers_almanac
+item override entity @s matcha_item:slots/anglers_almanac from matcha_item:grouped_slots matcha_item:modify/anglers_almanacadvancement revoke @s only matcha_item:trigger/anglers_almanac

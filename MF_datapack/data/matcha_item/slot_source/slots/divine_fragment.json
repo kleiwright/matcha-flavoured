@@ -1,0 +1,1 @@
+{"type": "group", "terms": [{"type": "filtered", "item_filter": {"item": "minecraft:turtle_scute"}, "slot_source": {"type": "group", "terms": [{"type": "slot_range", "source": "this", "slots": "hotbar.*"}, {"type": "slot_range", "source": "this", "slots": "weapon.offhand"}]}}]}

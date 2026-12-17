@@ -1,0 +1,1 @@
+{"criteria": {"adamant_helmet": {"conditions": {"player": {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [["adamant_helmet"]], "rewards": {"function": "matcha_item:update/adamant_helmet"}}

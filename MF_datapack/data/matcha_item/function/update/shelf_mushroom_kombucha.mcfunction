@@ -1,0 +1,2 @@
+say <D> Triggered update function for shelf_mushroom_kombucha
+item override entity @s matcha_item:slots/shelf_mushroom_kombucha from matcha_item:grouped_slots matcha_item:modify/shelf_mushroom_kombuchaadvancement revoke @s only matcha_item:trigger/shelf_mushroom_kombucha

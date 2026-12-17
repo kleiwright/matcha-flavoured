@@ -1,0 +1,2 @@
+say <D> Triggered update function for uncooked_paneer_makhani
+item override entity @s matcha_item:slots/uncooked_paneer_makhani from matcha_item:grouped_slots matcha_item:modify/uncooked_paneer_makhaniadvancement revoke @s only matcha_item:trigger/uncooked_paneer_makhani

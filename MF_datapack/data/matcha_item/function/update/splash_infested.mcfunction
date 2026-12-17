@@ -1,0 +1,2 @@
+say <D> Triggered update function for splash_infested
+item override entity @s matcha_item:slots/splash_infested from matcha_item:grouped_slots matcha_item:modify/splash_infestedadvancement revoke @s only matcha_item:trigger/splash_infested

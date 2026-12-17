@@ -1088,14 +1088,14 @@ def creationHelper(obj, item):
     for path in paths:
         if debug and DB["options"]["askForConfirmation"] == "True":
             if path[2] != "function":
-                print("[D] "+json.dumps(path[1], indent=1))
+                print("[D] "+json.dumps(path[1]))
             else:
                 print("[D] "+path[1])
             cont = input("[D] Confirm if this is the correct <"+path[2]+"> definition [y/N]: ")
             if cont == "y":
                 if path[2] != "function":
                     with open(path[0], 'w') as f:
-                        json.dump(path[1], f, indent="\t")
+                        json.dump(path[1], f)
                         yesses +=1
                 else:
                     with open(path[0], 'w') as f:
@@ -1106,7 +1106,7 @@ def creationHelper(obj, item):
         else:
             if path[2] != "function":
                 with open(path[0], 'w') as f:
-                    json.dump(path[1], f, indent="\t")
+                    json.dump(path[1], f)
                     yesses +=1
             else:
                 with open(path[0], 'w') as f:

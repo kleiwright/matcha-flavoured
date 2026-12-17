@@ -1,0 +1,2 @@
+say <D> Triggered update function for milk_bottle
+item override entity @s matcha_item:slots/milk_bottle from matcha_item:grouped_slots matcha_item:modify/milk_bottleadvancement revoke @s only matcha_item:trigger/milk_bottle

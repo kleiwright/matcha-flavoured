@@ -1,0 +1,2 @@
+say <D> Triggered update function for soul_campfire
+item override entity @s matcha_item:slots/soul_campfire from matcha_item:grouped_slots matcha_item:modify/soul_campfireadvancement revoke @s only matcha_item:trigger/soul_campfire
