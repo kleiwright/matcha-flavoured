@@ -1,2 +1,2 @@
-say <D> Triggered update function for oxidized_cut_copper_stairs_from_patina
-item override entity @s matcha_item:slots/oxidized_cut_copper_stairs_from_patina from matcha_item:grouped_slots matcha_item:modify/oxidized_cut_copper_stairs_from_patinaadvancement revoke @s only matcha_item:trigger/oxidized_cut_copper_stairs_from_patina
+item override entity @s matcha_item:slots/oxidized_cut_copper_stairs_from_patina from matcha_item:grouped_slots matcha_item:modify/oxidized_cut_copper_stairs_from_patina
+advancement revoke @s only matcha_item:trigger/oxidized_cut_copper_stairs_from_patina

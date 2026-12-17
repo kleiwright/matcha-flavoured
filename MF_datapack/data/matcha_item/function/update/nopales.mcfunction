@@ -1,2 +1,2 @@
-say <D> Triggered update function for nopales
-item override entity @s matcha_item:slots/nopales from matcha_item:grouped_slots matcha_item:modify/nopalesadvancement revoke @s only matcha_item:trigger/nopales
+item override entity @s matcha_item:slots/nopales from matcha_item:grouped_slots matcha_item:modify/nopales
+advancement revoke @s only matcha_item:trigger/nopales

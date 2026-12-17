@@ -1,2 +1,2 @@
-say <D> Triggered update function for steel_sword
-item override entity @s matcha_item:slots/steel_sword from matcha_item:grouped_slots matcha_item:modify/steel_swordadvancement revoke @s only matcha_item:trigger/steel_sword
+item override entity @s matcha_item:slots/steel_sword from matcha_item:grouped_slots matcha_item:modify/steel_sword
+advancement revoke @s only matcha_item:trigger/steel_sword

@@ -1,2 +1,2 @@
-say <D> Triggered update function for french_toast
-item override entity @s matcha_item:slots/french_toast from matcha_item:grouped_slots matcha_item:modify/french_toastadvancement revoke @s only matcha_item:trigger/french_toast
+item override entity @s matcha_item:slots/french_toast from matcha_item:grouped_slots matcha_item:modify/french_toast
+advancement revoke @s only matcha_item:trigger/french_toast

@@ -1,2 +1,2 @@
-say <D> Triggered update function for seitan
-item override entity @s matcha_item:slots/seitan from matcha_item:grouped_slots matcha_item:modify/seitanadvancement revoke @s only matcha_item:trigger/seitan
+item override entity @s matcha_item:slots/seitan from matcha_item:grouped_slots matcha_item:modify/seitan
+advancement revoke @s only matcha_item:trigger/seitan

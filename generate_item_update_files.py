@@ -1057,8 +1057,7 @@ def creationHelper(obj, item):
             mainhand_function += "function matcha_item:enchants/mainhand with storage matcha_item:enchants"
             offhand_function += "function matcha_item:enchants/offhand with storage matcha_item:enchants"
         case "generic" | "mineral" | "baked_apple" | "diamond":
-            update_function += "item override entity @s matcha_item:slots/"+item+" from matcha_item:grouped_slots matcha_item:modify/"+item
-            update_function += "advancement revoke @s only matcha_item:trigger/"+item
+            update_function += "item override entity @s matcha_item:slots/"+item+" from matcha_item:grouped_slots matcha_item:modify/"+item+"\nadvancement revoke @s only matcha_item:trigger/"+item
         case _:
             pass
 # define paths

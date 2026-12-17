@@ -1,2 +1,2 @@
-say <D> Triggered update function for charred_fish
-item override entity @s matcha_item:slots/charred_fish from matcha_item:grouped_slots matcha_item:modify/charred_fishadvancement revoke @s only matcha_item:trigger/charred_fish
+item override entity @s matcha_item:slots/charred_fish from matcha_item:grouped_slots matcha_item:modify/charred_fish
+advancement revoke @s only matcha_item:trigger/charred_fish

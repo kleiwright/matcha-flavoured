@@ -1,2 +1,2 @@
-say <D> Triggered update function for bunuelo
-item override entity @s matcha_item:slots/bunuelo from matcha_item:grouped_slots matcha_item:modify/bunueloadvancement revoke @s only matcha_item:trigger/bunuelo
+item override entity @s matcha_item:slots/bunuelo from matcha_item:grouped_slots matcha_item:modify/bunuelo
+advancement revoke @s only matcha_item:trigger/bunuelo

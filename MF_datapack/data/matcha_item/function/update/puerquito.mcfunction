@@ -1,2 +1,2 @@
-say <D> Triggered update function for puerquito
-item override entity @s matcha_item:slots/puerquito from matcha_item:grouped_slots matcha_item:modify/puerquitoadvancement revoke @s only matcha_item:trigger/puerquito
+item override entity @s matcha_item:slots/puerquito from matcha_item:grouped_slots matcha_item:modify/puerquito
+advancement revoke @s only matcha_item:trigger/puerquito

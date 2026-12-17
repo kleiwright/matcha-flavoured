@@ -1,2 +1,2 @@
-say <D> Triggered update function for meat_pizza
-item override entity @s matcha_item:slots/meat_pizza from matcha_item:grouped_slots matcha_item:modify/meat_pizzaadvancement revoke @s only matcha_item:trigger/meat_pizza
+item override entity @s matcha_item:slots/meat_pizza from matcha_item:grouped_slots matcha_item:modify/meat_pizza
+advancement revoke @s only matcha_item:trigger/meat_pizza

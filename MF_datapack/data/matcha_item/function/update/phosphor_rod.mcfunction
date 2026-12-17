@@ -1,2 +1,2 @@
-say <D> Triggered update function for phosphor_rod
-item override entity @s matcha_item:slots/phosphor_rod from matcha_item:grouped_slots matcha_item:modify/phosphor_rodadvancement revoke @s only matcha_item:trigger/phosphor_rod
+item override entity @s matcha_item:slots/phosphor_rod from matcha_item:grouped_slots matcha_item:modify/phosphor_rod
+advancement revoke @s only matcha_item:trigger/phosphor_rod

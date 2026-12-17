@@ -1,2 +1,2 @@
-say <D> Triggered update function for warped_stroganoff_recipe
-item override entity @s matcha_item:slots/warped_stroganoff_recipe from matcha_item:grouped_slots matcha_item:modify/warped_stroganoff_recipeadvancement revoke @s only matcha_item:trigger/warped_stroganoff_recipe
+item override entity @s matcha_item:slots/warped_stroganoff_recipe from matcha_item:grouped_slots matcha_item:modify/warped_stroganoff_recipe
+advancement revoke @s only matcha_item:trigger/warped_stroganoff_recipe

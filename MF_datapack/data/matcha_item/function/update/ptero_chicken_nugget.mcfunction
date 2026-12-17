@@ -1,2 +1,2 @@
-say <D> Triggered update function for ptero_chicken_nugget
-item override entity @s matcha_item:slots/ptero_chicken_nugget from matcha_item:grouped_slots matcha_item:modify/ptero_chicken_nuggetadvancement revoke @s only matcha_item:trigger/ptero_chicken_nugget
+item override entity @s matcha_item:slots/ptero_chicken_nugget from matcha_item:grouped_slots matcha_item:modify/ptero_chicken_nugget
+advancement revoke @s only matcha_item:trigger/ptero_chicken_nugget

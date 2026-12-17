@@ -1,2 +1,2 @@
-say <D> Triggered update function for cooked_mutton
-item override entity @s matcha_item:slots/cooked_mutton from matcha_item:grouped_slots matcha_item:modify/cooked_muttonadvancement revoke @s only matcha_item:trigger/cooked_mutton
+item override entity @s matcha_item:slots/cooked_mutton from matcha_item:grouped_slots matcha_item:modify/cooked_mutton
+advancement revoke @s only matcha_item:trigger/cooked_mutton

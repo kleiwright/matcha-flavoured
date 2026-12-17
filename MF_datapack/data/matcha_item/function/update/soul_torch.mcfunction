@@ -1,2 +1,2 @@
-say <D> Triggered update function for soul_torch
-item override entity @s matcha_item:slots/soul_torch from matcha_item:grouped_slots matcha_item:modify/soul_torchadvancement revoke @s only matcha_item:trigger/soul_torch
+item override entity @s matcha_item:slots/soul_torch from matcha_item:grouped_slots matcha_item:modify/soul_torch
+advancement revoke @s only matcha_item:trigger/soul_torch

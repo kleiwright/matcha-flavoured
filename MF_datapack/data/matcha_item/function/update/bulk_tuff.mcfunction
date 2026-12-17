@@ -1,2 +1,2 @@
-say <D> Triggered update function for bulk_tuff
-item override entity @s matcha_item:slots/bulk_tuff from matcha_item:grouped_slots matcha_item:modify/bulk_tuffadvancement revoke @s only matcha_item:trigger/bulk_tuff
+item override entity @s matcha_item:slots/bulk_tuff from matcha_item:grouped_slots matcha_item:modify/bulk_tuff
+advancement revoke @s only matcha_item:trigger/bulk_tuff

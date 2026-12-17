@@ -1,2 +1,2 @@
-say <D> Triggered update function for seed_bundle
-item override entity @s matcha_item:slots/seed_bundle from matcha_item:grouped_slots matcha_item:modify/seed_bundleadvancement revoke @s only matcha_item:trigger/seed_bundle
+item override entity @s matcha_item:slots/seed_bundle from matcha_item:grouped_slots matcha_item:modify/seed_bundle
+advancement revoke @s only matcha_item:trigger/seed_bundle

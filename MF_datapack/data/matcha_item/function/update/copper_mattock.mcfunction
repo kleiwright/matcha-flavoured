@@ -1,2 +1,2 @@
-say <D> Triggered update function for copper_mattock
-item override entity @s matcha_item:slots/copper_mattock from matcha_item:grouped_slots matcha_item:modify/copper_mattockadvancement revoke @s only matcha_item:trigger/copper_mattock
+item override entity @s matcha_item:slots/copper_mattock from matcha_item:grouped_slots matcha_item:modify/copper_mattock
+advancement revoke @s only matcha_item:trigger/copper_mattock
