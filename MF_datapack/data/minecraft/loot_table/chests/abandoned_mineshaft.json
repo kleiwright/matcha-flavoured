@@ -35,7 +35,7 @@
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:food/recipe/gnocchi",
+					"value": "matcha:food/recipe/gnocchi_recipe",
 					"weight": 5
 				}
 			],

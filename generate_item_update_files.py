@@ -395,7 +395,7 @@ def destructive():
     files = DB["files"]
     folders = DB["folders"]
     for item in files:
-        if files[item]["ignore"] == True:
+        if files[item]["ignore"] == True or not files[item]["version"] == None:
             print("[D] ignored processing: "+item) if debug else None
         else:
             print("[D] processing now: "+item) if debug else None
@@ -499,6 +499,7 @@ def destructive():
                         with open(path, 'w') as f:
                             json.dump(json_, f, indent="\t")
                     files[item]["version"] = 1
+                    files[item]["components"].update({"minecraft:custom_data": {"version": 1}})
                 else:
                     print("[D] skipped processing <"+item+"> in folder <"+i+"> due to unprocessable file (No components!)") if debug else None
     if debug:
@@ -858,7 +859,7 @@ def creationHelper(obj, item):
 # defining item predicates and item modifier
     item_modifier = {}
     match type_:
-        case "generic" | "trim_materials" | "mineral" | "baked_apple" | "diamond":
+        case "generic" | "trim_colour" | "mineral" | "baked_apple" | "diamond":
             item_modifier = {"type": "sequence", "functions": [{"type": "filtered", "item_filter": {"predicates": {"minecraft:custom_data": {"version": version}}}, "on_pass": {"type": "minecraft:discard"}},{"type": "set_components", "components": components.copy()}]}
         case _:
             item_modifier = {"type": "set_components", "components": components.copy()}
@@ -892,12 +893,12 @@ def creationHelper(obj, item):
         relevant_models = relevant_electrum["models"]
         working_diamond_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
         for relevant_name in relevant_names:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
                 working_diamond_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
         for relevant_model in relevant_models:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
                 working_diamond_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
@@ -913,12 +914,12 @@ def creationHelper(obj, item):
             else: pass
         baked_apple_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
         for relevant_name in relevant_names:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
                 baked_apple_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
         for relevant_model in relevant_models:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots)
             for i in range(len(relevant_model_predicates)):
                 baked_apple_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
@@ -966,7 +967,7 @@ def creationHelper(obj, item):
         pass
 # defining trigger advancement
     match type_:
-        case "generic" | "enchanted" | "trim_materials" | "mineral" | "baked_apple" | "diamond":
+        case "generic" | "enchanted" | "mineral" | "baked_apple" | "trim_colour" | "diamond":
             trigger_advancement = {"criteria": {item: {"conditions": {"player": {"type": "minecraft:any_of", "terms": []}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [[item]],"rewards": {"function": "matcha_item:update/"+item}}
             trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(mainhand_predicate)
             trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(offhand_predicate)
@@ -983,6 +984,11 @@ def creationHelper(obj, item):
                 pass
             if useid:
                 trigger_advancement["criteria"][item]["conditions"]["player"]["terms"][0]["terms"].append(id_predicates[0])
+            else:
+                pass
+            trigger_advancement["criteria"][item]["conditions"]["player"]["terms"][1]["term"] = version_predicates[0]
+            if (type_ == "diamond_helmet") | (type_ == "diamond_chestplate") | (type_ == "diamond_leggings") | (type_ == "diamond_boots"):
+                trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(working_diamond_predicates[0])
             else:
                 pass
 # defining slot sources

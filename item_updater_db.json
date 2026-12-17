@@ -23520,7 +23520,7 @@
 			"ignore": null
 		},
 		"campfire": {
-			"version": null,
+			"version": 1,
 			"folder": [
 				[
 					"crafting"
@@ -23539,6 +23539,9 @@
 			"components": {
 				"minecraft:block_state": {
 					"lit": "false"
+				},
+				"minecraft:custom_data": {
+					"version": 1
 				}
 			},
 			"ignore": null
@@ -38475,7 +38478,7 @@
 			"ignore": null
 		},
 		"braised_shelf_mushroom": {
-			"version": null,
+			"version": 1,
 			"folder": [
 				[
 					"food_campfire"
@@ -38547,12 +38550,15 @@
 							]
 						}
 					]
+				},
+				"minecraft:custom_data": {
+					"version": 1
 				}
 			},
 			"ignore": null
 		},
 		"pickled_shelf_mushrooms": {
-			"version": null,
+			"version": 1,
 			"folder": [
 				[
 					"food_crafting"
@@ -38628,12 +38634,15 @@
 				},
 				"minecraft:use_remainder": {
 					"id": "minecraft:glass_bottle"
+				},
+				"minecraft:custom_data": {
+					"version": 1
 				}
 			},
 			"ignore": null
 		},
 		"shelf_mushroom_kombucha": {
-			"version": null,
+			"version": 1,
 			"folder": [
 				[
 					"food_crafting"
@@ -38688,12 +38697,15 @@
 					"hidden_components": [
 						"minecraft:potion_contents"
 					]
+				},
+				"minecraft:custom_data": {
+					"version": 1
 				}
 			},
 			"ignore": null
 		},
 		"springy_stroganoff": {
-			"version": null,
+			"version": 1,
 			"folder": [
 				[
 					"food_crafting"
@@ -38768,6 +38780,9 @@
 				},
 				"minecraft:use_remainder": {
 					"id": "bowl"
+				},
+				"minecraft:custom_data": {
+					"version": 1
 				}
 			},
 			"ignore": null
