@@ -440,3 +440,35 @@ For the Winter Drop
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+#### Apology to Raspberry Flavoured and their Team
+
+Hi everyone! If you're wondering why matcha was made private for a few days, and every previous version deleted, I have an answer. I recently found out that there were some textures in Matcha that were directly copied from Raspmary's Wonderful modpack, [Raspberry Flavoured]()
+
+When I first made this pack, it was for myself, and only myself, I had no plans to distribute it to anyone else. So I took many items from Raspberry and put them in my pack. When I decided I would release this for other people, I went through and removed every texture I didn't make, and replaced them with my own. I messed up, and I was not careful enough. In the pack was found several of Raspberry's assets: Carrot & Golden Carrots, Electrum Tools, and Silver (and every Alloy base texture)
+
+Because of this I have deleted every previous version of the pack, NO ONE from the RF team asked me to do this, I did this on my own. It was my decision. I did this because I do not want anyone's work to be mistakenly included in my license (CC-BY-NC-SA-4.0). And I also don't want to make texture artists upset. They do amazing work, and I wouldn't want to steal anything from anyone. 
+
+So I apolgise to Raspmary, VectorWing, and anyone else who has ever contributed to Raspberry Flavoured. I did not intend to use your assets without permission. And I have taken steps to make sure this does not happen again.
+
+I made the license of matcha free-to-use, and with the restrictions it has in such a way that would encouarge people to steal, use, and modify anything they want without ever needing permission from myself. I did this so what happened to me will never happen to you. But I broke these artist's trust and I amshamed that I've done that. So if you ever need textures for something, and you're not good at art, or lazy, just make sure you steal from me, not others! Don't do what I have done. And I hope, with Matcha structured how it is, we will be able to do that.
+
+### What does this mean for us?
+If you're a player, not much! Just make sure you don't distribute the old pack with those textures. 
+If you're a creator who's used some of matcha's assets, make sure you copy/modify only the new assets! Do not use the old ones! They might have belonged to someone else.
+
+### Will the old version be re-uploaded?
+I don't have backups for a lot of the versions. I took the latest versions for 26.2, x.3, and x.4 from the github and posted them here on modrinth with the new assets. So all of those are now safe. 
+
+Now go and have fun, and please go show Raspmary some support and play their pack. Its one of the best modpacks I've ever had the pleasure of playing. You'll see a lot of design I have here in their pack, some design is simply too good not to copy ;) 
+
+
+### Textures Changes
+- All Alloys (Electrum, Adamant, Steel, Shakudo, Hepatizon, Silver)
+- All electrum equipment
+    - Some only had pallette swaps (armour), others had full retextures (tools)
+- Golden Carrot and Carrot
+
+Im not in love with all of the new tetures, so think of these as temp. If you'd like to contribute with your own ideas about the alloys head over to the github!
+I want them to be visually different from what they used to be, but also distinct from ingots. I'm out of ideas.
+I do like the silver one though
