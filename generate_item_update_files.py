@@ -348,6 +348,7 @@ def discover(override):
         for item_model in DB["files"][item]["models"]:
             item_models.append(item_model)
     for item in DB["files"]:
+        print("[D] Item processing: "+item) if debug else None
         id_i = 0
         names_i = 0
         models_i = 0
@@ -373,15 +374,17 @@ def discover(override):
                 names_i += 1
             else:
                 pass
-        for iteratable in [[id_i,0],[names_i,1],[models_i,2]]:
+        print(str([id_i,names_i,models_i])) if debug else None
+        for iteratable in [[id_i,0,1],[names_i,1,len(DB["files"][item]["names"])],[models_i,2,len(DB["files"][item]["models"])]]:
             if use[iteratable[1]] == None:
-                if iteratable[0] >= 2 and not DB["files"][item]["type"] == "baked_apple":
+                if iteratable[0] >= 1+iteratable[2] and not DB["files"][item]["type"] == "baked_apple":
                     use[iteratable[1]] = False
                 else:
                     use[iteratable[1]] = True
             else:
                 continue
-        if useid == False and usenames == False and usemodels == False:
+        print(str(use))
+        if use[0] == False and use[1] == False and use[2] == False:
             ignore = True
     with open(DBpath, 'w') as f:
         json.dump(DB, f, indent="\t")
