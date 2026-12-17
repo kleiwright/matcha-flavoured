@@ -889,12 +889,12 @@ def creationHelper(obj, item):
         relevant_models = relevant_electrum["models"]
         working_diamond_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
         for relevant_name in relevant_names:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
                 working_diamond_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
         for relevant_model in relevant_models:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
                 working_diamond_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
