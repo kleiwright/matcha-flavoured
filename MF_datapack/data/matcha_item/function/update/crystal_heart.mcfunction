@@ -1,1 +1,2 @@
+say <D> Triggered update function for crystal_heart
 item override entity @s matcha_item:slots/crystal_heart from matcha_item:grouped_slots matcha_item:modify/crystal_heartadvancement revoke @s only matcha_item:trigger/crystal_heart

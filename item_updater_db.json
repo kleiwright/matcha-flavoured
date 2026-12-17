@@ -24754,40 +24754,8 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:heart_container",
-				"minecraft:item_name": {
-					"translate": "item.kleispack.crystal_heart"
-				},
-				"minecraft:rarity": "rare",
 				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"!minecraft:food": {},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
+				"minecraft:rarity": "rare",
 				"minecraft:custom_data": {
 					"version": 2
 				}
@@ -30204,15 +30172,7 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:hepatizon_laurel",
-				"minecraft:equippable": {
-					"slot": "head",
-					"asset_id": "matcha:hepatizon_laurel"
-				},
-				"minecraft:item_name": {
-					"translate": "item.kleispack.hepatizon_laurel",
-					"color": "#ac7b5c"
-				},
+				"minecraft:max_damage": 250,
 				"minecraft:lore": [
 					{
 						"translate": "desc.kleispack.armour",
@@ -30231,6 +30191,10 @@
 						"italic": false
 					}
 				],
+				"minecraft:item_name": {
+					"translate": "item.kleispack.hepatizon_laurel",
+					"color": "#ac7b5c"
+				},
 				"minecraft:attribute_modifiers": [
 					{
 						"type": "minecraft:movement_speed",
@@ -30254,18 +30218,20 @@
 						"slot": "head"
 					}
 				],
-				"minecraft:max_stack_size": 1,
-				"!minecraft:consumable": {},
 				"minecraft:tooltip_display": {
 					"hidden_components": [
 						"minecraft:attribute_modifiers"
 					]
 				},
+				"minecraft:item_model": "matcha:hepatizon_laurel",
+				"minecraft:equippable": {
+					"slot": "head",
+					"asset_id": "matcha:hepatizon_laurel"
+				},
+				"minecraft:unbreakable": {},
 				"minecraft:custom_data": {
 					"version": 2
-				},
-				"minecraft:max_damage": 250,
-				"minecraft:unbreakable": {}
+				}
 			},
 			"ignore": null
 		},
@@ -30457,50 +30423,22 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:divine_comedy",
 				"minecraft:item_name": {
 					"translate": "item.kleispack.divine_comedy"
 				},
 				"minecraft:rarity": "uncommon",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
-				"minecraft:custom_data": {
-					"version": 2
-				},
 				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:divine_comedy",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.divine_comedy.desc",
 						"color": "gray",
 						"italic": false
 					}
-				]
+				],
+				"minecraft:custom_data": {
+					"version": 2
+				}
 			},
 			"ignore": null
 		},
@@ -30559,50 +30497,22 @@
 			"type": "generic",
 			"processed": true,
 			"components": {
-				"minecraft:item_model": "matcha:paradise_lost",
 				"minecraft:item_name": {
 					"translate": "item.kleispack.paradise_lost"
 				},
 				"minecraft:rarity": "uncommon",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
-				"minecraft:custom_data": {
-					"version": 2
-				},
 				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:paradise_lost",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.paradise_lost.desc",
 						"color": "gray",
 						"italic": false
 					}
-				]
+				],
+				"minecraft:custom_data": {
+					"version": 2
+				}
 			},
 			"ignore": null
 		},
@@ -30638,23 +30548,12 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.avesta"
 				},
-				"minecraft:lore": [
-					{
-						"translate": "item.kleispack.blessing.ahura_mazda",
-						"color": "dark_gray",
-						"italic": false
-					}
-				],
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
 				"minecraft:item_model": "matcha:avesta",
-				"minecraft:stored_enchantments": {
-					"minecraft:efficiency": 2,
-					"minecraft:unbreaking": 1
-				},
 				"minecraft:custom_data": {
 					"version": 2
-				},
-				"minecraft:rarity": "rare",
-				"minecraft:max_stack_size": 64
+				}
 			},
 			"ignore": null
 		},
@@ -30690,6 +30589,9 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.quran"
 				},
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:quran",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.quran.desc",
@@ -30697,15 +30599,9 @@
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:quran",
-				"minecraft:stored_enchantments": {
-					"minecraft:protection": 2
-				},
 				"minecraft:custom_data": {
 					"version": 2
-				},
-				"minecraft:rarity": "rare",
-				"minecraft:max_stack_size": 64
+				}
 			},
 			"ignore": null
 		},
@@ -30741,6 +30637,9 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.tanakh"
 				},
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:tanakh",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.tanakh.desc",
@@ -30748,17 +30647,9 @@
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:tanakh",
-				"minecraft:stored_enchantments": {
-					"minecraft:loyalty": 3,
-					"matcha:traversal": 3,
-					"minecraft:power": 2
-				},
 				"minecraft:custom_data": {
 					"version": 2
-				},
-				"minecraft:rarity": "rare",
-				"minecraft:max_stack_size": 64
+				}
 			},
 			"ignore": null
 		},
@@ -30794,6 +30685,9 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.enoch"
 				},
+				"minecraft:rarity": "rare",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:enoch",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.enoch.desc",
@@ -30801,15 +30695,9 @@
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:enoch",
-				"minecraft:stored_enchantments": {
-					"minecraft:sharpness": 3
-				},
 				"minecraft:custom_data": {
 					"version": 2
-				},
-				"minecraft:rarity": "rare",
-				"minecraft:max_stack_size": 64
+				}
 			},
 			"ignore": null
 		},
@@ -30845,6 +30733,9 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.key_of_solomon"
 				},
+				"minecraft:rarity": "epic",
+				"minecraft:max_stack_size": 64,
+				"minecraft:item_model": "matcha:solomon",
 				"minecraft:lore": [
 					{
 						"translate": "item.kleispack.key_of_solomon.desc",
@@ -30852,15 +30743,9 @@
 						"italic": false
 					}
 				],
-				"minecraft:item_model": "matcha:solomon",
-				"minecraft:stored_enchantments": {
-					"minecraft:mending": 1
-				},
 				"minecraft:custom_data": {
 					"version": 2
-				},
-				"minecraft:rarity": "epic",
-				"minecraft:max_stack_size": 64
+				}
 			},
 			"ignore": null
 		},
@@ -35678,38 +35563,6 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.cheerful_clay_statue"
 				},
-				"minecraft:rarity": "rare",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
-				"minecraft:custom_data": {
-					"version": 2
-				},
 				"minecraft:instrument": {
 					"sound_event": "minecraft:ambient.soul_sand_valley.mood",
 					"range": 16,
@@ -35717,6 +35570,9 @@
 					"description": {
 						"translate": "item.kleispack.cheerful_clay_statue.desc"
 					}
+				},
+				"minecraft:custom_data": {
+					"version": 2
 				}
 			},
 			"ignore": null
@@ -35754,38 +35610,6 @@
 				"minecraft:item_name": {
 					"translate": "item.kleispack.mournful_clay_statue"
 				},
-				"minecraft:rarity": "rare",
-				"minecraft:enchantment_glint_override": true,
-				"minecraft:consumable": {
-					"consume_seconds": 60,
-					"animation": "spyglass",
-					"has_consume_particles": false,
-					"on_consume_effects": []
-				},
-				"minecraft:death_protection": {
-					"death_effects": [
-						{
-							"type": "minecraft:apply_effects",
-							"effects": [
-								{
-									"id": "minecraft:regeneration",
-									"amplifier": 10,
-									"duration": 3,
-									"show_particles": false,
-									"show_icon": false
-								},
-								{
-									"id": "minecraft:resistance",
-									"amplifier": 4,
-									"duration": 1
-								}
-							]
-						}
-					]
-				},
-				"minecraft:custom_data": {
-					"version": 2
-				},
 				"minecraft:instrument": {
 					"sound_event": "minecraft:ambient.soul_sand_valley.mood",
 					"range": 16,
@@ -35793,6 +35617,9 @@
 					"description": {
 						"translate": "item.kleispack.mournful_clay_statue.desc"
 					}
+				},
+				"minecraft:custom_data": {
+					"version": 2
 				}
 			},
 			"ignore": null

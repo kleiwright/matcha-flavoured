@@ -1,1 +1,2 @@
+say <D> Triggered update function for kontomire_stew
 item override entity @s matcha_item:slots/kontomire_stew from matcha_item:grouped_slots matcha_item:modify/kontomire_stewadvancement revoke @s only matcha_item:trigger/kontomire_stew

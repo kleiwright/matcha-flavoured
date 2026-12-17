@@ -1,1 +1,2 @@
+say <D> Triggered update function for grilled_melon
 item override entity @s matcha_item:slots/grilled_melon from matcha_item:grouped_slots matcha_item:modify/grilled_melonadvancement revoke @s only matcha_item:trigger/grilled_melon

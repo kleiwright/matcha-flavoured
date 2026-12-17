@@ -1,1 +1,2 @@
+say <D> Triggered update function for mournful_clay_statue
 item override entity @s matcha_item:slots/mournful_clay_statue from matcha_item:grouped_slots matcha_item:modify/mournful_clay_statueadvancement revoke @s only matcha_item:trigger/mournful_clay_statue

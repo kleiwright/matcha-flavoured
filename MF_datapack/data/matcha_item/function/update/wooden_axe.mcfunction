@@ -1,1 +1,2 @@
+say <D> Triggered update function for wooden_axe
 item override entity @s matcha_item:slots/wooden_axe from matcha_item:grouped_slots matcha_item:modify/wooden_axeadvancement revoke @s only matcha_item:trigger/wooden_axe

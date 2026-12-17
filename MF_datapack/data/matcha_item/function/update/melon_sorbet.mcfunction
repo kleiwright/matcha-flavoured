@@ -1,1 +1,2 @@
+say <D> Triggered update function for melon_sorbet
 item override entity @s matcha_item:slots/melon_sorbet from matcha_item:grouped_slots matcha_item:modify/melon_sorbetadvancement revoke @s only matcha_item:trigger/melon_sorbet

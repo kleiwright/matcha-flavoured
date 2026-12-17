@@ -1,1 +1,2 @@
+say <D> Triggered update function for baked_potato
 item override entity @s matcha_item:slots/baked_potato from matcha_item:grouped_slots matcha_item:modify/baked_potatoadvancement revoke @s only matcha_item:trigger/baked_potato

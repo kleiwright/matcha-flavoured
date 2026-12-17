@@ -1,1 +1,2 @@
+say <D> Triggered update function for nightshade_arrow
 item override entity @s matcha_item:slots/nightshade_arrow from matcha_item:grouped_slots matcha_item:modify/nightshade_arrowadvancement revoke @s only matcha_item:trigger/nightshade_arrow

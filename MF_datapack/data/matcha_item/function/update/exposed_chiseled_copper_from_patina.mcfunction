@@ -1,1 +1,2 @@
+say <D> Triggered update function for exposed_chiseled_copper_from_patina
 item override entity @s matcha_item:slots/exposed_chiseled_copper_from_patina from matcha_item:grouped_slots matcha_item:modify/exposed_chiseled_copper_from_patinaadvancement revoke @s only matcha_item:trigger/exposed_chiseled_copper_from_patina

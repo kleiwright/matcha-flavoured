@@ -1,1 +1,2 @@
+say <D> Triggered update function for carrot_cupcake
 item override entity @s matcha_item:slots/carrot_cupcake from matcha_item:grouped_slots matcha_item:modify/carrot_cupcakeadvancement revoke @s only matcha_item:trigger/carrot_cupcake

@@ -1,1 +1,2 @@
+say <D> Triggered update function for copper_sword
 item override entity @s matcha_item:slots/copper_sword from matcha_item:grouped_slots matcha_item:modify/copper_swordadvancement revoke @s only matcha_item:trigger/copper_sword

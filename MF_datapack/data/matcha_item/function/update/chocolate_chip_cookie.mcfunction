@@ -1,1 +1,2 @@
+say <D> Triggered update function for chocolate_chip_cookie
 item override entity @s matcha_item:slots/chocolate_chip_cookie from matcha_item:grouped_slots matcha_item:modify/chocolate_chip_cookieadvancement revoke @s only matcha_item:trigger/chocolate_chip_cookie

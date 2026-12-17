@@ -1,1 +1,2 @@
+say <D> Triggered update function for rind_jam
 item override entity @s matcha_item:slots/rind_jam from matcha_item:grouped_slots matcha_item:modify/rind_jamadvancement revoke @s only matcha_item:trigger/rind_jam

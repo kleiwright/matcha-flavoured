@@ -1,1 +1,2 @@
+say <D> Triggered update function for braised_shelf_mushroom
 item override entity @s matcha_item:slots/braised_shelf_mushroom from matcha_item:grouped_slots matcha_item:modify/braised_shelf_mushroomadvancement revoke @s only matcha_item:trigger/braised_shelf_mushroom

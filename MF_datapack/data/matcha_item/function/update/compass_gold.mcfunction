@@ -1,1 +1,2 @@
+say <D> Triggered update function for compass_gold
 item override entity @s matcha_item:slots/compass_gold from matcha_item:grouped_slots matcha_item:modify/compass_goldadvancement revoke @s only matcha_item:trigger/compass_gold

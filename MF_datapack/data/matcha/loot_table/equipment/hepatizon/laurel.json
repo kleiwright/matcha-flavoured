@@ -69,9 +69,7 @@
 							"minecraft:unbreakable": {},
 							"minecraft:custom_data": {
 								"version": 2
-							},
-							"minecraft:max_stack_size": 1,
-							"!minecraft:consumable": {}
+							}
 						}
 					}
 				}

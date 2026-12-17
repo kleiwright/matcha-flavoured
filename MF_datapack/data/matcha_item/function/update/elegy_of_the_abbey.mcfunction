@@ -1,1 +1,2 @@
+say <D> Triggered update function for elegy_of_the_abbey
 item override entity @s matcha_item:slots/elegy_of_the_abbey from matcha_item:grouped_slots matcha_item:modify/elegy_of_the_abbeyadvancement revoke @s only matcha_item:trigger/elegy_of_the_abbey

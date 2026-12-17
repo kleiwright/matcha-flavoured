@@ -1,1 +1,2 @@
+say <D> Triggered update function for invisible_item_frame
 item override entity @s matcha_item:slots/invisible_item_frame from matcha_item:grouped_slots matcha_item:modify/invisible_item_frameadvancement revoke @s only matcha_item:trigger/invisible_item_frame

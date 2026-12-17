@@ -1,1 +1,2 @@
+say <D> Triggered update function for green_curry
 item override entity @s matcha_item:slots/green_curry from matcha_item:grouped_slots matcha_item:modify/green_curryadvancement revoke @s only matcha_item:trigger/green_curry

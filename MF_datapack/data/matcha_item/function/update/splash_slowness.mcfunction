@@ -1,1 +1,2 @@
+say <D> Triggered update function for splash_slowness
 item override entity @s matcha_item:slots/splash_slowness from matcha_item:grouped_slots matcha_item:modify/splash_slownessadvancement revoke @s only matcha_item:trigger/splash_slowness

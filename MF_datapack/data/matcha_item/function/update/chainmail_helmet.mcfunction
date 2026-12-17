@@ -1,3 +1,4 @@
+say <D> Triggered update function for chainmail_helmet
 item modify entity @s armor.head matcha_item:modify/chainmail_helmet
 data modify storage matcha_item:enchants held set from entity @s equipment.head.components.minecraft:enchantments
 # processing enchantment minecraft:thorns / thorns 

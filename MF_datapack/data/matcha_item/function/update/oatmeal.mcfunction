@@ -1,1 +1,2 @@
+say <D> Triggered update function for oatmeal
 item override entity @s matcha_item:slots/oatmeal from matcha_item:grouped_slots matcha_item:modify/oatmealadvancement revoke @s only matcha_item:trigger/oatmeal

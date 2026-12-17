@@ -1,1 +1,2 @@
+say <D> Triggered update function for honey_ginger_tea
 item override entity @s matcha_item:slots/honey_ginger_tea from matcha_item:grouped_slots matcha_item:modify/honey_ginger_teaadvancement revoke @s only matcha_item:trigger/honey_ginger_tea

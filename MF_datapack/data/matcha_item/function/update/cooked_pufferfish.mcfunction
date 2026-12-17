@@ -1,1 +1,2 @@
+say <D> Triggered update function for cooked_pufferfish
 item override entity @s matcha_item:slots/cooked_pufferfish from matcha_item:grouped_slots matcha_item:modify/cooked_pufferfishadvancement revoke @s only matcha_item:trigger/cooked_pufferfish

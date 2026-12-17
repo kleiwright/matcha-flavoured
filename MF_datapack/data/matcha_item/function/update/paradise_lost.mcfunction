@@ -1,1 +1,2 @@
+say <D> Triggered update function for paradise_lost
 item override entity @s matcha_item:slots/paradise_lost from matcha_item:grouped_slots matcha_item:modify/paradise_lostadvancement revoke @s only matcha_item:trigger/paradise_lost

@@ -1,1 +1,2 @@
+say <D> Triggered update function for bubbling_mead
 item override entity @s matcha_item:slots/bubbling_mead from matcha_item:grouped_slots matcha_item:modify/bubbling_meadadvancement revoke @s only matcha_item:trigger/bubbling_mead

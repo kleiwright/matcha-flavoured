@@ -26,9 +26,6 @@
 							],
 							"minecraft:custom_data": {
 								"version": 2
-							},
-							"minecraft:stored_enchantments": {
-								"minecraft:mending": 1
 							}
 						}
 					}
