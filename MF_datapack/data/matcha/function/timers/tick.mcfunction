@@ -12,6 +12,7 @@ function matcha:mechanics/heart_container/detect_death
 function matcha:mechanics/manage_hunger
 function matcha:mechanics/sleeping/tick
 function matcha:mechanics/spawn_mechanic/ticking
+execute as @a run function matcha:mechanics/air_drag_modifier/update_movement_speed
 execute as @e[type=minecraft:armor_stand,tag=WardingStone] at @s run function matcha:mechanics/warding_stone/tick
 
 function matcha:particle/beacon_kindling

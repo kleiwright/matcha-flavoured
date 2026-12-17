@@ -47,13 +47,6 @@
 					"slot": "head"
 				},
 				{
-					"type": "minecraft:air_drag_modifier",
-					"id": "hepatizon_helmet",
-					"amount": -0.0125,
-					"operation": "add_value",
-					"slot": "head"
-				},
-				{
 					"type": "minecraft:armor",
 					"id": "minecraft:armor.helmet",
 					"amount": 3,

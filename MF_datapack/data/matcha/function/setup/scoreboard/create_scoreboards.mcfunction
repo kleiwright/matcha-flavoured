@@ -41,6 +41,9 @@ scoreboard objectives add sleepDuration dummy
 scoreboard objectives add AuraWindup dummy
 scoreboard objectives add AuraDuration dummy
 
+# Air Drag Modifier
+scoreboard objectives add matcha.movement_speed dummy
+scoreboard objectives add matcha.old_movement_speed dummy
 
 # Electrum and Warding
 scoreboard objectives add WardingPower dummy

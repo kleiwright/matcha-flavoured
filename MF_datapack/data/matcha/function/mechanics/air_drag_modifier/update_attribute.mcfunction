@@ -1,0 +1,2 @@
+attribute @s minecraft:air_drag_modifier modifier remove matcha:movement_speed_air_drag_multiplier
+$attribute @s minecraft:air_drag_modifier modifier add matcha:movement_speed_air_drag_multiplier $(air_drag_modifier) add_multiplied_total
