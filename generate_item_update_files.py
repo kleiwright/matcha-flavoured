@@ -854,13 +854,17 @@ def creationHelper(obj, item):
             raise ValueError("So there isn't supposed to be this many item types...")
 # defining item predicates and item modifier
     item_modifier = {}
-    enchantments = item_modifier["components"].pop("minecraft:stored_enchantments", {})
-    enchantments.update(item_modifier["components"].pop("minecraft:enchantments", {}))
     match type_:
         case "generic" | "trim_materials" | "mineral" | "baked_apple" | "diamond":
-            item_modifer = {"type": "sequence", "functions": [{"type": "filtered", "item_filter": {"predicates": {"minecraft:custom_data": {"version": version}}}, "on_pass": {"type": "minecraft:discard"}},{"type": "set_components", "components": components.copy()}]}
+            item_modifier = {"type": "sequence", "functions": [{"type": "filtered", "item_filter": {"predicates": {"minecraft:custom_data": {"version": version}}}, "on_pass": {"type": "minecraft:discard"}},{"type": "set_components", "components": components.copy()}]}
         case _:
             item_modifier = {"type": "set_components", "components": components.copy()}
+    try:
+        enchantments = item_modifier["components"].pop("minecraft:stored_enchantments", {})
+        enchantments.update(item_modifier["components"].pop("minecraft:enchantments", {}))
+    except:
+        enchantments = item_modifier["functions"][-1]["components"].pop("minecraft:stored_enchantments", {})
+        enchantments.update(item_modifier["functions"][-1]["components"].pop("minecraft:enchantments", {}))
     id_predicates = item_predicate({"items": id_}, slots).createDict
     temp_names_predicates = []
     names_predicates = []
@@ -885,12 +889,12 @@ def creationHelper(obj, item):
         relevant_models = relevant_electrum["models"]
         working_diamond_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
         for relevant_name in relevant_names:
-            item_modifer["functions"].insert(i,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
                 working_diamond_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
         for relevant_model in relevant_models:
-            item_modifer["functions"].insert(i,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
                 working_diamond_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
@@ -906,12 +910,12 @@ def creationHelper(obj, item):
             else: pass
         baked_apple_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
         for relevant_name in relevant_names:
-            item_modifer["functions"].insert(i,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
                 baked_apple_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
         for relevant_model in relevant_models:
-            item_modifer["functions"].insert(i,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"predicates": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots)
             for i in range(len(relevant_model_predicates)):
                 baked_apple_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
@@ -979,9 +983,9 @@ def creationHelper(obj, item):
             else:
                 pass
 # defining slot sources
-    generic_condensed: {"type": "group", "terms": []}
+    generic_condensed = {"type": "group", "terms": []}
     for slot in slots:
-        generic_condonsed["terms"].append({"type": "slot_range", "source": "this", "slots": slot})
+        generic_condensed["terms"].append({"type": "slot_range", "source": "this", "slots": slot})
     slot_source = {"type": "group", "terms": []}
     if usenames:
         for i in range(len(names)):
@@ -1003,6 +1007,8 @@ def creationHelper(obj, item):
 
 # defining update functions
     update_function = ""
+    mainhand_function = ""
+    offhand_function = ""
     if debug:
         update_function += "say <D> Triggered update function for "+item+"\n"
     else: pass
