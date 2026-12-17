@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/pickled_crimson_fungus from matcha_item:grouped_slots matcha_item:modify/pickled_crimson_fungus
+item override entity @s matcha_item:slots/pickled_crimson_fungus from entity @s matcha_item:grouped_slots matcha_item:modify/pickled_crimson_fungus
 advancement revoke @s only matcha_item:trigger/pickled_crimson_fungus

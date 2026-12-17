@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/copper_shovel from matcha_item:grouped_slots matcha_item:modify/copper_shovel
+item override entity @s matcha_item:slots/copper_shovel from entity @s matcha_item:grouped_slots matcha_item:modify/copper_shovel
 advancement revoke @s only matcha_item:trigger/copper_shovel

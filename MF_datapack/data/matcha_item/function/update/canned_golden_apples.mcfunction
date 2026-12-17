@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/canned_golden_apples from matcha_item:grouped_slots matcha_item:modify/canned_golden_apples
+item override entity @s matcha_item:slots/canned_golden_apples from entity @s matcha_item:grouped_slots matcha_item:modify/canned_golden_apples
 advancement revoke @s only matcha_item:trigger/canned_golden_apples

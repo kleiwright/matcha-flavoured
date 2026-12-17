@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/brasied_warped_fungus from matcha_item:grouped_slots matcha_item:modify/brasied_warped_fungus
+item override entity @s matcha_item:slots/brasied_warped_fungus from entity @s matcha_item:grouped_slots matcha_item:modify/brasied_warped_fungus
 advancement revoke @s only matcha_item:trigger/brasied_warped_fungus

@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/french_toast from matcha_item:grouped_slots matcha_item:modify/french_toast
+item override entity @s matcha_item:slots/french_toast from entity @s matcha_item:grouped_slots matcha_item:modify/french_toast
 advancement revoke @s only matcha_item:trigger/french_toast
