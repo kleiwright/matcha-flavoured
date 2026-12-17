@@ -1020,6 +1020,8 @@ def creationHelper(obj, item):
     offhand_function = ""
     if debug:
         update_function += "say <D> Triggered update function for "+item+"\n"
+        mainhand_function += "say <D> Triggered mainhand update function for "+item+"\n"
+        offhand_function += "say <D> Triggered offhand update function for "+item+"\n"
     else: pass
     match type_:
         case "helmet" | "leggings" | "boots" | "chestplate" | "diamond_helmet" | "diamond_chestplate" | "diamond_leggings" | "diamond_boots":
