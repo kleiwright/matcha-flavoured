@@ -1,0 +1,142 @@
+[
+	{
+		"processor_type": "minecraft:rule",
+		"rules": [
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:random_block_match",
+					"block": "minecraft:cobblestone",
+					"probability": 0.2
+				},
+				"output_state": {
+					"id": "minecraft:stone"
+				}
+			},
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:random_block_match",
+					"block": "minecraft:cobblestone",
+					"probability": 0.2
+				},
+				"output_state": {
+					"id": "minecraft:stone_bricks"
+				}
+			},
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:random_block_match",
+					"block": "minecraft:cobblestone",
+					"probability": 0.5
+				},
+				"output_state": {
+					"id": "minecraft:gravel"
+				}
+			},
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:block_match",
+					"block": "minecraft:cobblestone"
+				},
+				"output_state": {
+					"id": "minecraft:grass_block"
+				}
+			}
+		]
+	},
+	{
+		"processor_type": "minecraft:rule",
+		"rules": [
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:random_block_match",
+					"block": "minecraft:polished_andesite",
+					"probability": 0.5
+				},
+				"output_state": {
+					"id": "minecraft:gravel"
+				}
+			},
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:random_block_match",
+					"block": "minecraft:polished_andesite",
+					"probability": 0.5
+				},
+				"output_state": {
+					"id": "minecraft:stone"
+				}
+			},
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:block_match",
+					"block": "minecraft:polished_andesite"
+				},
+				"output_state": {
+					"id": "minecraft:grass_block"
+				}
+			}
+		]
+	},
+	{
+		"processor_type": "minecraft:rule",
+		"rules": [
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:random_block_match",
+					"block": "minecraft:stone_bricks",
+					"probability": 0.33
+				},
+				"output_state": {
+					"id": "minecraft:mossy_stone_bricks"
+				}
+			}
+		]
+	},
+	{
+		"processor_type": "minecraft:rule",
+		"rules": [
+			{
+				"location_predicate": {
+					"predicate_type": "minecraft:always_true"
+				},
+				"input_predicate": {
+					"predicate_type": "minecraft:random_block_match",
+					"block": "minecraft:gravel",
+					"probability": 0.33
+				},
+				"output_state": {
+					"id": "minecraft:suspicious_gravel",
+					"properties": {}
+				},
+				"block_entity_modifier": {
+					"type": "minecraft:append_loot",
+					"loot_table": "minecraft:archaeology/desert_well"
+				}
+			}
+		]
+	}
+]
