@@ -866,7 +866,7 @@ def creationHelper(obj, item):
     item_modifier = {}
     match type_:
         case "generic" | "trim_colour" | "mineral" | "baked_apple" | "diamond":
-            item_modifier = {"type": "sequence", "functions": [{"type": "filtered", "item_filter": {"predicates": {"minecraft:custom_data": {"version": version}}}, "on_pass": {"type": "minecraft:discard"}},{"type": "set_components", "components": components.copy()}]}
+            item_modifier = {"type": "sequence", "functions": [{"type": "set_components", "components": components.copy()}]}
         case _:
             item_modifier = {"type": "set_components", "components": components.copy()}
     try:
@@ -899,12 +899,12 @@ def creationHelper(obj, item):
         relevant_models = relevant_electrum["models"]
         working_diamond_predicates = []
         for relevant_name in relevant_names:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
+            item_modifier["functions"].insert(0,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
                 working_diamond_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_name_predicates[i]]}})
         for relevant_model in relevant_models:
-            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
+            item_modifier["functions"].insert(0,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
                 working_diamond_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_model_predicates[i]]}})
