@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/shelf_mushroom_kombucha from entity @s matcha_item:grouped_slots matcha_item:modify/shelf_mushroom_kombucha
+item fill entity @s matcha_item:slots/shelf_mushroom_kombucha from entity @s matcha_item:slots/shelf_mushroom_kombucha matcha_item:modify/shelf_mushroom_kombucha
 advancement revoke @s only matcha_item:trigger/shelf_mushroom_kombucha

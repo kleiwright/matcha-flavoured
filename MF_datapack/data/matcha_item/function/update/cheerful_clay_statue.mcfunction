@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/cheerful_clay_statue from entity @s matcha_item:grouped_slots matcha_item:modify/cheerful_clay_statue
+item fill entity @s matcha_item:slots/cheerful_clay_statue from entity @s matcha_item:slots/cheerful_clay_statue matcha_item:modify/cheerful_clay_statue
 advancement revoke @s only matcha_item:trigger/cheerful_clay_statue

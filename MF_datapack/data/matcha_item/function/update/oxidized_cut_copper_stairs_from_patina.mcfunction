@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/oxidized_cut_copper_stairs_from_patina from entity @s matcha_item:grouped_slots matcha_item:modify/oxidized_cut_copper_stairs_from_patina
+item fill entity @s matcha_item:slots/oxidized_cut_copper_stairs_from_patina from entity @s matcha_item:slots/oxidized_cut_copper_stairs_from_patina matcha_item:modify/oxidized_cut_copper_stairs_from_patina
 advancement revoke @s only matcha_item:trigger/oxidized_cut_copper_stairs_from_patina

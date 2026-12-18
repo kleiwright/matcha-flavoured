@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/dried_kelp_from_dried_kelp_block from entity @s matcha_item:grouped_slots matcha_item:modify/dried_kelp_from_dried_kelp_block
+item fill entity @s matcha_item:slots/dried_kelp_from_dried_kelp_block from entity @s matcha_item:slots/dried_kelp_from_dried_kelp_block matcha_item:modify/dried_kelp_from_dried_kelp_block
 advancement revoke @s only matcha_item:trigger/dried_kelp_from_dried_kelp_block

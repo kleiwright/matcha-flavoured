@@ -1006,7 +1006,7 @@ def creationHelper(obj, item):
     else:
         pass
     if useid:
-        slot_source["terms"].append({"type": "filtered", "item_filter": {"item": id_},"slot_source": generic_condensed.copy()})
+        slot_source["terms"].append({"type": "filtered", "item_filter": {"items": id_},"slot_source": generic_condensed.copy()})
     else:
         pass
     if type_ == "trim_colour":
@@ -1068,7 +1068,7 @@ def creationHelper(obj, item):
             mainhand_function += "function matcha_item:enchants/mainhand with storage matcha_item:enchants"
             offhand_function += "function matcha_item:enchants/offhand with storage matcha_item:enchants"
         case "generic" | "mineral" | "baked_apple" | "diamond":
-            update_function += "item override entity @s matcha_item:slots/"+item+" from entity @s matcha_item:grouped_slots matcha_item:modify/"+item+"\nadvancement revoke @s only matcha_item:trigger/"+item
+            update_function += "item fill entity @s matcha_item:slots/"+item+" from entity @s matcha_item:slots/"+item+" matcha_item:modify/"+item+"\nadvancement revoke @s only matcha_item:trigger/"+item
         case _:
             pass
 # define paths

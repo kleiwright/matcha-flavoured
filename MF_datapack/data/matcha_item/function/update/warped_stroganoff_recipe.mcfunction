@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/warped_stroganoff_recipe from entity @s matcha_item:grouped_slots matcha_item:modify/warped_stroganoff_recipe
+item fill entity @s matcha_item:slots/warped_stroganoff_recipe from entity @s matcha_item:slots/warped_stroganoff_recipe matcha_item:modify/warped_stroganoff_recipe
 advancement revoke @s only matcha_item:trigger/warped_stroganoff_recipe

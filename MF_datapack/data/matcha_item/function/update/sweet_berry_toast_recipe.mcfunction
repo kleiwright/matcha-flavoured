@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/sweet_berry_toast_recipe from entity @s matcha_item:grouped_slots matcha_item:modify/sweet_berry_toast_recipe
+item fill entity @s matcha_item:slots/sweet_berry_toast_recipe from entity @s matcha_item:slots/sweet_berry_toast_recipe matcha_item:modify/sweet_berry_toast_recipe
 advancement revoke @s only matcha_item:trigger/sweet_berry_toast_recipe

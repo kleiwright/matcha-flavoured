@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/uncooked_paneer_makhani from entity @s matcha_item:grouped_slots matcha_item:modify/uncooked_paneer_makhani
+item fill entity @s matcha_item:slots/uncooked_paneer_makhani from entity @s matcha_item:slots/uncooked_paneer_makhani matcha_item:modify/uncooked_paneer_makhani
 advancement revoke @s only matcha_item:trigger/uncooked_paneer_makhani

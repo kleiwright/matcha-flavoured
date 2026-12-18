@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/uncooked_green_curry from entity @s matcha_item:grouped_slots matcha_item:modify/uncooked_green_curry
+item fill entity @s matcha_item:slots/uncooked_green_curry from entity @s matcha_item:slots/uncooked_green_curry matcha_item:modify/uncooked_green_curry
 advancement revoke @s only matcha_item:trigger/uncooked_green_curry

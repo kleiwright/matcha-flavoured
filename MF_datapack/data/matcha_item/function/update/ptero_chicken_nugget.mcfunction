@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/ptero_chicken_nugget from entity @s matcha_item:grouped_slots matcha_item:modify/ptero_chicken_nugget
+item fill entity @s matcha_item:slots/ptero_chicken_nugget from entity @s matcha_item:slots/ptero_chicken_nugget matcha_item:modify/ptero_chicken_nugget
 advancement revoke @s only matcha_item:trigger/ptero_chicken_nugget

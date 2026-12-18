@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/baby_temperate_sheep from entity @s matcha_item:grouped_slots matcha_item:modify/baby_temperate_sheep
+item fill entity @s matcha_item:slots/baby_temperate_sheep from entity @s matcha_item:slots/baby_temperate_sheep matcha_item:modify/baby_temperate_sheep
 advancement revoke @s only matcha_item:trigger/baby_temperate_sheep

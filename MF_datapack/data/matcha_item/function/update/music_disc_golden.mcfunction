@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/music_disc_golden from entity @s matcha_item:grouped_slots matcha_item:modify/music_disc_golden
+item fill entity @s matcha_item:slots/music_disc_golden from entity @s matcha_item:slots/music_disc_golden matcha_item:modify/music_disc_golden
 advancement revoke @s only matcha_item:trigger/music_disc_golden

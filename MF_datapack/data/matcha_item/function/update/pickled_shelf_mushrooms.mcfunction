@@ -1,2 +1,2 @@
-item override entity @s matcha_item:slots/pickled_shelf_mushrooms from entity @s matcha_item:grouped_slots matcha_item:modify/pickled_shelf_mushrooms
+item fill entity @s matcha_item:slots/pickled_shelf_mushrooms from entity @s matcha_item:slots/pickled_shelf_mushrooms matcha_item:modify/pickled_shelf_mushrooms
 advancement revoke @s only matcha_item:trigger/pickled_shelf_mushrooms
