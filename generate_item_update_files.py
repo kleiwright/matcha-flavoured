@@ -844,16 +844,22 @@ def creationHelper(obj, item):
     match type_:
         case "helmet" | "enchanted_helmet" | "diamond_helmet":
             slots = ["armor.head"]
+            source_slots = slots
         case "chestplate" | "enchanted_chestplate" | "diamond_chestplate":
             slots = ["armor.chest"]
+            source_slots = slots
         case "leggings" | "enchanted_leggings" | "diamond_leggings":
             slots = ["armor.legs"]
+            source_slots = slots
         case "boots" | "enchanted_boots" | "diamond_boots":
             slots = ["armor.feet"]
+            source_slots = slots
         case "enchanted":
             slots = ["weapon.mainhand","weapon.offhand"]
+            source_slots = slots
         case "trim_colour" | "generic" | "diamond" | "mineral" | "baked_apple":
-            slots = ["hotbar.*","weapon.offhand"]
+            slots = ["hotbar.0","hotbar.1","hotbar.2","hotbar.3","hotbar.4","hotbar.5","hotbar.6","hotbar.7","hotbar.8","weapon.offhand"]
+            source_slots = ["hotbar.*","weapon.offhand"]
         case _:
             raise ValueError("So there isn't supposed to be this many item types...")
 # defining item predicates and item modifier
@@ -891,17 +897,17 @@ def creationHelper(obj, item):
         relevant_electrum = DB["files"]["electrum_"+diamond.search(item).group(2)]
         relevant_names = relevant_electrum["names"]
         relevant_models = relevant_electrum["models"]
-        working_diamond_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
+        working_diamond_predicates = []
         for relevant_name in relevant_names:
             item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
-                working_diamond_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
+                working_diamond_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_name_predicates[i]]}})
         for relevant_model in relevant_models:
             item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
-                working_diamond_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
+                working_diamond_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_model_predicates[i]]}})
     elif type_ == "baked_apple":
         relevant_names = []
         relevant_models = []
@@ -912,17 +918,17 @@ def creationHelper(obj, item):
                 for relevant_model in DB["files"][item_]["models"]:
                     relevant_models.append(relevant_model)
             else: pass
-        baked_apple_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
+        baked_apple_predicates = []
         for relevant_name in relevant_names:
             item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
-                baked_apple_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
+                baked_apple_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_name_predicates[i]]}})
         for relevant_model in relevant_models:
             item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
-            relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots)
+            relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
-                baked_apple_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
+                baked_apple_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_model_predicates[i]]}})
     else:
         pass
 # defining main predicates
@@ -938,8 +944,11 @@ def creationHelper(obj, item):
         else:
             pass
         if usemodels:
-            mainhand_predicate["terms"][0]["terms"].append(models_predicates[0])
-            offhand_predicate["terms"][0]["terms"].append(models_predicates[1])
+            for i in range(len(models_predicates)):
+                if (i % 2) == 0:
+                    mainhand_predicate["terms"][0]["terms"].append(models_predicates[i])
+                else:
+                    offhand_predicate["terms"][0]["terms"].append(models_predicates[i])
         else:
             pass
         if useid:
@@ -950,24 +959,79 @@ def creationHelper(obj, item):
                     offhand_predicate["terms"][0]["terms"].append(id_predicates[i])
         else:
             pass
-        if type_ == "trim_colour":
-            mainhand_predicate["terms"].append(trim_colour_predicates[0])
-            offhand_predicate["terms"].append(trim_colour_predicates[1])
-        elif type_ == "diamond":
-            mainhand_predicate["terms"].append(working_diamond_predicates[0])
-            offhand_predicate["terms"].append(working_diamond_predicates[1])
-        elif type_ == "baked_apple":
-            mainhand_predicate["terms"].append(baked_apple_predicates[0])
-            offhand_predicate["terms"].append(baked_apple_predicates[1])
-        else:
-            pass
         mainhand_predicate["terms"][1].update({"term": version_predicates[0]})
         offhand_predicate["terms"][1].update({"term": version_predicates[1]})
+    elif len(slots) >= 2:
+        hotbar_predicate =  {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}
+        hotbar_predicates = [hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy()]
+        offhand_predicate = {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}
+        if usenames:
+            for i in range(len(names_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"][0]["terms"].append(names_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"][0]["terms"].append(names_predicates[i])
+        else:
+            pass
+        if usemodels:
+            for i in range(len(models_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"][0]["terms"].append(models_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"][0]["terms"].append(models_predicates[i])
+        else:
+            pass
+        if useid:
+            for i in range(len(id_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"][0]["terms"].append(id_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"][0]["terms"].append(id_predicates[i])
+        else:
+            pass
+        if type_ == "trim_colour":
+            for i in range(len(trim_colour_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"].append(trim_colour_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"].append(trim_colour_predicates[i])
+        elif type_ == "diamond":
+            for i in range(len(working_diamond_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"].append(working_diamond_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"].append(working_diamond_predicates[i])
+        elif type_ == "baked_apple":
+            for i in range(len(baked_apple_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"].append(baked_apple_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"].append(baked_apple_predicates[i])
+        else:
+            pass
+        for i in range(len(version_predicates)):
+            match (i % 10):
+                case 9:
+                    offhand_predicate["terms"][1].update({"term": version_predicates[i]})
+                case _:
+                    hotbar_predicates[i % 10]["terms"][1].update({"term": version_predicates[i]})
+
     else:
         pass
 # defining trigger advancement
     match type_:
-        case "generic" | "enchanted" | "mineral" | "baked_apple" | "trim_colour" | "diamond":
+        case "generic" | "mineral" | "baked_apple" | "trim_colour" | "diamond":
+            trigger_advancement = {"criteria": {item: {"conditions": {"player": {"type": "minecraft:any_of", "terms": []}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [[item]],"rewards": {"function": "matcha_item:update/"+item}}
+            for hotbar_predicate in hotbar_predicates:
+                trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(hotbar_predicate)
+            trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(offhand_predicate)
+        case "enchanted":
             trigger_advancement = {"criteria": {item: {"conditions": {"player": {"type": "minecraft:any_of", "terms": []}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [[item]],"rewards": {"function": "matcha_item:update/"+item}}
             trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(mainhand_predicate)
             trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(offhand_predicate)
@@ -993,7 +1057,7 @@ def creationHelper(obj, item):
                 pass
 # defining slot sources
     generic_condensed = {"type": "group", "terms": []}
-    for slot in slots:
+    for slot in source_slots:
         generic_condensed["terms"].append({"type": "slot_range", "source": "this", "slots": slot})
     slot_source = {"type": "group", "terms": []}
     if usenames:
