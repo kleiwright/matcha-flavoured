@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/bulk_smooth_quartz from entity @s matcha_item:slots/bulk_smooth_quartz matcha_item:modify/bulk_smooth_quartz
+advancement revoke @s only matcha_item:trigger/bulk_smooth_quartz

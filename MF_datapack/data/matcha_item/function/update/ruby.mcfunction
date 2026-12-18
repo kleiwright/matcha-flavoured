@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/ruby from entity @s matcha_item:slots/ruby matcha_item:modify/ruby
+advancement revoke @s only matcha_item:trigger/ruby

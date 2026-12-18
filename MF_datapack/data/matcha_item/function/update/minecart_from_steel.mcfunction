@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/minecart_from_steel from entity @s matcha_item:slots/minecart_from_steel matcha_item:modify/minecart_from_steel
+advancement revoke @s only matcha_item:trigger/minecart_from_steel

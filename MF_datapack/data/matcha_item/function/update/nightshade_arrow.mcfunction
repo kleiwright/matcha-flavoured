@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/nightshade_arrow from entity @s matcha_item:slots/nightshade_arrow matcha_item:modify/nightshade_arrow
+advancement revoke @s only matcha_item:trigger/nightshade_arrow

@@ -22,6 +22,11 @@
 							"minecraft:tool": {
 								"rules": [
 									{
+										"blocks": "minecraft:obsidian",
+										"speed": 3,
+										"correct_for_drops": false
+									},
+									{
 										"blocks": "#minecraft:mineable/axe",
 										"speed": 7,
 										"correct_for_drops": true
@@ -94,7 +99,7 @@
 								]
 							},
 							"minecraft:custom_data": {
-								"version": 1
+								"version": 2
 							}
 						}
 					}

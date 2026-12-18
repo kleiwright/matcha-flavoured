@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/pickled_warped_fungus from entity @s matcha_item:slots/pickled_warped_fungus matcha_item:modify/pickled_warped_fungus
+advancement revoke @s only matcha_item:trigger/pickled_warped_fungus

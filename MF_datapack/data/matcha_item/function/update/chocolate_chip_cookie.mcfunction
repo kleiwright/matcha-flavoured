@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/chocolate_chip_cookie from entity @s matcha_item:slots/chocolate_chip_cookie matcha_item:modify/chocolate_chip_cookie
+advancement revoke @s only matcha_item:trigger/chocolate_chip_cookie

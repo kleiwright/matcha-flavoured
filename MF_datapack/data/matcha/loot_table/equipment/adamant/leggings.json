@@ -13,7 +13,7 @@
 							"minecraft:max_damage": 1000,
 							"minecraft:custom_data": {
 								"has_intrinsic_enchants": 1,
-								"version": 1
+								"version": 2
 							},
 							"minecraft:stored_enchantments": {
 								"matcha:adamant_armour": 1,

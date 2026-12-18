@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/music_disc_malachite from entity @s matcha_item:slots/music_disc_malachite matcha_item:modify/music_disc_malachite
+advancement revoke @s only matcha_item:trigger/music_disc_malachite

@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/hepatizon_mattock from entity @s matcha_item:slots/hepatizon_mattock matcha_item:modify/hepatizon_mattock
+advancement revoke @s only matcha_item:trigger/hepatizon_mattock

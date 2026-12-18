@@ -3,7 +3,7 @@
 		"id": "minecraft:enchanted_book",
 		"components": {
 			"minecraft:item_name": {
-				"translate": "item.kleispack.ofuda"
+				"translate": "item.kleispack.avesta"
 			},
 			"minecraft:lore": [
 				{
@@ -12,14 +12,16 @@
 					"italic": false
 				}
 			],
-			"minecraft:item_model": "matcha:ofuda",
+			"minecraft:item_model": "matcha:avesta",
 			"minecraft:stored_enchantments": {
 				"minecraft:efficiency": 2,
 				"minecraft:unbreaking": 1
 			},
 			"minecraft:custom_data": {
-				"version": 1
-			}
+				"version": 2
+			},
+			"minecraft:rarity": "rare",
+			"minecraft:max_stack_size": 64
 		}
 	},
 	"max_uses": 999,

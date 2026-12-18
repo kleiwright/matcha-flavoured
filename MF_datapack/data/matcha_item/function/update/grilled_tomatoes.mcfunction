@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/grilled_tomatoes from entity @s matcha_item:slots/grilled_tomatoes matcha_item:modify/grilled_tomatoes
+advancement revoke @s only matcha_item:trigger/grilled_tomatoes

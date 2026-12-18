@@ -19,13 +19,17 @@
 			"minecraft:lore": [
 				{
 					"translate": "desc.kleispack.armour",
-					"with": [3],
+					"with": [
+						3
+					],
 					"color": "dark_green",
 					"italic": false
 				},
 				{
 					"translate": "desc.kleispack.fall_height_attribute",
-					"with": [2],
+					"with": [
+						2
+					],
 					"color": "dark_green",
 					"italic": false
 				},
@@ -75,7 +79,7 @@
 				"items": "minecraft:rabbit_hide"
 			},
 			"minecraft:custom_data": {
-				"version": 1
+				"version": 2
 			}
 		},
 		"count": 1,

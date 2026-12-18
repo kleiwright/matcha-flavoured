@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/cooked_pufferfish from entity @s matcha_item:slots/cooked_pufferfish matcha_item:modify/cooked_pufferfish
+advancement revoke @s only matcha_item:trigger/cooked_pufferfish

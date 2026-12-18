@@ -348,6 +348,7 @@ def discover(override):
         for item_model in DB["files"][item]["models"]:
             item_models.append(item_model)
     for item in DB["files"]:
+        print("[D] Item processing: "+item) if debug else None
         id_i = 0
         names_i = 0
         models_i = 0
@@ -373,15 +374,17 @@ def discover(override):
                 names_i += 1
             else:
                 pass
-        for iteratable in [[id_i,0],[names_i,1],[models_i,2]]:
+        print(str([id_i,names_i,models_i])) if debug else None
+        for iteratable in [[id_i,0,1],[names_i,1,len(DB["files"][item]["names"])],[models_i,2,len(DB["files"][item]["models"])]]:
             if use[iteratable[1]] == None:
-                if iteratable[0] >= 2 and not DB["files"][item]["type"] == "baked_apple":
+                if iteratable[0] >= 1+iteratable[2] and not DB["files"][item]["type"] == "baked_apple":
                     use[iteratable[1]] = False
                 else:
                     use[iteratable[1]] = True
             else:
                 continue
-        if useid == False and usenames == False and usemodels == False:
+        print(str(use))
+        if use[0] == False and use[1] == False and use[2] == False:
             ignore = True
     with open(DBpath, 'w') as f:
         json.dump(DB, f, indent="\t")
@@ -392,7 +395,7 @@ def destructive():
     files = DB["files"]
     folders = DB["folders"]
     for item in files:
-        if files[item]["ignore"] == True:
+        if files[item]["ignore"] == True or not files[item]["version"] == None:
             print("[D] ignored processing: "+item) if debug else None
         else:
             print("[D] processing now: "+item) if debug else None
@@ -496,6 +499,7 @@ def destructive():
                         with open(path, 'w') as f:
                             json.dump(json_, f, indent="\t")
                     files[item]["version"] = 1
+                    files[item]["components"].update({"minecraft:custom_data": {"version": 1}})
                 else:
                     print("[D] skipped processing <"+item+"> in folder <"+i+"> due to unprocessable file (No components!)") if debug else None
     if debug:
@@ -520,6 +524,7 @@ def update(item):
             original_components = DB["files"][item]["components"].copy()
             folders = DB["folders"]
             new_components = []
+            new_components_paths = []
             for i in DB["files"][item]["folder"]:
                 json_ = {}
                 path = ""
@@ -602,17 +607,24 @@ def update(item):
                         files[item]["ignore"] = True
                     else: pass
                 else: pass
-                if new_component == original_components or new_component == None: pass
+                if new_component == original_components or new_component == None or new_component in new_components: pass
                 else:
                     new_components.append(new_component)
-            if new_components == []: pass
+                    new_components_paths.append(i)
+            components = None
+            if new_components == []:
+                pass
+            elif len(new_components) == 1:
+                components = new_components[0]
+                DB["files"][item]["components"] = components
+                version = DB["files"][item]["version"]+1
+                components["minecraft:custom_data"]["version"] = version
             else:
-                components = None
                 with open('original.txt', 'w') as f:
                     json.dump(original_components, f, indent="\t")
                 for i in range(len(new_components)):
                     with open('new_'+str(i+1)+'.txt', 'w') as f:
-                        json.dump(new_components[i], f, indent="\t")
+                        f.write('# from folder '+str(new_components_paths[i])+"\n"+json.dumps(new_components[i], indent="\t"))
                 component_action = input("Different components detected! Either keep the orginal components in original.txt [0], or replace it with new components [1"+("-"+str(len(new_components)) if len(new_components) > 1 else "")+"] ")
                 match int(component_action):
                     case 0:
@@ -622,14 +634,14 @@ def update(item):
                         DB["files"][item]["components"] = components
                         version = DB["files"][item]["version"]+1
                         components["minecraft:custom_data"]["version"] = version
+            if components != None:
                 print("[D] Components: "+str(components)) if debug else None
                 for i in DB["files"][item]["folder"]:
                     json_ = {}
                     path = ""
                     component = {}
-                    print("[D] Attempting write to folder "+i[0]+" with type "+folders[i[0]][1])
+                    print("[D] Attempting write to folder "+i[0]+" with type "+folders[i[0]][1]) if debug else None
                     if folders[i[0]][1] == "recipe":
-                        print("recipe")
                         path = os.path.join(Matcha,folders[i[0]][0],item+".json")
                         read = open(path, 'r')
                         json_ = json.load(read)
@@ -778,6 +790,16 @@ class item_predicate():
     def __getitem__(self, index):
         return self.createDict[index]
 
+def DictToSNBT(dict_):
+    string = ""
+    i = 0
+    for key in dict_:
+        if i != 0:
+            string +=","
+        string += key+"="+print(dict_[key])
+        i += 1
+    return string
+
 def creationHelper(obj, item):
 # helper CLI if there's no names, and for id use config
     if DB["options"]["createHelpDiag"] == "True":
@@ -822,21 +844,37 @@ def creationHelper(obj, item):
     match type_:
         case "helmet" | "enchanted_helmet" | "diamond_helmet":
             slots = ["armor.head"]
+            source_slots = slots
         case "chestplate" | "enchanted_chestplate" | "diamond_chestplate":
             slots = ["armor.chest"]
+            source_slots = slots
         case "leggings" | "enchanted_leggings" | "diamond_leggings":
             slots = ["armor.legs"]
+            source_slots = slots
         case "boots" | "enchanted_boots" | "diamond_boots":
             slots = ["armor.feet"]
-        case "enchanted" | "trim_colour" | "generic" | "diamond" | "mineral" | "baked_apple":
+            source_slots = slots
+        case "enchanted":
             slots = ["weapon.mainhand","weapon.offhand"]
+            source_slots = slots
+        case "trim_colour" | "generic" | "diamond" | "mineral" | "baked_apple":
+            slots = ["hotbar.0","hotbar.1","hotbar.2","hotbar.3","hotbar.4","hotbar.5","hotbar.6","hotbar.7","hotbar.8","weapon.offhand"]
+            source_slots = ["hotbar.*","weapon.offhand"]
         case _:
             raise ValueError("So there isn't supposed to be this many item types...")
-# defining item modifier
-    item_modifier = {"type": "set_components", "components": components.copy()}
-    enchantments = item_modifier["components"].pop("minecraft:stored_enchantments", {})
-    enchantments.update(item_modifier["components"].pop("minecraft:enchantments", {}))
-# defining item predicates
+# defining item predicates and item modifier
+    item_modifier = {}
+    match type_:
+        case "generic" | "trim_colour" | "mineral" | "baked_apple" | "diamond":
+            item_modifier = {"type": "sequence", "functions": [{"type": "set_components", "components": components.copy()}]}
+        case _:
+            item_modifier = {"type": "set_components", "components": components.copy()}
+    try:
+        enchantments = item_modifier["components"].pop("minecraft:stored_enchantments", {})
+        enchantments.update(item_modifier["components"].pop("minecraft:enchantments", {}))
+    except:
+        enchantments = item_modifier["functions"][-1]["components"].pop("minecraft:stored_enchantments", {})
+        enchantments.update(item_modifier["functions"][-1]["components"].pop("minecraft:enchantments", {}))
     id_predicates = item_predicate({"items": id_}, slots).createDict
     temp_names_predicates = []
     names_predicates = []
@@ -847,7 +885,7 @@ def creationHelper(obj, item):
     temp_models_predicates = []
     models_predicates = []
     for i in range(len(models)):
-        temp_models_predicates.append(item_predicate({"components": {"minecraft:item_name": models[i]}}, slots).createDict)
+        temp_models_predicates.append(item_predicate({"components": {"minecraft:item_model": models[i]}}, slots).createDict)
         for i2 in range(len(temp_models_predicates[i])):
             models_predicates.append(temp_models_predicates[i][i2])
     version_predicates = item_predicate({"predicates": {"minecraft:custom_data": {"version": version}}}, slots).createDict
@@ -859,15 +897,17 @@ def creationHelper(obj, item):
         relevant_electrum = DB["files"]["electrum_"+diamond.search(item).group(2)]
         relevant_names = relevant_electrum["names"]
         relevant_models = relevant_electrum["models"]
-        working_diamond_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
+        working_diamond_predicates = []
         for relevant_name in relevant_names:
+            item_modifier["functions"].insert(0,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
-                working_diamond_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
+                working_diamond_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_name_predicates[i]]}})
         for relevant_model in relevant_models:
+            item_modifier["functions"].insert(0,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}}) if (type_ == "diamond") else None
             relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
-                working_diamond_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
+                working_diamond_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_model_predicates[i]]}})
     elif type_ == "baked_apple":
         relevant_names = []
         relevant_models = []
@@ -878,15 +918,17 @@ def creationHelper(obj, item):
                 for relevant_model in DB["files"][item_]["models"]:
                     relevant_models.append(relevant_model)
             else: pass
-        baked_apple_predicates = [{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}},{"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": []}}]
+        baked_apple_predicates = []
         for relevant_name in relevant_names:
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_name": relevant_name}}, "on_pass": {"type": "minecraft:discard"}})
             relevant_name_predicates = item_predicate({"components": {"minecraft:item_name": relevant_name}},slots).createDict
             for i in range(len(relevant_name_predicates)):
-                baked_apple_predicates[i]["term"]["terms"].append(relevant_name_predicates[i])
+                baked_apple_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_name_predicates[i]]}})
         for relevant_model in relevant_models:
-            relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots)
+            item_modifier["functions"].insert(1,{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": relevant_model}}, "on_pass": {"type": "minecraft:discard"}})
+            relevant_model_predicates = item_predicate({"components": {"minecraft:item_model": relevant_model}},slots).createDict
             for i in range(len(relevant_model_predicates)):
-                baked_apple_predicates[i]["term"]["terms"].append(relevant_model_predicates[i])
+                baked_apple_predicates.append({"type": "minecraft:inverted", "term": {"type": "minecraft:any_of", "terms": [relevant_model_predicates[i]]}})
     else:
         pass
 # defining main predicates
@@ -902,8 +944,11 @@ def creationHelper(obj, item):
         else:
             pass
         if usemodels:
-            mainhand_predicate["terms"][0]["terms"].append(models_predicates[0])
-            offhand_predicate["terms"][0]["terms"].append(models_predicates[1])
+            for i in range(len(models_predicates)):
+                if (i % 2) == 0:
+                    mainhand_predicate["terms"][0]["terms"].append(models_predicates[i])
+                else:
+                    offhand_predicate["terms"][0]["terms"].append(models_predicates[i])
         else:
             pass
         if useid:
@@ -914,24 +959,79 @@ def creationHelper(obj, item):
                     offhand_predicate["terms"][0]["terms"].append(id_predicates[i])
         else:
             pass
-        if type_ == "trim_colour":
-            mainhand_predicate["terms"].append(trim_colour_predicates[0])
-            offhand_predicate["terms"].append(trim_colour_predicates[1])
-        elif type_ == "diamond":
-            mainhand_predicate["terms"].append(working_diamond_predicates[0])
-            offhand_predicate["terms"].append(working_diamond_predicates[1])
-        elif type_ == "baked_apple":
-            mainhand_predicate["terms"].append(baked_apple_predicates[0])
-            offhand_predicate["terms"].append(baked_apple_predicates[1])
-        else:
-            pass
         mainhand_predicate["terms"][1].update({"term": version_predicates[0]})
         offhand_predicate["terms"][1].update({"term": version_predicates[1]})
+    elif len(slots) >= 2:
+        hotbar_predicate =  {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}
+        hotbar_predicates = [hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy(), hotbar_predicate.copy()]
+        offhand_predicate = {"type": "minecraft:all_of", "terms": [{"type": "minecraft:any_of", "terms": []}, {"type": "minecraft:inverted", "term": {}}]}
+        if usenames:
+            for i in range(len(names_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"][0]["terms"].append(names_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"][0]["terms"].append(names_predicates[i])
+        else:
+            pass
+        if usemodels:
+            for i in range(len(models_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"][0]["terms"].append(models_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"][0]["terms"].append(models_predicates[i])
+        else:
+            pass
+        if useid:
+            for i in range(len(id_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"][0]["terms"].append(id_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"][0]["terms"].append(id_predicates[i])
+        else:
+            pass
+        if type_ == "trim_colour":
+            for i in range(len(trim_colour_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"].append(trim_colour_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"].append(trim_colour_predicates[i])
+        elif type_ == "diamond":
+            for i in range(len(working_diamond_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"].append(working_diamond_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"].append(working_diamond_predicates[i])
+        elif type_ == "baked_apple":
+            for i in range(len(baked_apple_predicates)):
+                match (i % 10):
+                    case 9:
+                        offhand_predicate["terms"].append(baked_apple_predicates[i])
+                    case _:
+                        hotbar_predicates[i % 10]["terms"].append(baked_apple_predicates[i])
+        else:
+            pass
+        for i in range(len(version_predicates)):
+            match (i % 10):
+                case 9:
+                    offhand_predicate["terms"][1].update({"term": version_predicates[i]})
+                case _:
+                    hotbar_predicates[i % 10]["terms"][1].update({"term": version_predicates[i]})
+
     else:
         pass
 # defining trigger advancement
     match type_:
-        case "generic" | "enchanted" | "trim_materials" | "mineral" | "baked_apple" | "diamond":
+        case "generic" | "mineral" | "baked_apple" | "trim_colour" | "diamond":
+            trigger_advancement = {"criteria": {item: {"conditions": {"player": {"type": "minecraft:any_of", "terms": []}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [[item]],"rewards": {"function": "matcha_item:update/"+item}}
+            for hotbar_predicate in hotbar_predicates:
+                trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(hotbar_predicate)
+            trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(offhand_predicate)
+        case "enchanted":
             trigger_advancement = {"criteria": {item: {"conditions": {"player": {"type": "minecraft:any_of", "terms": []}}, "trigger": "minecraft:inventory_changed"}}, "requirements": [[item]],"rewards": {"function": "matcha_item:update/"+item}}
             trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(mainhand_predicate)
             trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(offhand_predicate)
@@ -953,18 +1053,39 @@ def creationHelper(obj, item):
             trigger_advancement["criteria"][item]["conditions"]["player"]["terms"][1]["term"] = version_predicates[0]
             if (type_ == "diamond_helmet") | (type_ == "diamond_chestplate") | (type_ == "diamond_leggings") | (type_ == "diamond_boots"):
                 trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(working_diamond_predicates[0])
-            elif type_ == "baked_apple":
-                trigger_advancement["criteria"][item]["conditions"]["player"]["terms"].append(baked_apple_predicates[0])
             else:
                 pass
+# defining slot sources
+    generic_condensed = {"type": "group", "terms": []}
+    for slot in source_slots:
+        generic_condensed["terms"].append({"type": "slot_range", "source": "this", "slots": slot})
+    slot_source = {"type": "group", "terms": []}
+    if usenames:
+        for i in range(len(names)):
+            slot_source["terms"].append({"type": "filtered", "item_filter": {"components": {"minecraft:item_name": names[i]}},"slot_source": generic_condensed.copy()})
+    else:
+        pass
+    if usemodels:
+        slot_source["terms"].append({"type": "filtered", "item_filter": {"components": {"minecraft:item_model": models[0]}},"slot_source": generic_condensed.copy()})
+    else:
+        pass
+    if useid:
+        slot_source["terms"].append({"type": "filtered", "item_filter": {"items": id_},"slot_source": generic_condensed.copy()})
+    else:
+        pass
+    if type_ == "trim_colour":
+        slot_source["terms"].append({"type": "filtered", "item_filter": {"components": {"minecraft:provides_trim_material": obj["components"]["minecraft:provides_trim_material"]}},"slot_source": generic_condensed.copy()})
+    else:
+        pass
+
 # defining update functions
     update_function = ""
     mainhand_function = ""
     offhand_function = ""
     if debug:
         update_function += "say <D> Triggered update function for "+item+"\n"
-        mainhand_function += "say <D> Updating mainhand for "+item+"\n"
-        offhand_function += "say <D> Updating offhand for "+item+"\n"
+        mainhand_function += "say <D> Triggered mainhand update function for "+item+"\n"
+        offhand_function += "say <D> Triggered offhand update function for "+item+"\n"
     else: pass
     match type_:
         case "helmet" | "leggings" | "boots" | "chestplate" | "diamond_helmet" | "diamond_chestplate" | "diamond_leggings" | "diamond_boots":
@@ -1011,15 +1132,12 @@ def creationHelper(obj, item):
             mainhand_function += "function matcha_item:enchants/mainhand with storage matcha_item:enchants"
             offhand_function += "function matcha_item:enchants/offhand with storage matcha_item:enchants"
         case "generic" | "mineral" | "baked_apple" | "diamond":
-            update_function += "execute as @s if predicate matcha_item:mainhand/"+item+" run function matcha_item:mainhand/"+item+"\n"
-            update_function += "execute as @s if predicate matcha_item:offhand/"+item+" run function matcha_item:offhand/"+item+"\n"
-            update_function += "advancement revoke @s only matcha_item:trigger/"+item
-            mainhand_function += "item modify entity @s "+slots[0]+" matcha_item:modify/"+item
-            offhand_function += "item modify entity @s "+slots[1]+" matcha_item:modify/"+item
+            update_function += "item fill entity @s matcha_item:slots/"+item+" from entity @s matcha_item:slots/"+item+" matcha_item:modify/"+item+"\nadvancement revoke @s only matcha_item:trigger/"+item
         case _:
             pass
 # define paths
     advancements_path = os.path.join(Updater,"advancement/trigger",item+".json")
+    slot_sources_path = os.path.join(Updater,"slot_source/slots",item+".json")
     item_modifiers_path = os.path.join(Updater,"item_modifier/modify",item+".json")
     update_function_path = os.path.join(Updater,"function/update",item+".mcfunction")
     mainhand_function_path = os.path.join(Updater,"function/mainhand",item+".mcfunction")
@@ -1032,23 +1150,26 @@ def creationHelper(obj, item):
         case "helmet" | "leggings" | "boots" | "chestplate" | "enchanted_helmet" | "enchanted_leggings" | "enchanted_boots" | "enchanted_chestplate" | "diamond_helmet" | "diamond_chestplate" | "diamond_leggings" | "diamond_boots":
             paths = [[advancements_path, trigger_advancement, "advancement"], [update_function_path, update_function, "function"], [item_modifiers_path, item_modifier, "item_modifier"]]
             needed_yesses = 3
-        case "enchanted" | "generic" | "trim_colour" | "mineral" | "baked_apple" | "diamond":
+        case "enchanted":
             paths = [[advancements_path, trigger_advancement, "advancement"], [update_function_path, update_function, "function"], [mainhand_function_path, mainhand_function, "function"], [offhand_function_path, offhand_function, "function"], [mainhand_predicate_path, mainhand_predicate, "predicate"], [offhand_predicate_path, offhand_predicate, "predicate"], [item_modifiers_path, item_modifier, "item_modifier"]]
             needed_yesses = 7
+        case "generic" | "trim_colour" | "mineral" | "baked_apple" | "diamond":
+            paths = [[advancements_path, trigger_advancement, "advancement"], [update_function_path, update_function, "function"], [item_modifiers_path, item_modifier, "item_modifier"],[slot_sources_path,slot_source,"slot_source"]]
+            needed_yesses = 4
         case _:
             raise ValueError("trouble on aisle types")
     yesses = 0
     for path in paths:
         if debug and DB["options"]["askForConfirmation"] == "True":
             if path[2] != "function":
-                print("[D] "+json.dumps(path[1], indent=1))
+                print("[D] "+json.dumps(path[1]))
             else:
                 print("[D] "+path[1])
             cont = input("[D] Confirm if this is the correct <"+path[2]+"> definition [y/N]: ")
             if cont == "y":
                 if path[2] != "function":
                     with open(path[0], 'w') as f:
-                        json.dump(path[1], f, indent="\t")
+                        json.dump(path[1], f)
                         yesses +=1
                 else:
                     with open(path[0], 'w') as f:
@@ -1059,7 +1180,7 @@ def creationHelper(obj, item):
         else:
             if path[2] != "function":
                 with open(path[0], 'w') as f:
-                    json.dump(path[1], f, indent="\t")
+                    json.dump(path[1], f)
                     yesses +=1
             else:
                 with open(path[0], 'w') as f:

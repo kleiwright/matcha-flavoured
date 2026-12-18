@@ -14,13 +14,17 @@
 							"minecraft:lore": [
 								{
 									"translate": "desc.kleispack.armour",
-									"with": [1],
+									"with": [
+										1
+									],
 									"color": "dark_green",
 									"italic": false
 								},
 								{
 									"translate": "desc.kleispack.speed_attribute",
-									"with": ["+0.1"],
+									"with": [
+										"+0.1"
+									],
 									"color": "dark_green",
 									"italic": false
 								}
@@ -64,8 +68,10 @@
 							},
 							"minecraft:unbreakable": {},
 							"minecraft:custom_data": {
-								"version": 1
-							}
+								"version": 2
+							},
+							"minecraft:max_stack_size": 1,
+							"!minecraft:consumable": {}
 						}
 					}
 				}

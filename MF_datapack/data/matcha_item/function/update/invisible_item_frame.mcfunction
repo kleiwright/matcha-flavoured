@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/invisible_item_frame from entity @s matcha_item:slots/invisible_item_frame matcha_item:modify/invisible_item_frame
+advancement revoke @s only matcha_item:trigger/invisible_item_frame

@@ -1,0 +1,1 @@
+{"type": "group", "terms": [{"type": "filtered", "item_filter": {"components": {"minecraft:item_model": "matcha:music_disc_abbey"}}, "slot_source": {"type": "group", "terms": [{"type": "slot_range", "source": "this", "slots": "hotbar.*"}, {"type": "slot_range", "source": "this", "slots": "weapon.offhand"}]}}]}

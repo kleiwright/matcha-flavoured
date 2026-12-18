@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/elegy_of_the_abbey from entity @s matcha_item:slots/elegy_of_the_abbey matcha_item:modify/elegy_of_the_abbey
+advancement revoke @s only matcha_item:trigger/elegy_of_the_abbey

@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/pickled_mushrooms from entity @s matcha_item:slots/pickled_mushrooms matcha_item:modify/pickled_mushrooms
+advancement revoke @s only matcha_item:trigger/pickled_mushrooms

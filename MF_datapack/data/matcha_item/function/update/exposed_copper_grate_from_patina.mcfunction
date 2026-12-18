@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/exposed_copper_grate_from_patina from entity @s matcha_item:slots/exposed_copper_grate_from_patina matcha_item:modify/exposed_copper_grate_from_patina
+advancement revoke @s only matcha_item:trigger/exposed_copper_grate_from_patina

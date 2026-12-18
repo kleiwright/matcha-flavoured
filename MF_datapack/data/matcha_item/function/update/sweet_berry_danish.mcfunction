@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/sweet_berry_danish from entity @s matcha_item:slots/sweet_berry_danish matcha_item:modify/sweet_berry_danish
+advancement revoke @s only matcha_item:trigger/sweet_berry_danish

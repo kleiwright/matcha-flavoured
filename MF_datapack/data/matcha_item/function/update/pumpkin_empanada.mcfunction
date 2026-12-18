@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/pumpkin_empanada from entity @s matcha_item:slots/pumpkin_empanada matcha_item:modify/pumpkin_empanada
+advancement revoke @s only matcha_item:trigger/pumpkin_empanada

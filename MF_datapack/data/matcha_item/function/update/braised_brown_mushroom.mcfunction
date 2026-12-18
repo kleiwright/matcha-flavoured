@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/braised_brown_mushroom from entity @s matcha_item:slots/braised_brown_mushroom matcha_item:modify/braised_brown_mushroom
+advancement revoke @s only matcha_item:trigger/braised_brown_mushroom

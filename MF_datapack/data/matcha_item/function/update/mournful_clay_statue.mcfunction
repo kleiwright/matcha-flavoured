@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/mournful_clay_statue from entity @s matcha_item:slots/mournful_clay_statue matcha_item:modify/mournful_clay_statue
+advancement revoke @s only matcha_item:trigger/mournful_clay_statue

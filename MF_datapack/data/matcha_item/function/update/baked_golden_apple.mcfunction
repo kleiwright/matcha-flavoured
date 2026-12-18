@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/baked_golden_apple from entity @s matcha_item:slots/baked_golden_apple matcha_item:modify/baked_golden_apple
+advancement revoke @s only matcha_item:trigger/baked_golden_apple

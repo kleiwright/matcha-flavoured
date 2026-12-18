@@ -1,0 +1,2 @@
+item fill entity @s matcha_item:slots/amethyst_earrings from entity @s matcha_item:slots/amethyst_earrings matcha_item:modify/amethyst_earrings
+advancement revoke @s only matcha_item:trigger/amethyst_earrings
