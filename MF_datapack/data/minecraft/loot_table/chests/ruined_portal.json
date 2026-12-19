@@ -2,109 +2,67 @@
 	"type": "minecraft:chest",
 	"pools": [
 		{
+			"rolls": 2,
 			"entries": [
 				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 2,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:obsidian",
-					"weight": 40
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:flint_and_steel",
-					"weight": 40
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:fire_charge",
-					"weight": 40
-				},
-				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/golden_apple",
-					"weight": 15
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:golden_horse_armor",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/golden_carrot",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:item",
-					"name": "minecraft:clock",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 8,
-							"min": 2
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:raw_gold",
-					"weight": 5
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:food/minecraft/enchanted_golden_apple",
-					"weight": 1
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:equipment/gold/armour",
-					"weight": 80,
-					"modifier": {
-						"type": "minecraft:enchant_randomly",
-						"options": "#minecraft:on_random_loot"
-					}
+					"value": "matcha:chests/junk/church"
 				}
-			],
-			"rolls": {
-				"type": "minecraft:uniform",
-				"max": 12,
-				"min": 10
-			}
+			]
 		},
 		{
+			"rolls": 2,
 			"entries": [
 				{
-					"type": "minecraft:empty"
-				},
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/church",
+					"weight": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
 				{
-					"type": "minecraft:item",
-					"modifier": {
-						"count": {
-							"type": "minecraft:uniform",
-							"max": 2,
-							"min": 1
-						},
-						"type": "minecraft:set_count"
-					},
-					"name": "minecraft:lodestone",
-					"weight": 2
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/uncommon/church",
+					"weight": 1
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:empty",
+					"weight": 3,
+					"quality": -1
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:misc/warding_stone",
-					"weight": 1
+					"value": "matcha:chests/rare/church",
+					"weight": 1,
+					"quality": 1
 				}
-			],
-			"rolls": 1
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:misc/warding_stone"
+				}
+			]
+		},
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:chests/common/map"
+				}
+			]
 		}
 	],
 	"random_sequence": "minecraft:chests/ruined_portal"

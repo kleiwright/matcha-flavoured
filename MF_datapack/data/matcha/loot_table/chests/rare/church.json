@@ -6,8 +6,23 @@
 			"entries": [
 				{
 					"type": "minecraft:loot_table",
+					"value": "matcha:treasure/divine_comedy",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:treasure/paradise_lost",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:equipment/misc/silver_cross",
+					"weight": 1
+				},
+				{
+					"type": "minecraft:loot_table",
 					"value": "matcha:materials/raw_silver_nugget",
-					"weight": 90,
+					"weight": 1,
 					"modifier": {
 						"type": "minecraft:set_count",
 						"count": {
@@ -15,32 +30,22 @@
 							"distribution": [
 								{
 									"weight": 3,
-									"data": 2
+									"data": 1
 								},
 								{
 									"weight": 5,
-									"data": 3
+									"data": 2
 								},
 								{
 									"weight": 1,
-									"data": 4
+									"data": 3
 								}
 							]
 						}
 					}
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/crystal_heart",
-					"weight": 9
-				},
-				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:treasure/divine_fragment",
-					"weight": 1
 				}
 			]
 		}
 	],
-	"random_sequence": "matcha:chests/common/ores"
+	"random_sequence": "matcha:chests/rare/church"
 }

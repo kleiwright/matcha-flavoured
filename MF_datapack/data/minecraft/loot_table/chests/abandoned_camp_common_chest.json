@@ -6,7 +6,7 @@
 			"entries": [
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:chests/common/junk_surface",
+					"value": "matcha:chests/junk/surface",
 					"weight": 7
 				},
 				{

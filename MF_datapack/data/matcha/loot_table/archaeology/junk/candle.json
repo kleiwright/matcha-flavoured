@@ -1,0 +1,27 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:white_candle"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:red_candle"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:black_candle"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:candle"
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:archaeology/junk/candle"
+}
