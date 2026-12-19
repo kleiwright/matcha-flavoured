@@ -35,7 +35,7 @@
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/gudi"
+					"value": "matcha:archaeology/gudi/yellow"
 				},
 				{
 					"type": "minecraft:loot_table",

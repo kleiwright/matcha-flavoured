@@ -6,18 +6,37 @@
 			"entries": [
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:equipment/misc/wooden_cross",
-					"weight": 1
+					"value": "matcha:equipment/misc/wooden_cross"
 				},
 				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/junk/stained_glass",
-					"weight": 1
+					"type": "minecraft:item",
+					"name": "minecraft:oak_sapling",
+					"weight": 4
 				},
 				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/junk/candle",
-					"weight": 1
+					"type": "minecraft:item",
+					"name": "minecraft:stick",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:flint",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:brick",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:bone",
+					"weight": 4
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:charcoal",
+					"weight": 2
 				}
 			]
 		}

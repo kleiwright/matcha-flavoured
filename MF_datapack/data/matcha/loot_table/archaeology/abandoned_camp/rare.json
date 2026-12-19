@@ -1,0 +1,15 @@
+{
+	"type": "minecraft:chest",
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:archaeology/gudi/red"
+				}
+			]
+		}
+	],
+	"random_sequence": "matcha:archaeology/abandoned_camp/rare"
+}

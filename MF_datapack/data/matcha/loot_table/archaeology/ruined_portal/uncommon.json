@@ -5,9 +5,19 @@
 			"rolls": 1,
 			"entries": [
 				{
+					"type": "minecraft:item",
+					"name": "minecraft:emerald",
+					"quality": -1,
+					"weight": 3
+				},
+				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:equipment/misc/wooden_cross",
-					"weight": 5
+					"value": "matcha:materials/raw_diamond_shard",
+					"weight": 2
+				},
+				{
+					"type": "minecraft:loot_table",
+					"value": "matcha:materials/raw_silver_nugget"
 				}
 			]
 		}

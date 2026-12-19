@@ -5,9 +5,29 @@
 			"rolls": 1,
 			"entries": [
 				{
-					"type": "minecraft:loot_table",
-					"value": "matcha:equipment/misc/wooden_cross",
-					"weight": 5
+					"type": "minecraft:item",
+					"name": "minecraft:heartbreak_pottery_sherd"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:skull_pottery_sherd"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:arms_up_pottery_sherd"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:raw_copper",
+					"quality": -1
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:raw_iron"
+				},
+				{
+					"type": "minecraft:item",
+					"name": "minecraft:raw_gold"
 				}
 			]
 		}

@@ -6,31 +6,31 @@
 			"entries": [
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/gudi_red"
+					"value": "matcha:archaeology/gudi/red"
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/gudi_orange"
+					"value": "matcha:archaeology/gudi/orange"
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/gudi_yellow"
+					"value": "matcha:archaeology/gudi/yellow"
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/gudi_green"
+					"value": "matcha:archaeology/gudi/green"
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/gudi_blue"
+					"value": "matcha:archaeology/gudi/blue"
 				},
 				{
 					"type": "minecraft:loot_table",
-					"value": "matcha:archaeology/gudi_purple"
+					"value": "matcha:archaeology/gudi/purple"
 				}
 			],
 			"rolls": 1
 		}
 	],
-	"random_sequence": "matcha:archaelogy/pet_whistle"
+	"random_sequence": "matcha:archaelogy/gudi/any"
 }
